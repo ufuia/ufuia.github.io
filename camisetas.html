@@ -428,6 +428,14 @@
       .topnav a[aria-current="page"] { background: #FF0066; color: #fff; }
       .topnav .brand { color: #fff; font-family: "Archivo", sans-serif; font-weight: 900; font-size: 17px; letter-spacing: .02em; margin-right: auto; padding: 8px 0; }
       .topnav .brand span { color: #FF0066; }
+
+      .catmenu { position: sticky; top: 56px; z-index: 40; background: rgba(13,13,13,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #222; }
+      .catmenu .wrap { display: flex; gap: 8px; align-items: center; padding: 10px 20px; overflow-x: auto; scrollbar-width: none; }
+      .catmenu .wrap::-webkit-scrollbar { display: none; }
+      .catmenu a { color: #bdbdbd; text-decoration: none; font-weight: 800; font-size: 14px; padding: 8px 14px; border-radius: 999px; border: 1px solid #333; white-space: nowrap; }
+      .catmenu a:hover { color: #fff; border-color: #FF0066; }
+      .catmenu a b { color: #FF0066; font-weight: 900; }
+      section { scroll-margin-top: 112px; }
     </style>
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":"Camiseta Detergente Zero","description":"Camiseta branca da @ufu_ia com a estampa Detergente Zero. Venda na loja Uma Penca.","image":"https://umapenca.imgix.net/481143/e3eebd41-3bb0-44db-8fa8-1febd6b25ff4.jpg?auto=compress,format&cs=origin&q=65&w=550&h=824&fit=crop&crop=top","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://umapenca.com/ufuia/camiseta/detergente-zero-481143.html","priceCurrency":"BRL","price":"79.22","availability":"https://schema.org/InStock"}}
@@ -795,6 +803,17 @@
         <a href="index.html">Cursos e Livros</a>
         <a href="clube.html">Clube ufu_ia</a>
         <a href="camisetas.html" aria-current="page">Loja</a>
+      </div>
+    </nav>
+
+    <nav class="catmenu" aria-label="Categorias da loja">
+      <div class="wrap">
+        <a href="#camisetas">Camisetas <b>27</b></a>
+        <a href="#posteres">Pôsteres <b>26</b></a>
+        <a href="#caneca">Canecas <b>27</b></a>
+        <a href="#ecobag">Ecobags <b>27</b></a>
+        <a href="#kits">Kits <b>10</b></a>
+        <a href="#agenda">Agenda <b>1</b></a>
       </div>
     </nav>
 
