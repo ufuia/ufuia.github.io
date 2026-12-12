@@ -180,7 +180,6 @@
     biblia: 'https://pay.hotmart.com/H108806150D',
     inss: 'https://pay.hotmart.com/S108812266R',
     politica: 'https://pay.hotmart.com/M108859260U',
-    servico: 'https://ufuia.github.io/automacao.html',
     loja: 'https://ufuia.github.io/camisetas.html',
     clube: 'https://ufuia.github.io/clube.html',
     livros: 'https://ufuia.github.io/#livros',
@@ -192,13 +191,7 @@
     {
       keys: ['automatizar', 'automacao', 'automaçao', 'robo', 'muse', 'respostas automaticas', 'postar sozinho', 'curso'],
       answer: function () {
-        return 'O curso ' + link('Instagram no Automático', LINKS.curso) + ' ensina a automatizar o Instagram com o Muse: o robô responde os comentários, posta os carrosséis e compartilha nos stories sozinho. São 156 páginas em 8 módulos, e o preço é ' + PRECO_CURSO + '.<br><br>Se tu não quer montar nada, tem o ' + link('serviço feito pra você', LINKS.servico) + ': o kit completo de automação por R$ 997 no Pix, 5 vagas por mês. Qual dos dois é mais a tua cara?';
-      }
-    },
-    {
-      keys: ['servico', 'feito pra voce', 'feito pra você', 'montar pra mim', '997', 'kit', 'vaga', 'vagas'],
-      answer: function () {
-        return 'O ' + link('serviço de automação', LINKS.servico) + ' é o kit completo da automação da @ufu_ia: passo a passo de montagem, guia de tom, calendário de 30 dias, 4 carrosséis prontos e 7 dias de suporte por mensagem. R$ 997 no Pix, 5 vagas por mês, entrega em 7 dias.<br><br>Pra garantir a tua vaga, preenche a aplicação na ' + link('página do serviço', LINKS.servico) + '.';
+        return 'O curso ' + link('Instagram no Automático', LINKS.curso) + ' ensina a automatizar o Instagram com o Muse: o robô responde os comentários, posta os carrosséis e compartilha nos stories sozinho. São 156 páginas em 8 módulos, e o preço é ' + PRECO_CURSO + '.';
       }
     },
     {
@@ -228,7 +221,7 @@
     {
       keys: ['caro', 'preco', 'preço', 'valor', 'quanto custa', 'pagamento', 'pix', 'boleto', 'cartao', 'cartão', 'garantia', 'reembolso'],
       answer: function () {
-        return 'Os preços da página: Desbugando R$ 10, os ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e o serviço de automação R$ 997 no Pix. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
+        return 'Os preços da página: Desbugando R$ 10, os ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
       }
     },
     {
@@ -240,7 +233,7 @@
     {
       keys: ['entrega', 'prazo', 'quando chega', 'demora'],
       answer: function () {
-        return 'Produto digital chega na hora: pagou na Hotmart, recebe o acesso no e-mail. O serviço de automação leva 7 dias pra entregar o kit completo.<br><br>Produto físico da loja (camiseta, caneca, ecobag) é feito sob encomenda e enviado pela Uma Penca, com o prazo do frete na hora da compra. ' + link('Ver a loja', LINKS.loja) + '.';
+        return 'Produto digital chega na hora: pagou na Hotmart, recebe o acesso no e-mail. Produto físico da loja (camiseta, caneca, ecobag) é feito sob encomenda e enviado pela Uma Penca, com o prazo do frete na hora da compra. ' + link('Ver a loja', LINKS.loja) + '.';
       }
     },
     {
@@ -285,7 +278,7 @@
       if (score > bestScore) { bestScore = score; best = it; }
     });
     if (best) return best.answer();
-    return 'Não achei isso no meu radar, mas posso te mostrar o que a galera mais procura: o ' + link('curso de automação', LINKS.curso) + ', os ' + link('livros', LINKS.livros) + ', a ' + link('loja', LINKS.loja) + ' e o ' + link('serviço feito pra você', LINKS.servico) + '. Tenta perguntar de outro jeito que eu acho pra ti.';
+    return 'Não achei isso no meu radar, mas posso te mostrar o que a galera mais procura: o ' + link('curso de automação', LINKS.curso) + ', os ' + link('livros', LINKS.livros) + ', a ' + link('loja', LINKS.loja) + '. Tenta perguntar de outro jeito que eu acho pra ti.';
   }
 
   /* ---------- init ---------- */
