@@ -7,16 +7,16 @@
     <link rel="icon" href="data:," />
     <title>Clube ufu_ia | Cupons e ofertas da @ufu_ia</title>
     <link rel="canonical" href="https://ufuia.github.io/clube.html">
-    <meta name="description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático por R$ 67 até 11/12 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
+    <meta name="description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático de R$ 97 por R$ 29,90 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="@ufu_ia" />
     <meta property="og:title" content="Clube ufu_ia | Cupons e ofertas da @ufu_ia" />
-    <meta property="og:description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático por R$ 67 até 11/12 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
+    <meta property="og:description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático de R$ 97 por R$ 29,90 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
     
     <meta property="og:url" content="https://ufuia.github.io/clube.html" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Instagram no Automático com o Muse | Produtos @ufu_ia" />
-    <meta name="twitter:description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático por R$ 67 até 11/12 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
+    <meta name="twitter:description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático de R$ 97 por R$ 29,90 e 20% OFF nas camisetas da loja até 25/12. Copia e usa." />
     <meta name="twitter:image" content="https://ufuia.github.io/assets/capa-instagram-automatico.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -433,7 +433,7 @@
       <div class="ticker-track" id="tickerTrack">
         <span>Lançamento novo na área</span><span>✦</span>
         <span>Instagram no Automático com o Muse</span><span>✦</span>
-        <span>Cupom LANCAMENTO67 até 11/12</span><span>✦</span>
+        <span>Curso de R$ 97 por R$ 29,90</span><span>✦</span>
         <span>Garantia de 7 dias</span><span>✦</span>
         <span>Pix, cartão ou boleto</span><span>✦</span>
       </div>
@@ -443,6 +443,7 @@
       <div class="wrap">
         <a class="brand" href="index.html">@ufu<span>_ia</span></a>
         <a href="index.html">Cursos e Livros</a>
+        <a href="automacao.html">Planos</a>
         <a href="clube.html" aria-current="page">Clube ufu_ia</a>
         <a href="camisetas.html">Loja</a>
       </div>
@@ -460,9 +461,9 @@
             <a class="btn btn-ghost" href="camisetas.html">Camisetas</a>
           </div>
           <div class="hero-facts">
-            <span><b>4</b> cupons ativos</span>
+            <span><b>3</b> cupons ativos</span>
             <span><b>20%</b> OFF na loja</span>
-            <span><b>R$ 67</b> no curso até 11/12</span>
+            <span><b>R$ 29,90</b> no curso</span>
           </div>
         </div>
         <div class="hero-mascot">
@@ -484,14 +485,10 @@
             <div class="card-body">
               <span class="tag">Curso · Só aqui</span>
               <h3>Instagram no Automático</h3>
-              <p class="desc">De R$ 97 por <b>R$ 67</b> com o cupom de lançamento. O curso que ensina a automatizar o Instagram com o Muse.</p>
-              <div class="coupon">
-                <span class="coupon-code">LANCAMENTO67</span>
-                <button class="btn-copy" data-code="LANCAMENTO67" type="button">Copiar cupom</button>
-              </div>
-              <p class="price-note">Válido até <strong>11/12/2026</strong>.</p>
+              <p class="desc">O curso que ensina a automatizar o Instagram com o Muse. De R$ 97 por R$ 29,90.</p>
+              <p class="price-note">Desconto direto no preço, sem cupom.</p>
               <div class="buy-row">
-                <a class="btn btn-pink" href="https://pay.hotmart.com/D108803311F" target="_blank" rel="noopener">Usar o cupom</a>
+                <a class="btn btn-pink" href="https://pay.hotmart.com/D108803311F?off=44wu8wde" target="_blank" rel="noopener">Comprar por R$ 29,90</a>
               </div>
             </div>
           </article>
@@ -585,63 +582,9 @@
         track.innerHTML += track.innerHTML;
       })();
 
-      // Countdown to the coupon deadline: 11 Dec 2026, 23:59 (Brasília, UTC-3).
-      (function () {
-        var deadline = new Date('2026-12-11T23:59:59-03:00').getTime();
-        var d = document.getElementById('cdDays'),
-            h = document.getElementById('cdHours'),
-            m = document.getElementById('cdMins'),
-            s = document.getElementById('cdSecs'),
-            box = document.getElementById('countdownBox');
-        function pad(n) { return (n < 10 ? '0' : '') + n; }
-        function tick() {
-          var diff = deadline - Date.now();
-          if (diff <= 0) {
-            box.innerHTML = '<div class="countdown-label">O cupom de lançamento encerrou</div>' +
-              '<p class="price-note" style="margin:0">O curso continua no ar pelo preço cheio de R$ 97,00.</p>';
-            return;
-          }
-          var days = Math.floor(diff / 86400000),
-              hours = Math.floor(diff / 3600000) % 24,
-              mins = Math.floor(diff / 60000) % 60,
-              secs = Math.floor(diff / 1000) % 60;
-          d.textContent = days;
-          h.textContent = pad(hours);
-          m.textContent = pad(mins);
-          s.textContent = pad(secs);
-          setTimeout(tick, 1000);
-        }
-        tick();
-      })();
+      
 
-      // Copy the coupon code, with a fallback for older browsers.
-      (function () {
-        var btn = document.getElementById('copyCoupon');
-        var code = 'LANCAMENTO67';
-        function done() {
-          btn.textContent = 'Cupom copiado!';
-          btn.classList.add('copied');
-          setTimeout(function () {
-            btn.textContent = 'Copiar cupom';
-            btn.classList.remove('copied');
-          }, 2200);
-        }
-        btn.addEventListener('click', function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(code).then(done, function () { fallback(); });
-          } else { fallback(); }
-          function fallback() {
-            var ta = document.createElement('textarea');
-            ta.value = code;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-            try { document.execCommand('copy'); done(); } catch (e) { /* code stays visible on the page */ }
-            document.body.removeChild(ta);
-          }
-        });
-      })();
+      
 
 
       // Copy any coupon code on the page (Clube ufu_ia cards).
