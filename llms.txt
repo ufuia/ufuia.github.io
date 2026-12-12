@@ -5,12 +5,13 @@
 - Site: https://ufuia.github.io/
 - Cursos e livros: https://ufuia.github.io/
 - Loja (camisetas, pôsteres, agenda, caneca, ecobag): https://ufuia.github.io/camisetas.html
+- Planos de automação do Instagram: https://ufuia.github.io/automacao.html
 - Clube de cupons: https://ufuia.github.io/clube.html
 - Instagram: https://www.instagram.com/ufu_ia/
 
 ## Cursos e livros digitais (Hotmart)
 
-- Instagram no Automático (curso com o Muse): R$ 97, com cupom LANCAMENTO67 sai por R$ 67 até 11/12/2026. Página de vendas: https://go.hotmart.com/D108803311F
+- Instagram no Automático (curso com o Muse): de R$ 97 por R$ 29,90. Página de vendas: https://go.hotmart.com/D108803311F
 - Política sem Juridiquês (eBook, 69 páginas): R$ 19,90. Checkout: https://pay.hotmart.com/M108859260U
 - A Bíblia e a Simulação (eBook): R$ 19,90. Checkout: https://pay.hotmart.com/H108806150D
 - Desbugando a Extrema Direita (eBook): R$ 10. Checkout: https://pay.hotmart.com/S107908605O
@@ -18,6 +19,15 @@
 - INSS Sem Juridiquês (eBook): R$ 19,90. Checkout: https://pay.hotmart.com/S108812266R
 
 Todos os produtos digitais têm garantia de 7 dias.
+
+## Planos de automação do Instagram (serviço)
+
+Integração do Muse com o Instagram para responder comentários de forma automática, com definição de tom da página. Kit passo a passo de montagem com suporte por mensagem, pagamento único no Pix, sem mensalidade de ferramenta.
+
+- Essencial: R$ 497. Integração, respostas automáticas, tom básico, 7 dias de suporte.
+- Avançado: R$ 997. Definição de tom completa, calendário de 30 dias, 4 carrosséis prontos, 15 dias de suporte.
+- Completo: R$ 1.997. 12 carrosséis prontos, 30 dias de suporte, revisão da primeira semana.
+- Página dos planos e aplicação: https://ufuia.github.io/automacao.html
 
 ## Loja (Uma Penca)
 
@@ -30,7 +40,6 @@ Todos os produtos digitais têm garantia de 7 dias.
 
 ## Cupons
 
-- LANCAMENTO67: curso Instagram no Automático por R$ 67, válido até 11/12/2026.
 - UFUIA: 20% OFF na loja Uma Penca, válido até 25/12/2026.
 
 ## Sobre a página

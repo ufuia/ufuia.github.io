@@ -171,7 +171,7 @@
   /* ---------- base de conhecimento (preços e links conferidos em 11/12/2026) ---------- */
   var HOJE = new Date();
   var CUPOM_VALIDO = HOJE <= new Date(2026, 11, 11, 23, 59, 59);
-  var PRECO_CURSO = CUPOM_VALIDO ? 'R$ 67 com o cupom LANCAMENTO67 (só até hoje, 11/12), depois volta pra R$ 97' : 'R$ 97';
+  var PRECO_CURSO = CUPOM_VALIDO ? 'R$ 67 com o cupom LANCAMENTO67 (só até hoje, 11/12), depois cai pra R$ 29,90' : 'R$ 29,90 (de R$ 97)';
 
   var LINKS = {
     curso: 'https://go.hotmart.com/D108803311F',
@@ -182,6 +182,7 @@
     politica: 'https://pay.hotmart.com/M108859260U',
     loja: 'https://ufuia.github.io/camisetas.html',
     clube: 'https://ufuia.github.io/clube.html',
+    planos: 'https://ufuia.github.io/automacao.html',
     livros: 'https://ufuia.github.io/#livros',
     home: 'https://ufuia.github.io/',
     insta: 'https://www.instagram.com/ufu_ia'
@@ -191,7 +192,13 @@
     {
       keys: ['automatizar', 'automacao', 'automaçao', 'robo', 'muse', 'respostas automaticas', 'postar sozinho', 'curso'],
       answer: function () {
-        return 'O curso ' + link('Instagram no Automático', LINKS.curso) + ' ensina a automatizar o Instagram com o Muse: o robô responde os comentários, posta os carrosséis e compartilha nos stories sozinho. São 156 páginas em 8 módulos, e o preço é ' + PRECO_CURSO + '.';
+        return 'O curso ' + link('Instagram no Automático', LINKS.curso) + ' ensina a automatizar o Instagram com o Muse: o robô responde os comentários, posta os carrosséis e compartilha nos stories sozinho. São 156 páginas em 8 módulos, e o preço é ' + PRECO_CURSO + '.<br><br>Se tu não quer montar nada sozinho, tem os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497, com o kit pronto e suporte.';
+      }
+    },
+    {
+      keys: ['plano', 'planos', 'servico', 'feito pra voce', 'feito pra você', 'montar pra mim', '497', '997', '1997', '1.997', 'kit', 'vaga', 'vagas', 'mensalidade'],
+      answer: function () {
+        return 'Tem 3 ' + link('planos de automação', LINKS.planos) + ', pagamento único no Pix e sem mensalidade de ferramenta:<br>• Essencial, R$ 497: integração do Muse com o Instagram, respostas automáticas e tom básico<br>• Avançado, R$ 997: definição de tom completa, calendário de 30 dias e 4 carrosséis prontos<br>• Completo, R$ 1.997: 12 carrosséis, 30 dias de suporte e revisão da primeira semana<br><br>Tu monta no teu próprio Muse seguindo o kit, sem dar senha. ' + link('Ver os planos e aplicar', LINKS.planos) + '.';
       }
     },
     {
@@ -221,7 +228,7 @@
     {
       keys: ['caro', 'preco', 'preço', 'valor', 'quanto custa', 'pagamento', 'pix', 'boleto', 'cartao', 'cartão', 'garantia', 'reembolso'],
       answer: function () {
-        return 'Os preços da página: Desbugando R$ 10, os ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
+        return 'Os preços da página: Desbugando R$ 10, os ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
       }
     },
     {
