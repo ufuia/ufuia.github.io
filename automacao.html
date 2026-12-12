@@ -1,0 +1,575 @@
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="google-site-verification" content="mHfKK4v8umrG90-QhhOfYn6ppd2cIuJ3apQRdw9FU9A" />
+    <link rel="icon" href="data:," />
+    <title>Instagram no Automático Feito Pra Você | @ufu_ia</title>
+    <link rel="canonical" href="https://ufuia.github.io/automacao.html">
+    <meta name="description" content="A @ufu_ia monta a automação do teu Instagram pra você, com o Muse: respostas automáticas, grade de posts e carrosséis prontos. 5 vagas por mês, entrega em 7 dias, R$ 997 no Pix." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="@ufu_ia" />
+    <meta property="og:title" content="Instagram no Automático Feito Pra Você | @ufu_ia" />
+    <meta property="og:description" content="A @ufu_ia monta a automação do teu Instagram pra você, com o Muse. 5 vagas por mês, entrega em 7 dias, R$ 997 no Pix." />
+    <meta property="og:image" content="https://ufuia.github.io/assets/capa-instagram-automatico.webp" />
+    <meta property="og:url" content="https://ufuia.github.io/automacao.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Instagram no Automático com o Muse | Produtos @ufu_ia" />
+    <meta name="twitter:description" content="Aprenda a automatizar o Instagram com o Muse e leia o livro novo Política sem Juridiquês: comunismo, capitalismo, socialismo, fascismo e mais, explicados sem juridiquês, R$ 19,90. Curso Instagram no Automático, R$ 67 até 11/12, garantia de 7 dias. Mais 5 guias da @ufu_ia na Hotmart." />
+    <meta name="twitter:image" content="https://ufuia.github.io/assets/capa-instagram-automatico.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #070407;
+        --bg-2: #100a10;
+        --panel: #150d16;
+        --panel-2: #1d111f;
+        --pink: #ff2e88;
+        --pink-hot: #ff5da2;
+        --pink-soft: #ffb3d1;
+        --ink: #ffffff;
+        --muted: #cfc4cf;
+        --faint: #9a8d9c;
+        --line: #3a2438;
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- ticker ---------- */
+      .ticker {
+        background: var(--pink);
+        color: #17030e;
+        overflow: hidden;
+        white-space: nowrap;
+        border-bottom: 3px solid #000;
+      }
+      .ticker-track {
+        display: inline-flex;
+        gap: 0;
+        padding: 9px 0;
+        font-family: "Anton", sans-serif;
+        font-size: 15px;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        animation: tick 30s linear infinite;
+        will-change: transform;
+      }
+      .ticker-track span { padding: 0 18px; }
+      @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative;
+        padding: 56px 0 30px;
+        background:
+          radial-gradient(640px 340px at 85% 8%, rgba(255,46,136,.22), transparent 65%),
+          radial-gradient(520px 300px at 8% 90%, rgba(255,46,136,.12), transparent 60%),
+          var(--bg);
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.15fr .85fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .hero-eyebrow {
+        display: inline-block;
+        font-weight: 800;
+        font-size: 14px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        border: 2px solid var(--pink);
+        border-radius: 999px;
+        padding: 7px 16px;
+        margin-bottom: 22px;
+        background: rgba(255,46,136,.08);
+      }
+      h1 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(44px, 8.5vw, 92px);
+        line-height: .98;
+        letter-spacing: .01em;
+        margin: 0 0 18px;
+        text-transform: uppercase;
+      }
+      h1 .pink { color: var(--pink); }
+      h1 .stroke {
+        color: transparent;
+        -webkit-text-stroke: 2px var(--ink);
+      }
+      .hero-sub {
+        font-size: clamp(17px, 2.4vw, 20px);
+        color: var(--muted);
+        max-width: 34em;
+        margin: 0 0 28px;
+      }
+      .hero-sub strong { color: var(--ink); }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 54px;
+        padding: 14px 28px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 17px;
+        text-decoration: none;
+        border: 2px solid transparent;
+        cursor: pointer;
+        transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      }
+      .btn-pink {
+        background: var(--pink);
+        color: #fff;
+        box-shadow: 0 10px 30px rgba(255,46,136,.35);
+      }
+      .btn-pink:hover { background: #ff4b99; transform: translateY(-2px); }
+      .btn-ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn-ghost:hover { border-color: var(--pink); color: var(--pink-soft); }
+      .hero-mascot { position: relative; }
+      .hero-mascot img {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+        filter: drop-shadow(0 24px 44px rgba(255,46,136,.30));
+        animation: floaty 5s ease-in-out infinite;
+      }
+      @keyframes floaty { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+      .hero-facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 26px;
+        margin-top: 30px;
+        color: var(--faint);
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .hero-facts b { color: var(--pink-soft); font-weight: 800; }
+
+      /* ---------- sections ---------- */
+      section { padding: 54px 0; }
+      .sec-head { margin-bottom: 30px; }
+      .sec-head h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(32px, 5.5vw, 52px);
+        line-height: 1.02;
+        text-transform: uppercase;
+        margin: 0 0 10px;
+      }
+      .sec-head h2 .pink { color: var(--pink); }
+      .sec-head p { color: var(--muted); margin: 0; max-width: 42em; }
+
+      /* ---------- featured ---------- */
+      .featured {
+        background: var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+        box-shadow: 0 30px 70px rgba(255,46,136,.16);
+      }
+      .featured-media { position: relative; min-height: 320px; }
+      .featured-media img {
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+      }
+      .badge-launch {
+        position: absolute;
+        top: 16px; left: 16px;
+        background: var(--pink);
+        color: #fff;
+        font-family: "Anton", sans-serif;
+        letter-spacing: .1em;
+        font-size: 14px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-transform: uppercase;
+        box-shadow: 0 8px 20px rgba(0,0,0,.45);
+        z-index: 2;
+      }
+      .featured-body { padding: 34px 34px 30px; }
+      .tag {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        margin-bottom: 10px;
+      }
+      .featured-body h3, .card h3 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        line-height: 1.05;
+        margin: 0 0 12px;
+      }
+      .featured-body h3 { font-size: clamp(30px, 4.4vw, 44px); }
+      .desc { color: var(--muted); margin: 0 0 18px; }
+      .specs { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 9px; }
+      .specs li { display: flex; gap: 10px; align-items: baseline; color: var(--muted); font-size: 16px; }
+      .specs li::before { content: "▸"; color: var(--pink); font-weight: 800; }
+      .specs li b { color: var(--ink); }
+      .price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 6px; }
+      .price-old { color: var(--faint); text-decoration: line-through; font-size: 20px; font-weight: 700; }
+      .price-now { font-family: "Anton", sans-serif; font-size: 46px; color: var(--pink); line-height: 1; }
+      .price-note { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+      .coupon {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: stretch;
+        margin-bottom: 22px;
+      }
+      .coupon-code {
+        display: inline-flex;
+        align-items: center;
+        border: 2px dashed var(--pink);
+        border-radius: 10px;
+        padding: 10px 18px;
+        font-weight: 800;
+        letter-spacing: .12em;
+        font-size: 18px;
+        color: var(--pink-soft);
+        background: rgba(255,46,136,.07);
+      }
+      .btn-copy {
+        background: var(--panel-2);
+        color: var(--ink);
+        border: 2px solid var(--line);
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 800;
+        font-size: 15px;
+        cursor: pointer;
+        min-height: 48px;
+      }
+      .btn-copy:hover { border-color: var(--pink); }
+      .btn-copy.copied { background: var(--pink); border-color: var(--pink); color: #fff; }
+      .countdown { margin: 0 0 22px; }
+      .countdown-label {
+        font-size: 13px; font-weight: 800; letter-spacing: .16em;
+        text-transform: uppercase; color: var(--faint); margin-bottom: 8px;
+      }
+      .countdown-grid { display: flex; gap: 10px; }
+      .cd-cell {
+        background: var(--bg-2);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        min-width: 70px;
+        padding: 10px 8px 8px;
+        text-align: center;
+      }
+      .cd-num { font-family: "Anton", sans-serif; font-size: 30px; line-height: 1; color: var(--ink); }
+      .cd-unit { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); font-weight: 700; }
+      .buy-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .details-link {
+        font-weight: 700;
+        color: var(--pink-soft);
+        text-underline-offset: 4px;
+        padding: 10px 4px;
+        display: inline-block;
+      }
+      .details-link:hover { color: var(--pink-hot); }
+      .fineprint { color: var(--faint); font-size: 14px; margin-top: 16px; }
+
+      /* ---------- product grid ---------- */
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--pink);
+        box-shadow: 0 22px 46px rgba(255,46,136,.18);
+      }
+      .card-media { aspect-ratio: 4 / 3.4; overflow: hidden; }
+      .card-media img { width: 100%; height: 100%; object-fit: cover; }
+      .card-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
+      .card h3 { font-size: 27px; }
+      .card .desc { flex: 0 0 auto; }
+      .card .price-row { margin-top: auto; padding-top: 8px; }
+      .card .price-now { font-size: 38px; }
+      .card .buy-row { margin-top: 14px; }
+      .card .btn { flex: 1; }
+      .card-wide { grid-column: 1 / -1; flex-direction: row; }
+      .card-wide .card-media { flex: 0 0 42%; aspect-ratio: auto; }
+      .card-wide .card-media img { object-position: center top; }
+      .card-wide .card-body { justify-content: center; }
+
+      /* ---------- trust band ---------- */
+      .trust {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-2);
+      }
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+      }
+      .trust-item { display: flex; gap: 16px; align-items: flex-start; }
+      .trust-icon {
+        flex: 0 0 auto;
+        width: 52px; height: 52px;
+        border-radius: 14px;
+        background: rgba(255,46,136,.12);
+        border: 1px solid var(--pink);
+        display: grid; place-items: center;
+        color: var(--pink-hot);
+      }
+      .trust-item h3 { margin: 2px 0 6px; font-size: 18px; font-weight: 800; }
+      .trust-item p { margin: 0; color: var(--muted); font-size: 15px; }
+
+      /* ---------- instagram cta ---------- */
+      .insta {
+        background:
+          radial-gradient(560px 280px at 50% 0%, rgba(255,46,136,.20), transparent 65%),
+          var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        padding: 44px 34px;
+        text-align: center;
+      }
+      .insta img { width: 150px; margin: 0 auto 10px; }
+      .insta h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(30px, 5vw, 46px);
+        text-transform: uppercase;
+        margin: 0 0 12px;
+        line-height: 1.05;
+      }
+      .insta h2 .pink { color: var(--pink); }
+      .insta p { color: var(--muted); max-width: 36em; margin: 0 auto 26px; }
+
+      footer {
+        padding: 34px 0 44px;
+        color: var(--faint);
+        font-size: 14px;
+        text-align: center;
+      }
+      footer .handle { color: var(--pink-soft); font-weight: 800; }
+
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .hero { padding-top: 38px; }
+        .hero-mascot { order: -1; }
+        .hero-mascot img { max-width: 250px; }
+        .featured { grid-template-columns: 1fr; }
+        .featured-media { min-height: 240px; aspect-ratio: 16 / 10; }
+        .featured-body { padding: 26px 22px 26px; }
+        .grid { grid-template-columns: 1fr; }
+        .card-wide { flex-direction: column; }
+        .card-wide .card-media { flex: none; aspect-ratio: 4 / 3.4; }
+        .trust-grid { grid-template-columns: 1fr; }
+        .cd-cell { min-width: 62px; flex: 1; }
+        section { padding: 40px 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .ticker-track, .hero-mascot img { animation: none; }
+        .card, .btn { transition: none; }
+      }
+    
+      .faq-list { display: grid; gap: 14px; }
+      .faq-item { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .faq-item h3 { font-family: "Archivo", sans-serif; font-size: 19px; font-weight: 800; text-transform: none; margin: 0 0 8px; }
+      .faq-item p { color: var(--muted); margin: 0; }
+      .faq-item p strong { color: var(--ink); }
+
+      .topnav { position: sticky; top: 0; z-index: 50; background: rgba(13,13,13,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #222; }
+      .topnav .wrap { display: flex; gap: 6px; align-items: center; padding: 10px 20px; }
+      .topnav a { color: #bdbdbd; text-decoration: none; font-weight: 800; font-size: 14px; padding: 8px 12px; border-radius: 999px; }
+      .topnav a:hover { color: #fff; }
+      .topnav a[aria-current="page"] { background: #FF0066; color: #fff; }
+      .topnav .brand { color: #fff; font-family: "Archivo", sans-serif; font-weight: 900; font-size: 17px; letter-spacing: .02em; margin-right: auto; padding: 8px 0; }
+      .topnav .brand span { color: #FF0066; }
+    </style>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"O que é o Muse?","acceptedAnswer":{"@type":"Answer","text":"O Muse é o agente pessoal de inteligência artificial da Meta, lançado no Brasil em 3 de dezembro de 2026. Ele executa tarefas em nome do usuário, como enviar e-mails, organizar compromissos, reservar viagens, comparar preços e concluir compras. É gratuito, em português, no aplicativo, no site muse.ai e no WhatsApp."}},
+{"@type":"Question","name":"Como automatizar o Instagram com o Muse?","acceptedAnswer":{"@type":"Answer","text":"O curso Instagram no Automático ensina o passo a passo: conectar o Muse ao Instagram, criar as tarefas agendadas que verificam os comentários, postam os carrosséis e compartilham os stories, tudo sem gastar nada com ferramenta. É o mesmo sistema que roda a página @ufu_ia todos os dias."}},
+{"@type":"Question","name":"O Muse substitui o ManyChat?","acceptedAnswer":{"@type":"Answer","text":"Para automação de comentários e mensagens no Instagram, sim: o Muse faz o trabalho sem mensalidade, enquanto ferramentas como o ManyChat cobram assinatura mensal. O curso mostra como montar essa automação com o Muse, de graça."}},
+{"@type":"Question","name":"Preciso pagar para usar o Muse?","acceptedAnswer":{"@type":"Answer","text":"O Muse tem versão gratuita para a maioria das necessidades do dia a dia. O curso Instagram no Automático ensina a automatizar o Instagram sem gastar nada com ferramenta, usando a versão gratuita do Muse."}},
+{"@type":"Question","name":"O curso serve para quem nunca usou IA?","acceptedAnswer":{"@type":"Answer","text":"Sim. São 156 páginas em 8 módulos, do setup da conta até a rotina diária da página automatizada, com modelos prontos de legendas e respostas, checklists e perguntas frequentes."}},
+{"@type":"Question","name":"O que é comunismo?","acceptedAnswer":{"@type":"Answer","text":"Comunismo é a ideologia que defende a propriedade coletiva dos meios de produção e uma sociedade sem classes, formulada por Karl Marx e Friedrich Engels no século 19. O livro Política sem Juridiquês explica a teoria, onde foi tentada e o que aconteceu em cada país, com dados de IDH, PIB por pessoa e Gini."}},
+{"@type":"Question","name":"O que é socialismo?","acceptedAnswer":{"@type":"Answer","text":"Socialismo é a ideologia que defende a propriedade social ou estatal dos meios de produção e a redução das desigualdades, com o Estado garantindo saúde, educação e proteção social. O livro Política sem Juridiquês explica os teóricos, a história e os países que adotaram o modelo."}},
+{"@type":"Question","name":"Qual a diferença entre socialismo e comunismo?","acceptedAnswer":{"@type":"Answer","text":"Na teoria de Marx, o socialismo é a fase de transição, com o Estado controlando os meios de produção, e o comunismo é a fase final, sem Estado e sem classes sociais. Na prática, nenhum país chegou ao comunismo como Marx descreveu. O livro Política sem Juridiquês compara os dois lado a lado, com exemplos e dados."}},
+{"@type":"Question","name":"O que é social-democracia?","acceptedAnswer":{"@type":"Answer","text":"Social-democracia é a ideologia que combina mercado livre com Estado forte na saúde, na educação e na proteção de quem precisa, e impostos que pesam mais em quem tem mais, sempre dentro da democracia. É o modelo dos países nórdicos, como Noruega, Dinamarca e Suécia. O livro Política sem Juridiquês dedica um capítulo a ela."}}
+]}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Curso Instagram no Automático com o Muse","image":"https://ufuia.github.io/assets/capa-instagram-automatico.webp","description":"Curso online que ensina a automatizar o Instagram com o Muse, o agente de IA da Meta: o robô responde comentários, posta carrosséis e compartilha stories por você, sem gastar nada com ferramenta.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/D108803311F","priceCurrency":"BRL","price":"67","priceValidUntil":"2026-12-11","availability":"https://schema.org/InStock"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Desbugando a Extrema Direita","image":"https://ufuia.github.io/assets/capa-desbugando.webp","description":"eBook que desmonta o discurso da extrema direita com lógica, dados e humor.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/S107908605O","priceCurrency":"BRL","price":"10","availability":"https://schema.org/InStock"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Mestre dos Vídeos com IA: Crie Conteúdo de Impacto em Minutos","image":"https://ufuia.github.io/assets/capa-mestre.webp","description":"eBook que ensina a criar vídeos com IA e conteúdo de impacto em minutos.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://pay.hotmart.com/J100442977J?off=6pv4vx5u","priceCurrency":"BRL","price":"19.90","availability":"https://schema.org/InStock"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"A Bíblia e a Simulação","image":"https://ufuia.github.io/assets/capa-biblia.webp","description":"eBook sobre João 1.1, o Verbo como logos, palavra, razão, lógica e código, e a tese da Mente Coletiva.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/H108806150D","priceCurrency":"BRL","price":"19.90","availability":"https://schema.org/InStock"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"INSS Sem Juridiquês","image":"https://ufuia.github.io/assets/capa-inss.jpg","description":"eBook que explica aposentadoria, BPC/LOAS e o Meu INSS sem juridiquês.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/S108812266R","priceCurrency":"BRL","price":"19.90","availability":"https://schema.org/InStock"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Política sem Juridiquês","image":"https://ufuia.github.io/assets/capa-politica-sem-juridiques.jpg","description":"eBook que explica liberalismo, socialismo, comunismo, fascismo, neoliberalismo, social-democracia e mais, sem juridiquês, com dados de IDH, PIB por pessoa e Gini com fonte e ano.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://pay.hotmart.com/M108859260U","priceCurrency":"BRL","price":"19.90","availability":"https://schema.org/InStock"}}
+</script>
+  </head>
+<body>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>5 vagas por mês</span><span>✦</span>
+        <span>Entrega em 7 dias</span><span>✦</span>
+        <span>R$ 997 no Pix</span><span>✦</span>
+        <span>Feito pra você, sem reunião infinita</span><span>✦</span>
+      </div>
+    </div>
+
+    <nav class="topnav" aria-label="Navegação principal">
+      <div class="wrap">
+        <a class="brand" href="index.html">@ufu<span>_ia</span></a>
+        <a href="index.html">Cursos e Livros</a>
+        <a href="clube.html">Clube ufu_ia</a>
+        <a href="camisetas.html">Loja</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-eyebrow">Serviço feito pra você</span>
+          <h1>Teu Instagram <span class="pink">rodando sozinho</span> em 7 dias</h1>
+          <p class="hero-sub">A @ufu_ia monta a automação do teu Instagram pra você, com o <strong>Muse</strong>: o agente de IA que responde os comentários, posta na grade e organiza a rotina da página todo dia. É a mesma automação que roda esta página. Tu não aprende a fazer, tu recebe pronto.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSdlYWbAckKHfkv3T8jrsAzxHx8nJFPOtrwdHc3XHFHbegyVKg/viewform" target="_blank" rel="noopener">Quero uma das 5 vagas</a>
+            <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+          </div>
+          <div class="hero-facts">
+            <span><b>5 vagas</b> por mês</span>
+            <span><b>7 dias</b> de entrega</span>
+            <span><b>R$ 997</b> no Pix</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="svc-section">
+        <h2>O que tu recebe</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>Sessão guiada de montagem</b><p>A gente monta a automação junto contigo, no teu Muse: respostas automáticas nos comentários, grade de posts e verificação de hora em hora.</p></div>
+          <div class="svc-card"><b>Guia de tom da tua página</b><p>As regras de resposta no teu estilo, pra automação falar como tu fala e nunca soar robô.</p></div>
+          <div class="svc-card"><b>Calendário de 30 dias</b><p>Temas e ganchos prontos pra um mês inteiro, no teu nicho, sem tu travar no "o que eu posto hoje".</p></div>
+          <div class="svc-card"><b>4 carrosséis iniciais</b><p>Quatro carrosséis prontos no padrão da tua página pra começar rodando no dia da entrega.</p></div>
+          <div class="svc-card"><b>7 dias de suporte</b><p>Uma semana pra ajustar o que precisar depois da entrega, sem custo extra.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section" id="como-funciona">
+        <h2>Como funciona</h2>
+        <div class="svc-steps">
+          <div class="svc-step"><span class="svc-num">1</span><b>Tu preenche a aplicação</b><p>Nome, WhatsApp, teu @ e o que tu vende. Leva 2 minutos.</p></div>
+          <div class="svc-step"><span class="svc-num">2</span><b>A gente confirma tua vaga</b><p>Se tiver vaga no mês, tu recebe o Pix de R$ 997 e a gente agenda a sessão de montagem.</p></div>
+          <div class="svc-step"><span class="svc-num">3</span><b>Entrega em 7 dias</b><p>Sessão guiada, carrosséis prontos e automação rodando. Depois, 7 dias de suporte pra ajustar.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>O que não inclui</h2>
+        <p class="svc-note">Pra não ter surpresa: não inclui gestão mensal contínua, anúncios pagos nem produção além dos 4 carrosséis iniciais. Se tu quiser continuar com a gente todo mês, a gente combina depois da entrega.</p>
+      </section>
+
+      <section class="svc-price">
+        <p class="svc-price-eyebrow">5 vagas por mês</p>
+        <p class="svc-price-value">R$ 997</p>
+        <p class="svc-price-sub">no Pix, à vista. Entrega em 7 dias.</p>
+        <a class="btn btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSdlYWbAckKHfkv3T8jrsAzxHx8nJFPOtrwdHc3XHFHbegyVKg/viewform" target="_blank" rel="noopener">Preencher a aplicação</a>
+        <p class="svc-price-fine">Tu não precisa dar senha nenhuma. A montagem é guiada, com tu do lado, no teu próprio Muse.</p>
+      </section>
+
+      <section class="svc-section">
+        <h2>Perguntas frequentes</h2>
+        <div class="svc-faq">
+          <p><b>Preciso já ter o Muse instalado?</b><br>Não. A gente te guia na instalação antes da sessão de montagem.</p>
+          <p><b>Preciso passar minha senha do Instagram?</b><br>Não. Nada de senha. A montagem é guiada com tu do lado.</p>
+          <p><b>Serve pra qualquer nicho?</b><br>Serve pra página de negócio, criador ou projeto. O guia de tom é feito no teu assunto, não no nosso.</p>
+          <p><b>E se não for o que eu esperava?</b><br>Os 7 dias de suporte são pra isso: ajustar tom, respostas e grade até ficar do teu jeito.</p>
+        </div>
+      </section>
+
+      <section class="svc-section svc-proof">
+        <h2>A prova é esta página</h2>
+        <p>A @ufu_ia responde comentário, posta carrossel, vídeo e charge todo dia, cobra a PF e divulga a loja, tudo com a automação do Muse. O serviço é essa mesma automação, montada na tua página. <a href="https://www.instagram.com/ufu_ia" target="_blank" rel="noopener">Ver a @ufu_ia no Instagram</a></p>
+      </section>
+    </main>
+
+    <footer class="wrap svc-footer">
+      <p><a href="index.html">Cursos e Livros</a> · <a href="clube.html">Clube ufu_ia</a> · <a href="camisetas.html">Loja</a> · <a href="https://www.instagram.com/ufu_ia" target="_blank" rel="noopener">@ufu_ia</a></p>
+    </footer>
+    <style>
+      .svc-section { margin: 54px 0; }
+      .svc-section h2 { font-family: "Anton", sans-serif; font-size: clamp(28px, 4.5vw, 44px); text-transform: uppercase; margin: 0 0 20px; line-height: 1.05; }
+      .svc-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .svc-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .svc-card b { font-size: 18px; display: block; margin-bottom: 8px; }
+      .svc-card p { margin: 0; color: var(--muted); }
+      .svc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .svc-step { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .svc-num { display: inline-block; width: 38px; height: 38px; line-height: 38px; text-align: center; border-radius: 50%; background: var(--pink); color: #17030e; font-weight: 800; margin-bottom: 12px; }
+      .svc-step b { display: block; font-size: 18px; margin-bottom: 6px; }
+      .svc-step p { margin: 0; color: var(--muted); }
+      .svc-note { color: var(--muted); max-width: 56em; }
+      .svc-price { text-align: center; background: var(--panel-2); border: 2px solid var(--pink); border-radius: var(--radius); padding: 38px 22px; margin: 54px 0; }
+      .svc-price-eyebrow { color: var(--pink-hot); font-weight: 800; letter-spacing: .18em; text-transform: uppercase; font-size: 14px; margin: 0 0 8px; }
+      .svc-price-value { font-family: "Anton", sans-serif; font-size: clamp(56px, 10vw, 96px); line-height: 1; margin: 0 0 6px; }
+      .svc-price-sub { color: var(--muted); margin: 0 0 24px; }
+      .svc-price-fine { color: var(--faint); font-size: 14px; margin: 18px 0 0; }
+      .svc-faq p { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 0 0 12px; }
+      .svc-proof p { color: var(--muted); max-width: 56em; }
+      .svc-proof a { color: var(--pink-hot); }
+      .svc-footer { padding: 30px 20px 50px; color: var(--faint); text-align: center; }
+      .svc-footer a { color: var(--muted); }
+    </style>
+</body>
+</html>
