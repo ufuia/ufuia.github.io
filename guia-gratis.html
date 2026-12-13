@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Guia grátis: 5 automações que a @ufu_ia usa todo dia no Muse</title>
+    <link rel="canonical" href="https://ufuia.github.io/guia-gratis.html">
+    <meta name="description" content="Guia gratuito da @ufu_ia: as 5 automações reais que rodam a página todo dia no Muse, responder comentários, postar carrossel, story, cobrança diária e comentário fixado, com os comandos e as regras de permissão." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="@ufu_ia" />
+    <meta property="og:title" content="Guia grátis: 5 automações que a @ufu_ia usa todo dia no Muse" />
+    <meta property="og:description" content="O passo a passo do que a página já faz de verdade, sem promessa milagrosa." />
+    <meta property="og:image" content="https://ufuia.github.io/assets/capa-instagram-automatico.webp" />
+    <meta property="og:url" content="https://ufuia.github.io/guia-gratis.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #070407;
+        --bg-2: #100a10;
+        --panel: #150d16;
+        --panel-2: #1d111f;
+        --pink: #ff2e88;
+        --pink-hot: #ff5da2;
+        --pink-soft: #ffb3d1;
+        --ink: #ffffff;
+        --muted: #cfc4cf;
+        --faint: #9a8d9c;
+        --line: #3a2438;
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- ticker ---------- */
+      .ticker {
+        background: var(--pink);
+        color: #17030e;
+        overflow: hidden;
+        white-space: nowrap;
+        border-bottom: 3px solid #000;
+      }
+      .ticker-track {
+        display: inline-flex;
+        gap: 0;
+        padding: 9px 0;
+        font-family: "Anton", sans-serif;
+        font-size: 15px;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        animation: tick 30s linear infinite;
+        will-change: transform;
+      }
+      .ticker-track span { padding: 0 18px; }
+      @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative;
+        padding: 56px 0 30px;
+        background:
+          radial-gradient(640px 340px at 85% 8%, rgba(255,46,136,.22), transparent 65%),
+          radial-gradient(520px 300px at 8% 90%, rgba(255,46,136,.12), transparent 60%),
+          var(--bg);
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.15fr .85fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .hero-eyebrow {
+        display: inline-block;
+        font-weight: 800;
+        font-size: 14px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        border: 2px solid var(--pink);
+        border-radius: 999px;
+        padding: 7px 16px;
+        margin-bottom: 22px;
+        background: rgba(255,46,136,.08);
+      }
+      h1 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(44px, 8.5vw, 92px);
+        line-height: .98;
+        letter-spacing: .01em;
+        margin: 0 0 18px;
+        text-transform: uppercase;
+      }
+      h1 .pink { color: var(--pink); }
+      h1 .stroke {
+        color: transparent;
+        -webkit-text-stroke: 2px var(--ink);
+      }
+      .hero-sub {
+        font-size: clamp(17px, 2.4vw, 20px);
+        color: var(--muted);
+        max-width: 34em;
+        margin: 0 0 28px;
+      }
+      .hero-sub strong { color: var(--ink); }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 54px;
+        padding: 14px 28px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 17px;
+        text-decoration: none;
+        border: 2px solid transparent;
+        cursor: pointer;
+        transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      }
+      .btn-pink {
+        background: var(--pink);
+        color: #fff;
+        box-shadow: 0 10px 30px rgba(255,46,136,.35);
+      }
+      .btn-pink:hover { background: #ff4b99; transform: translateY(-2px); }
+      .btn-ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn-ghost:hover { border-color: var(--pink); color: var(--pink-soft); }
+      .hero-mascot { position: relative; }
+      .hero-mascot img {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+        filter: drop-shadow(0 24px 44px rgba(255,46,136,.30));
+        animation: floaty 5s ease-in-out infinite;
+      }
+      @keyframes floaty { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+      .hero-facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 26px;
+        margin-top: 30px;
+        color: var(--faint);
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .hero-facts b { color: var(--pink-soft); font-weight: 800; }
+
+      /* ---------- sections ---------- */
+      section { padding: 54px 0; }
+      .sec-head { margin-bottom: 30px; }
+      .sec-head h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(32px, 5.5vw, 52px);
+        line-height: 1.02;
+        text-transform: uppercase;
+        margin: 0 0 10px;
+      }
+      .sec-head h2 .pink { color: var(--pink); }
+      .sec-head p { color: var(--muted); margin: 0; max-width: 42em; }
+
+      /* ---------- featured ---------- */
+      .featured {
+        background: var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+        box-shadow: 0 30px 70px rgba(255,46,136,.16);
+      }
+      .featured-media { position: relative; min-height: 320px; }
+      .featured-media img {
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+      }
+      .badge-launch {
+        position: absolute;
+        top: 16px; left: 16px;
+        background: var(--pink);
+        color: #fff;
+        font-family: "Anton", sans-serif;
+        letter-spacing: .1em;
+        font-size: 14px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-transform: uppercase;
+        box-shadow: 0 8px 20px rgba(0,0,0,.45);
+        z-index: 2;
+      }
+      .featured-body { padding: 34px 34px 30px; }
+      .tag {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        margin-bottom: 10px;
+      }
+      .featured-body h3, .card h3 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        line-height: 1.05;
+        margin: 0 0 12px;
+      }
+      .featured-body h3 { font-size: clamp(30px, 4.4vw, 44px); }
+      .desc { color: var(--muted); margin: 0 0 18px; }
+      .specs { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 9px; }
+      .specs li { display: flex; gap: 10px; align-items: baseline; color: var(--muted); font-size: 16px; }
+      .specs li::before { content: "▸"; color: var(--pink); font-weight: 800; }
+      .specs li b { color: var(--ink); }
+      .price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 6px; }
+      .price-old { color: var(--faint); text-decoration: line-through; font-size: 20px; font-weight: 700; }
+      .price-now { font-family: "Anton", sans-serif; font-size: 46px; color: var(--pink); line-height: 1; }
+      .price-note { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+      .coupon {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: stretch;
+        margin-bottom: 22px;
+      }
+      .coupon-code {
+        display: inline-flex;
+        align-items: center;
+        border: 2px dashed var(--pink);
+        border-radius: 10px;
+        padding: 10px 18px;
+        font-weight: 800;
+        letter-spacing: .12em;
+        font-size: 18px;
+        color: var(--pink-soft);
+        background: rgba(255,46,136,.07);
+      }
+      .btn-copy {
+        background: var(--panel-2);
+        color: var(--ink);
+        border: 2px solid var(--line);
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 800;
+        font-size: 15px;
+        cursor: pointer;
+        min-height: 48px;
+      }
+      .btn-copy:hover { border-color: var(--pink); }
+      .btn-copy.copied { background: var(--pink); border-color: var(--pink); color: #fff; }
+      .countdown { margin: 0 0 22px; }
+      .countdown-label {
+        font-size: 13px; font-weight: 800; letter-spacing: .16em;
+        text-transform: uppercase; color: var(--faint); margin-bottom: 8px;
+      }
+      .countdown-grid { display: flex; gap: 10px; }
+      .cd-cell {
+        background: var(--bg-2);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        min-width: 70px;
+        padding: 10px 8px 8px;
+        text-align: center;
+      }
+      .cd-num { font-family: "Anton", sans-serif; font-size: 30px; line-height: 1; color: var(--ink); }
+      .cd-unit { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); font-weight: 700; }
+      .buy-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .details-link {
+        font-weight: 700;
+        color: var(--pink-soft);
+        text-underline-offset: 4px;
+        padding: 10px 4px;
+        display: inline-block;
+      }
+      .details-link:hover { color: var(--pink-hot); }
+      .fineprint { color: var(--faint); font-size: 14px; margin-top: 16px; }
+
+      /* ---------- product grid ---------- */
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--pink);
+        box-shadow: 0 22px 46px rgba(255,46,136,.18);
+      }
+      .card-media { aspect-ratio: 4 / 3.4; overflow: hidden; }
+      .card-media img { width: 100%; height: 100%; object-fit: cover; }
+      .card-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
+      .card h3 { font-size: 27px; }
+      .card .desc { flex: 0 0 auto; }
+      .card .price-row { margin-top: auto; padding-top: 8px; }
+      .card .price-now { font-size: 38px; }
+      .card .buy-row { margin-top: 14px; }
+      .card .btn { flex: 1; }
+      .card-wide { grid-column: 1 / -1; flex-direction: row; }
+      .card-wide .card-media { flex: 0 0 42%; aspect-ratio: auto; }
+      .card-wide .card-media img { object-position: center top; }
+      .card-wide .card-body { justify-content: center; }
+
+      /* ---------- trust band ---------- */
+      .trust {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-2);
+      }
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+      }
+      .trust-item { display: flex; gap: 16px; align-items: flex-start; }
+      .trust-icon {
+        flex: 0 0 auto;
+        width: 52px; height: 52px;
+        border-radius: 14px;
+        background: rgba(255,46,136,.12);
+        border: 1px solid var(--pink);
+        display: grid; place-items: center;
+        color: var(--pink-hot);
+      }
+      .trust-item h3 { margin: 2px 0 6px; font-size: 18px; font-weight: 800; }
+      .trust-item p { margin: 0; color: var(--muted); font-size: 15px; }
+
+      /* ---------- instagram cta ---------- */
+      .insta {
+        background:
+          radial-gradient(560px 280px at 50% 0%, rgba(255,46,136,.20), transparent 65%),
+          var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        padding: 44px 34px;
+        text-align: center;
+      }
+      .insta img { width: 150px; margin: 0 auto 10px; }
+      .insta h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(30px, 5vw, 46px);
+        text-transform: uppercase;
+        margin: 0 0 12px;
+        line-height: 1.05;
+      }
+      .insta h2 .pink { color: var(--pink); }
+      .insta p { color: var(--muted); max-width: 36em; margin: 0 auto 26px; }
+
+      footer {
+        padding: 34px 0 44px;
+        color: var(--faint);
+        font-size: 14px;
+        text-align: center;
+      }
+      footer .handle { color: var(--pink-soft); font-weight: 800; }
+
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .hero { padding-top: 38px; }
+        .hero-mascot { order: -1; }
+        .hero-mascot img { max-width: 250px; }
+        .featured { grid-template-columns: 1fr; }
+        .featured-media { min-height: 240px; aspect-ratio: 16 / 10; }
+        .featured-body { padding: 26px 22px 26px; }
+        .grid { grid-template-columns: 1fr; }
+        .card-wide { flex-direction: column; }
+        .card-wide .card-media { flex: none; aspect-ratio: 4 / 3.4; }
+        .trust-grid { grid-template-columns: 1fr; }
+        .cd-cell { min-width: 62px; flex: 1; }
+        section { padding: 40px 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .ticker-track, .hero-mascot img { animation: none; }
+        .card, .btn { transition: none; }
+      }
+    
+      .faq-list { display: grid; gap: 14px; }
+      .faq-item { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .faq-item h3 { font-family: "Archivo", sans-serif; font-size: 19px; font-weight: 800; text-transform: none; margin: 0 0 8px; }
+      .faq-item p { color: var(--muted); margin: 0; }
+      .faq-item p strong { color: var(--ink); }
+
+      .topnav { position: sticky; top: 0; z-index: 50; background: rgba(13,13,13,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #222; }
+      .topnav .wrap { display: flex; gap: 6px; align-items: center; padding: 10px 20px; }
+      .topnav a { color: #bdbdbd; text-decoration: none; font-weight: 800; font-size: 14px; padding: 8px 12px; border-radius: 999px; }
+      .topnav a:hover { color: #fff; }
+      .topnav a[aria-current="page"] { background: #FF0066; color: #fff; }
+      .topnav .brand { color: #fff; font-family: "Archivo", sans-serif; font-weight: 900; font-size: 17px; letter-spacing: .02em; margin-right: auto; padding: 8px 0; }
+      .topnav .brand span { color: #FF0066; }
+    </style>
+  </head>
+  <body>
+    <nav class="topnav" aria-label="Navegação principal">
+      <div class="wrap">
+        <a class="brand" href="index.html">@ufu<span>_ia</span></a>
+        <a href="index.html">Cursos e Livros</a>
+        <a href="automacao.html">Planos</a>
+        <a href="clube.html">Clube ufu_ia</a>
+        <a href="camisetas.html">Loja</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-eyebrow">Guia gratuito da @ufu_ia</span>
+          <h1>5 automações que a página usa <span class="pink">todo dia</span> no Muse</h1>
+          <p class="hero-sub">Nada de teoria de guru. Isto aqui é o que roda a <strong>@ufu_ia</strong> de verdade, todo dia: o robô responde comentário, posta carrossel, sobe story, cobra a PF e fixa o comentário da loja. Tu vai ver o que cada automação faz, como pedir em linguagem normal e qual regra protege a conta.</p>
+          <div class="hero-facts">
+            <span><b>5 automações</b> reais</span>
+            <span><b>Comandos</b> prontos pra copiar</span>
+            <span><b>Regras</b> de permissão e limite</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="svc-section">
+        <h2>Antes de tudo: quem manda é tu</h2>
+        <p class="svc-note">O Muse não sai fazendo as coisas sozinho. Tudo depende de comando e permissão teus: tu diz o que quer, aprova o acesso à conta e define as regras, e isso fica salvo na base de conhecimento dele. Quer mudar o tom, o horário ou parar uma automação? Tu fala e ele obedece. É esse o segredo da página não virar bagunça: regra escrita uma vez, cumprida todo dia.</p>
+      </section>
+
+      <section class="svc-section">
+        <h2>1. Responder comentários no teu tom</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>O que faz</b><p>De hora em hora, o Muse lê os comentários novos dos teus posts e responde cada um no fio certo, com texto diferente pra cada pessoa, no tom que tu definiu. Apoiador recebe resposta de aliado, crítico recebe correção ou deboche, e comentário só com emoji ou hashtag ele pula.</p></div>
+          <div class="svc-card"><b>Como pedir</b><p>"Responde os comentários novos da minha conta de hora em hora, no meu tom, sem emoji e sem travessão. Pula comentário só com emoji, hashtag ou risada. Se eu já respondi na mão, não responde de novo."</p></div>
+          <div class="svc-card"><b>A regra que protege</b><p>O Instagram limita respostas por dia. Quando bate no limite, a automação continua pelo navegador ou espera a janela virar, sem forçar repetição. E da meia-noite às 8h ela dorme, igual gente.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>2. Postar carrossel na grade</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>O que faz</b><p>Nos horários da grade, o Muse pesquisa o tema, confere os fatos, monta os slides no padrão visual da página, escreve a legenda com gancho buscável e posta direto, sem tu aprovar um por um.</p></div>
+          <div class="svc-card"><b>Como pedir</b><p>"Todo dia às 8h posta um carrossel de política com 4 slides, fundo preto e rosa choque, legenda curta com uma pergunta no final e no máximo 5 hashtags. Confere os fatos antes de postar."</p></div>
+          <div class="svc-card"><b>A regra que protege</b><p>Legenda sem preço e sem link da bio: a oferta fica no último slide e no comentário fixado. E notícia ruim nunca vai seca, vai com contexto, ou não vai.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>3. Story todo dia, com a tua aprovação</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>O que faz</b><p>De manhã o Muse monta o story do dia, com a pergunta do dia e adesivo de link pra loja, e te entrega o rascunho. Story ele nunca publica sozinho: só sai depois do teu ok.</p></div>
+          <div class="svc-card"><b>Como pedir</b><p>"Todo dia de manhã prepara o story com a pergunta do dia e o adesivo da loja, e me manda o rascunho pra aprovar. Nunca publica story sem eu aprovar."</p></div>
+          <div class="svc-card"><b>A regra que protege</b><p>Separar o que pode rodar sozinho do que precisa do teu olho. Post de feed vai direto, story espera aprovação. Tu decide onde fica a trava.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>4. Cobrança diária com memória</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>O que faz</b><p>Todo dia às 18h30 sai a cobrança à PF sobre o laudo falso, com arte e legenda novas, contando os dias de silêncio. O Muse lembra o que já postou pra não repetir nem perder a conta dos dias.</p></div>
+          <div class="svc-card"><b>Como pedir</b><p>"Todo dia às 18h30 posta uma arte nova cobrando a PF, com o número do dia, sem repetir as anteriores. Se já postou hoje nesse horário, não posta de novo."</p></div>
+          <div class="svc-card"><b>A regra que protege</b><p>Só fato verificado entra na legenda, sem inventar processo, data ou declaração. Automação boa tem memória e tem limite.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>5. Comentário fixado da loja em todo post</h2>
+        <div class="svc-cards">
+          <div class="svc-card"><b>O que faz</b><p>Depois que o post sai, o Muse publica o comentário da loja com o link da bio e fixa no topo, rodando entre três textos pra não ficar repetitivo.</p></div>
+          <div class="svc-card"><b>Como pedir</b><p>"Depois de cada post, publica e fixa um comentário chamando pra loja no link da bio, alternando entre estes três textos."</p></div>
+          <div class="svc-card"><b>A regra que protege</b><p>A venda fica no comentário fixado e no último slide, não na legenda nem nas respostas aos comentários. Conversa é conversa, oferta é oferta.</p></div>
+        </div>
+      </section>
+
+      <section class="svc-section">
+        <h2>Os limites, sem enrolação</h2>
+        <p class="svc-note">Automação não é mágica. O Instagram tem limite diário de posts e de respostas, e quando bate, tem que esperar ou ir pelo caminho manual. O Muse não acessa a conta de outra pessoa, não compra seguidor e não manda spam pra estranho: quem faz isso perde a conta. O que ele faz é executar a tua rotina, no teu tom, com as tuas regras, todo dia, sem tu precisar estar acordado.</p>
+      </section>
+
+      <section class="svc-section svc-proof">
+        <h2>Quer montar isso na tua conta?</h2>
+        <p>Este guia mostra o que a @ufu_ia faz. O passo a passo completo, com as configurações, os comandos e os ajustes finos de cada automação, tá no curso <strong>Instagram no Automático</strong>, de R$ 97 por <strong>R$ 29,90</strong>. É o mesmo sistema que roda esta página, explicado pra tu montar na tua.</p>
+        <p><a class="btn btn-pink" href="https://pay.hotmart.com/D108803311F?off=44wu8wde" target="_blank" rel="noopener">Quero o curso por R$ 29,90</a></p>
+        <p>Prefere receber o kit pronto, com o passo a passo montado pro teu nicho? Vê os <a href="automacao.html">planos de automação</a>.</p>
+      </section>
+    </main>
+
+    <footer class="wrap svc-footer">
+      <p><a href="index.html">Cursos e Livros</a> · <a href="automacao.html">Planos</a> · <a href="clube.html">Clube ufu_ia</a> · <a href="camisetas.html">Loja</a> · <a href="https://www.instagram.com/ufu_ia" target="_blank" rel="noopener">@ufu_ia</a></p>
+      <p>Preços e cupons conforme a Hotmart no momento da compra.</p>
+    </footer>
+<style>
+      .svc-section { margin: 54px 0; }
+      .svc-section h2 { font-family: "Anton", sans-serif; font-size: clamp(28px, 4.5vw, 44px); text-transform: uppercase; margin: 0 0 20px; line-height: 1.05; }
+      .svc-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .svc-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .svc-card b { font-size: 18px; display: block; margin-bottom: 8px; }
+      .svc-card p { margin: 0; color: var(--muted); }
+      .svc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .svc-step { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .svc-num { display: inline-block; width: 38px; height: 38px; line-height: 38px; text-align: center; border-radius: 50%; background: var(--pink); color: #17030e; font-weight: 800; margin-bottom: 12px; }
+      .svc-step b { display: block; font-size: 18px; margin-bottom: 6px; }
+      .svc-step p { margin: 0; color: var(--muted); }
+      .svc-note { color: var(--muted); max-width: 56em; margin-top: 22px; }
+      .svc-faq p { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 0 0 12px; }
+      .svc-proof p { color: var(--muted); max-width: 56em; }
+      .svc-proof a { color: var(--pink-hot); }
+      .svc-footer { padding: 30px 20px 50px; color: var(--faint); text-align: center; }
+      .svc-footer a { color: var(--muted); }
+      .plan-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+      .plan-card { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 30px 26px; display: flex; flex-direction: column; }
+      .plan-featured { border: 2px solid var(--pink); box-shadow: 0 30px 70px rgba(255,46,136,.16); }
+      .plan-badge { align-self: flex-start; background: var(--pink); color: #fff; font-family: "Anton", sans-serif; letter-spacing: .1em; font-size: 13px; padding: 7px 12px; border-radius: 8px; text-transform: uppercase; margin: 0 0 16px; }
+      .plan-name { font-family: "Anton", sans-serif; font-size: 26px; text-transform: uppercase; margin: 0 0 6px; }
+      .plan-price { font-family: "Anton", sans-serif; font-size: 52px; line-height: 1; color: var(--pink); margin: 0 0 4px; }
+      .plan-sub { color: var(--faint); font-size: 14px; font-weight: 700; margin: 0 0 22px; }
+      .plan-card .specs { flex: 1; }
+      .plan-cta { margin-top: 8px; width: 100%; }
+      @media (max-width: 860px) { .plan-grid { grid-template-columns: 1fr; } }
+    </style>
+<script src="assistente-ufu-ia.js" defer></script>
+</body>
+</html>
