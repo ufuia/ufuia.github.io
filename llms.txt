@@ -7,6 +7,7 @@
 - Loja (camisetas, pôsteres, agenda, caneca, ecobag): https://ufuia.github.io/camisetas.html
 - Planos de automação do Instagram: https://ufuia.github.io/automacao.html
 - Clube de cupons: https://ufuia.github.io/clube.html
+- Guia grátis (5 automações no Muse): https://ufuia.github.io/guia-gratis.html
 - Instagram: https://www.instagram.com/ufu_ia/
 
 ## Cursos e livros digitais (Hotmart)
@@ -31,16 +32,19 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 ## Loja (Uma Penca)
 
-- 26 camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca).
-- 18 pôsteres a partir de R$ 44,60 (A5 R$ 44,60, A4 R$ 53,60, A3 R$ 72,60).
+- 118 produtos no ar, a partir de R$ 29,90.
+- 27 camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca).
+- 26 pôsteres a partir de R$ 44,60 (A5 R$ 44,60, A4 R$ 53,60, A3 R$ 72,60).
+- 27 canecas a R$ 66,60.
+- 27 ecobags a R$ 58,60.
+- 10 kits (5 de bottons e 5 de ímãs) a R$ 29,90.
 - Agenda 2027 @ufu_ia: R$ 68,60.
-- Caneca Cérebro @ufu_ia: R$ 66,60.
-- Ecobag @ufu_ia: R$ 58,60.
 - Loja: https://umapenca.com/ufuia
 
 ## Cupons
 
 - UFUIA: 20% OFF na loja Uma Penca, válido até 25/12/2026.
+- KIT10: 10% OFF levando 2 camisetas na loja Uma Penca, válido até 25/12/2026.
 
 ## Sobre a página
 
