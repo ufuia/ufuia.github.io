@@ -176,7 +176,8 @@
   var LINKS = {
     curso: 'https://go.hotmart.com/D108803311F',
     desbugando: 'https://pay.hotmart.com/S107908605O',
-    mestre: 'https://pay.hotmart.com/J100442977J?off=6pv4vx5u',
+    mestre: 'https://pay.hotmart.com/J100442977J?off=wi82v0u3',
+    guiaVideoIa: 'https://ufuia.github.io/guia-video-ia.html',
     biblia: 'https://pay.hotmart.com/H108806150D',
     inss: 'https://pay.hotmart.com/S108812266R',
     politica: 'https://pay.hotmart.com/M108859260U',
@@ -228,7 +229,7 @@
     {
       keys: ['caro', 'preco', 'preço', 'valor', 'quanto custa', 'pagamento', 'pix', 'boleto', 'cartao', 'cartão', 'garantia', 'reembolso'],
       answer: function () {
-        return 'Os preços da página: Desbugando R$ 10, os ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
+        return 'Os preços da página: Desbugando R$ 10, Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor, os outros ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
       }
     },
     {
@@ -244,9 +245,9 @@
       }
     },
     {
-      keys: ['humano', 'atendente', 'falar com alguem', 'falar com alguém', 'pietro'],
+      keys: ['humano', 'atendente', 'falar com alguem', 'falar com alguém'],
       answer: function () {
-        return 'Eu sou a assistente da página, não sou o Pietro. Mas anoto tudo que tu falar aqui e a equipe lê depois.<br><br>Se for urgente, chama no ' + link('Instagram @ufu_ia', LINKS.insta) + ' por DM. Senão, pode perguntar aqui que eu respondo na hora.';
+        return 'Eu sou a assistente da página, não sou uma pessoa. Mas anoto tudo que tu falar aqui e a equipe lê depois.<br><br>Se for urgente, chama no ' + link('Instagram @ufu_ia', LINKS.insta) + ' por DM. Senão, pode perguntar aqui que eu respondo na hora.';
       }
     },
     {
