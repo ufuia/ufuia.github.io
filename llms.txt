@@ -68,3 +68,7 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 ## Sobre a página
 
 A @ufu_ia é uma página de sátira política social-democrata e progressista, que publica carrosséis diários de política, tecnologia, história e psicologia, além de vídeos e charges com humor ácido e debochado.
+
+## Afiliados
+
+- Programa de afiliados @ufu_ia na Hotmart: comissão de 50% no curso Instagram no Automático e no Mestre dos Vídeos com IA (R$ 14,95 por venda na promoção de R$ 29,90), 50% nos ebooks A Bíblia e a Simulação, Política sem Juridiquês e INSS Sem Juridiquês (R$ 9,95 por venda a R$ 19,90) e 60% no Desbugando a Extrema Direita (R$ 6,00 por venda a R$ 10). Kit pronto de divulgação, bônus por meta e regras contra spam. Página: https://ufuia.github.io/afiliados.html
