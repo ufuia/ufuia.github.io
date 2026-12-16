@@ -9,6 +9,7 @@
 - Clube de cupons: https://ufuia.github.io/clube.html
 - Guia grátis (5 automações no Muse): https://ufuia.github.io/guia-gratis.html
 - Guia grátis de vídeo com IA (7 prompts prontos): https://ufuia.github.io/guia-video-ia.html
+- Guia grátis da escala 5x2 sem juridiquês (42 horas, duas folgas, salário mantido): https://ufuia.github.io/guia-escala-5x2.html
 - Instagram: https://www.instagram.com/ufu_ia/
 - Ação conjunta dos seguidores: https://ufuia.github.io/acao-conjunta.html (etapas 1 e 2, ninguém protocola nada ainda; fala de Demétrio Magnoli documentada, fala de Carlos Andreazza em verificação)
 - Afiliados: https://ufuia.github.io/afiliados.html
