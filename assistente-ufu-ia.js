@@ -62,7 +62,7 @@
     panel = el('div', null, '');
     panel.id = 'ufu-assistant-panel';
     panel.innerHTML =
-      '<div class="ufu-head"><div><b>Assistente da @ufu_ia</b>' +
+      '<div class="ufu-head"><div><b>Assistente da @ufu_ia</b> ' +
       '<span>Respondo sobre cursos, livros, loja, clube e automação.</span></div>' +
       '<button class="ufu-close" aria-label="Fechar">×</button></div>' +
       '<div class="ufu-body"></div>' +
