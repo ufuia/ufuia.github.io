@@ -1,5 +1,5 @@
 /* Assistente da @ufu_ia — responde sobre cursos, livros, loja, clube e automação.
-   Conhecimento embutido, atualizado em 11/12/2026. Sem chave de API, sem servidor:
+   Conhecimento embutido, atualizado em 18/12/2026. Sem chave de API, sem servidor:
    roda 100% no navegador. Conversas registradas no Google Forms (ver LOG_FORM). */
 (function () {
   'use strict';
@@ -168,18 +168,22 @@
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') logConversation(); });
   setTimeout(logConversation, 180000);
 
-  /* ---------- base de conhecimento (preços e links conferidos em 11/12/2026) ---------- */
-  var HOJE = new Date();
-  var CUPOM_VALIDO = HOJE <= new Date(2026, 11, 11, 23, 59, 59);
-  var PRECO_CURSO = CUPOM_VALIDO ? 'R$ 67 com o cupom LANCAMENTO67 (só até hoje, 11/12), depois cai pra R$ 29,90' : 'R$ 29,90 (de R$ 97)';
+  /* ---------- base de conhecimento (preços e links conferidos em 18/12/2026) ---------- */
+  var PRECO_CURSO = 'R$ 29,90 (de R$ 97), preço promocional direto no checkout, sem cupom';
 
   var LINKS = {
-    curso: 'https://go.hotmart.com/D108803311F',
+    curso: 'https://pay.hotmart.com/D108803311F?off=44wu8wde',
+    automacaoSemEnrolacao: 'https://pay.hotmart.com/G109036055S?checkoutMode=10',
     desbugando: 'https://pay.hotmart.com/S107908605O',
     mestre: 'https://pay.hotmart.com/J100442977J?off=wi82v0u3',
     guiaVideoIa: 'https://ufuia.github.io/guia-video-ia.html',
+    guiaAutomacoes: 'https://ufuia.github.io/guia-gratis.html',
+    guia5x2: 'https://ufuia.github.io/guia-escala-5x2.html',
+    guiaEstrategia: 'https://ufuia.github.io/estrategia-gratis-concurso-ufu.html',
+    professor: 'https://ufuia.github.io/concurso-professor-ufu.html',
+    recargaPay: 'https://recargapay.com.br/r/pieemi655-pWV',
     biblia: 'https://pay.hotmart.com/H108806150D',
-    inss: 'https://pay.hotmart.com/S108812266R',
+    inss: 'https://ufuia.github.io/inss-sem-juridiques.html',
     politica: 'https://pay.hotmart.com/M108859260U',
     loja: 'https://ufuia.github.io/camisetas.html',
     clube: 'https://ufuia.github.io/clube.html',
@@ -205,19 +209,25 @@
     {
       keys: ['livro', 'livros', 'ler', 'leitura', 'biblia', 'politica', 'inss', 'desbugando', 'mestre', '1984', 'manifesto', 'capital', 'metamorfose', 'vidas secas', 'revolucao'],
       answer: function () {
-        return 'Os livros da página, todos digitais e com garantia de 7 dias:<br>• ' + link('Desbugando a Extrema Direita', LINKS.desbugando) + ' — R$ 10<br>• ' + link('Mestre dos Vídeos com IA', LINKS.mestre) + ' — R$ 19,90<br>• ' + link('A Bíblia e a Simulação', LINKS.biblia) + ' — R$ 19,90<br>• ' + link('Política sem Juridiquês', LINKS.politica) + ' — R$ 19,90<br>• ' + link('INSS Sem Juridiquês', LINKS.inss) + ' — R$ 19,90 (lançamento em 05/01)<br><br>E os clássicos em promoção na Shopee ' + link('tão aqui na página', LINKS.livros) + ': 1984 por R$ 14,90, A Revolução dos Bichos por R$ 12,99 e mais. Qual tema tu quer?';
+        return 'Os livros da página, todos digitais e com garantia de 7 dias:<br>• ' + link('Desbugando a Extrema Direita', LINKS.desbugando) + ' — R$ 14,90<br>• ' + link('Automação sem Enrolação', LINKS.automacaoSemEnrolacao) + ' — R$ 37 (extra opcional Fluxos Extras, R$ 9,90)<br>• ' + link('Mestre dos Vídeos com IA', LINKS.mestre) + ' — de R$ 39,90 por R$ 29,90, cupom UFUIA10 sai R$ 26,91<br>• ' + link('A Bíblia e a Simulação', LINKS.biblia) + ' — R$ 19,90<br>• ' + link('Política sem Juridiquês', LINKS.politica) + ' — R$ 19,90<br>• ' + link('INSS Sem Juridiquês', LINKS.inss) + ' — R$ 19,90 (prévia, lançamento em 05/01/2027)<br>• ' + link('Professor Federal sem Enrolação', LINKS.professor) + ' — R$ 79,90 (extra opcional Kit Banca na Mão, R$ 19,90)<br><br>Qual tema tu quer?';
       }
     },
     {
       keys: ['camiseta', 'camisetas', 'caneca', 'ecobag', 'poster', 'pôster', 'loja', 'merch', 'agenda'],
       answer: function () {
-        return 'A ' + link('loja da @ufu_ia', LINKS.loja) + ' tem 118 produtos: camisetas, pôsteres, canecas, ecobags, kits e a agenda 2027, com as frases da página. Camiseta sai por R$ 79,22.<br><br>Usa o cupom UFUIA e ganha 20% off até 25/12. ' + link('Ver a loja', LINKS.loja) + '.';
+        return 'A ' + link('loja da @ufu_ia', LINKS.loja) + ' tem 118 produtos: camisetas, pôsteres, canecas, ecobags, kits e a agenda 2027, com as frases da página. Camiseta sai por R$ 79,22.<br><br>Usa o cupom UFUIA e ganha 20% off até 25/12/2026. Levando 2 camisetas, o KIT10 dá 10% off até 25/12/2026. ' + link('Ver a loja', LINKS.loja) + '.';
+      }
+    },
+    {
+      keys: ['guia gratuito', 'guia gratis', 'guia grátis', '5 automacoes', '5 automações', '7 prompts', 'escala 5x2', 'estrategia concurso', 'estratégia concurso'],
+      answer: function () {
+        return 'Tem 4 guias gratuitos, todos pelo mesmo caminho: preenche o formulário com nome, e-mail e consentimento e o PDF chega automaticamente no teu e-mail em poucos minutos, enviado por ufuiarti@gmail.com, sem ZIP e sem download direto.<br>• ' + link('5 automações no Muse', LINKS.guiaAutomacoes) + '<br>• ' + link('Vídeo com IA, 7 prompts', LINKS.guiaVideoIa) + '<br>• ' + link('Escala 5x2 sem juridiquês', LINKS.guia5x2) + '<br>• ' + link('Estratégia do concurso UFU', LINKS.guiaEstrategia) + '<br><br>Confere a caixa de entrada e o spam. Pra sair da lista, responde SAIR a qualquer e-mail.';
       }
     },
     {
       keys: ['clube', 'cupom', 'cupons', 'desconto', 'promocao', 'promoção'],
       answer: function () {
-        return 'O ' + link('Clube ufu_ia', LINKS.clube) + ' tá com lista de espera aberta: conteúdo exclusivo, grupo fechado, live mensal e enquetes.<br><br>E os cupons ativos agora: UFUIA dá 20% off na loja até 25/12 e KIT10 dá 10% off nos kits. ' + link('Entrar na lista de espera', LINKS.clube) + '.';
+        return 'O ' + link('Clube ufu_ia', LINKS.clube) + ' lança em 05/01/2027 como membro fundador e tá com lista de espera aberta, sem promessa de benefício inventado antes da data.<br><br>E os cupons ativos agora: UFUIA dá 20% off na loja Uma Penca até 25/12/2026, KIT10 dá 10% off levando 2 camisetas até 25/12/2026, UFUIA10 dá 10% off no Mestre dos Vídeos com IA e o convite do RecargaPay tá na página do clube, com bônus conforme a regra vigente no app, sem valor fixo prometido. ' + link('Entrar na lista de espera', LINKS.clube) + '.';
       }
     },
     {
@@ -229,13 +239,13 @@
     {
       keys: ['caro', 'preco', 'preço', 'valor', 'quanto custa', 'pagamento', 'pix', 'boleto', 'cartao', 'cartão', 'garantia', 'reembolso'],
       answer: function () {
-        return 'Os preços da página: Desbugando R$ 10, Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor, os outros ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 10', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
+        return 'Os preços da página: Desbugando R$ 14,90, Automação sem Enrolação R$ 37 (extra opcional R$ 9,90), Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor sai R$ 26,91, INSS Sem Juridiquês em prévia com lançamento em 05/01/2027 por R$ 19,90, Professor Federal sem Enrolação R$ 79,90 (extra opcional R$ 19,90), os outros ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 14,90', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
       }
     },
     {
       keys: ['quem e', 'quem é', 'o que e a', 'sobre a pagina', 'sobre a página'],
       answer: function () {
-        return 'A @ufu_ia é a página de humor e política no Instagram: sátira com dados, deboche e informação todo dia. O que tu vê aqui é a loja dela: cursos, livros e camisetas.<br><br>Segue lá no ' + link('Instagram @ufu_ia', LINKS.insta) + ' e, se quiser levar algo, o ' + link('Desbugando por R$ 10', LINKS.desbugando) + ' é o começo clássico.';
+        return 'A @ufu_ia é a página de humor e política no Instagram: sátira com dados, deboche e informação todo dia. O que tu vê aqui é a loja dela: cursos, livros e camisetas.<br><br>Segue lá no ' + link('Instagram @ufu_ia', LINKS.insta) + ' e, se quiser levar algo, o ' + link('Desbugando por R$ 14,90', LINKS.desbugando) + ' é o começo clássico.';
       }
     },
     {
@@ -253,13 +263,13 @@
     {
       keys: ['lula', 'bolsonaro', 'politica', 'noticia', 'notícia', 'deboche'],
       answer: function () {
-        return 'O deboche do dia tá no ' + link('Instagram @ufu_ia', LINKS.insta) + ', com carrossel, vídeo e charge todo dia.<br><br>E se tu quer desmontar fake news no argumento igual a página faz, o ' + link('Desbugando por R$ 10', LINKS.desbugando) + ' é o guia oficial.';
+        return 'O deboche do dia tá no ' + link('Instagram @ufu_ia', LINKS.insta) + ', com carrossel, vídeo e charge todo dia.<br><br>E se tu quer desmontar fake news no argumento igual a página faz, o ' + link('Desbugando por R$ 14,90', LINKS.desbugando) + ' é o guia oficial.';
       }
     },
     {
       keys: ['obrigado', 'obrigada', 'valeu', 'brigado'],
       answer: function () {
-        return 'Por nada! E aproveita: o ' + link('Desbugando tá R$ 10', LINKS.desbugando) + ' e a ' + link('loja tá com 20% off', LINKS.loja) + ' no cupom UFUIA até 25/12. Qualquer coisa, tô aqui.';
+        return 'Por nada! E aproveita: o ' + link('Desbugando tá R$ 14,90', LINKS.desbugando) + ' e a ' + link('loja tá com 20% off', LINKS.loja) + ' no cupom UFUIA até 25/12/2026. Qualquer coisa, tô aqui.';
       }
     },
     {
