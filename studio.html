@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://generativelanguage.googleapis.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<title>UFU IA Studio grátis: criar música, narração, reel e clipe com IA | @ufu_ia</title>
+<meta name="description" content="UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música, narração, reel com legenda e clipe musical com inteligência artificial, usando sua própria chave gratuita da Gemini.">
+<link rel="canonical" href="https://ufuia.github.io/studio.html">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="@ufu_ia">
+<meta property="og:title" content="UFU IA Studio grátis: música, narração, reel e clipe com IA">
+<meta property="og:description" content="Crie música, narração, reel e clipe com IA usando sua chave gratuita da Gemini, guardada só no seu navegador.">
+<meta property="og:url" content="https://ufuia.github.io/studio.html">
+<meta property="og:image" content="https://ufuia.github.io/assets/mascote-cerebro-rosa.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"UFU IA Studio","url":"https://ufuia.github.io/studio.html","applicationCategory":"MultimediaApplication","operatingSystem":"Web","inLanguage":"pt-BR","description":"UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música, narração, reel com legenda e clipe musical com inteligência artificial, usando a chave gratuita da Gemini do próprio usuário, guardada só no navegador dele.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"brand":{"@type":"Brand","name":"@ufu_ia"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"O UFU IA Studio é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim. A página é gratuita e usa a faixa gratuita da Gemini com a chave do próprio usuário, criada no AI Studio."}},
+{"@type":"Question","name":"Minha chave da Gemini fica onde?","acceptedAnswer":{"@type":"Answer","text":"Só no navegador do seu aparelho. A página não tem servidor, não recebe sua chave e tem botão para apagar a chave salva."}},
+{"@type":"Question","name":"O que dá para criar no Studio?","acceptedAnswer":{"@type":"Answer","text":"Música com letra e batida, narração em áudio, reel vertical com cenas e legenda, e clipe musical a partir de uma música enviada."}},
+{"@type":"Question","name":"Meu roteiro e meu áudio vão para onde?","acceptedAnswer":{"@type":"Answer","text":"Para a Gemini, pela sua conta do Google, quando você clica em gerar. Nada passa por servidor da @ufu_ia."}},
+{"@type":"Question","name":"Preciso instalar alguma coisa?","acceptedAnswer":{"@type":"Answer","text":"Não. Funciona no navegador do celular ou do computador. Só precisa da chave gratuita da Gemini."}},
+{"@type":"Question","name":"A cota gratuita acaba?","acceptedAnswer":{"@type":"Answer","text":"A faixa gratuita tem limite diário por projeto e reseta todo dia. Se acabar, espere o reset ou use outro projeto seu."}}
+]}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0D0D0D;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+img{max-width:100%;height:auto}a{color:#FF0066}.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.topnav{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.95);border-bottom:1px solid #222}
+.topnav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;white-space:nowrap;padding:10px 16px;scrollbar-width:none}
+.topnav a{flex:0 0 auto;color:#bdbdbd;text-decoration:none;font-weight:800;font-size:14px;padding:8px 12px;border-radius:999px}
+.topnav a[aria-current]{background:#FF0066;color:#fff}.brand{color:#fff!important;font-weight:900;font-size:17px;margin-right:auto;padding-left:0!important}
+.brand span{color:#FF0066}.hero{display:flex;gap:18px;align-items:center;padding:22px 0 6px}.hero img{width:110px;border-radius:20px}
+h1{font-size:clamp(26px,5vw,42px);line-height:1.05;margin:0 0 8px}h1 span{color:#FF0066}.sub{color:#cfcfcf;max-width:680px;line-height:1.5}
+.card{background:#161616;border:1px solid #2a2a2a;border-radius:18px;padding:18px;margin:16px 0}
+.card h2{margin:0 0 10px;font-size:19px}label{display:block;font-size:13px;font-weight:800;color:#ddd;margin:12px 0 6px}
+input,select,textarea{width:100%;background:#0D0D0D;border:1px solid #333;border-radius:12px;color:#fff;padding:12px;font-size:15px}
+textarea{min-height:130px;resize:vertical}button{cursor:pointer;border:0;border-radius:999px;padding:12px 18px;font-weight:900;font-size:14px;background:#262626;color:#fff}
+button.primary{background:#FF0066;color:#fff}button:disabled{opacity:.45;cursor:wait}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1}.row .shrink{flex:0 0 auto}.tabs{display:flex;gap:8px;overflow-x:auto;padding:6px 0;scrollbar-width:none}
+.tabs button{flex:0 0 auto}.tabs button[aria-selected="true"]{background:#FF0066}.panel{display:none}.panel.on{display:block}
+.note{color:#bbb;font-size:14px;line-height:1.55}.warn{background:#2a0a18;border:1px solid #FF0066;border-radius:14px;padding:12px 14px;color:#ffd7e8;font-size:14px;line-height:1.55}
+.ok{color:#7dffb0;font-size:14px;font-weight:700}.err{color:#ff8fa8;font-size:14px;font-weight:700;white-space:pre-wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.scene{background:#0D0D0D;border:1px solid #333;border-radius:14px;padding:10px}
+.scene img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;width:100%;background:#222}.scene p{font-size:12px;color:#ccc;line-height:1.45}
+video,audio{width:100%;border-radius:14px;margin:10px 0}video{max-width:360px;display:block}
+details{border:1px solid #2a2a2a;border-radius:14px;padding:14px;margin:10px 0;background:#121212}summary{font-weight:900;cursor:pointer}
+.ficha li{margin:6px 0;color:#ddd}footer{color:#999;font-size:13px;padding:26px 16px;text-align:center}
+#toast{position:fixed;top:14px;right:14px;z-index:99;background:#1d1d1d;border:1px solid #FF0066;border-radius:14px;padding:12px 16px;font-weight:800;display:none;max-width:88vw}
+input[type=range]{padding:0}.small{font-size:12px;color:#aaa}
+@media(max-width:640px){.hero{align-items:flex-start}.hero img{width:78px}.row>*{flex:1 1 100%}.row .shrink{flex:1 1 auto}}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Navegação principal"><div class="wrap">
+<a class="brand" href="index.html">@ufu_<span>ia</span></a>
+<a href="index.html">Cursos e Livros</a><a href="studio.html" aria-current="page">Studio grátis</a>
+<a href="clube.html">Clube ufu_ia</a><a href="afiliados.html">Afiliados</a><a href="privacidade.html">Privacidade</a>
+</div></nav>
+<main class="wrap">
+<section class="hero">
+<img src="assets/mascote-cerebro-rosa.webp" alt="Mascote da @ufu_ia: cérebro rosa de óculos" width="1200" height="1200">
+<div><h1>UFU IA <span>Studio</span></h1>
+<p class="sub">UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música, narração, reel com legenda e clipe musical com inteligência artificial, usando sua própria chave gratuita da Gemini, guardada só no seu navegador.</p></div>
+</section>
+
+<section class="card" id="chave-card">
+<h2>Sua chave gratuita da Gemini</h2>
+<p class="note">Sem chave, nada gera. Pegar a sua leva menos de um minuto e não pede cartão:</p>
+<ol class="note">
+<li>Abra <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> e entre com sua conta Google.</li>
+<li>Clique em criar chave de API e copie a chave gerada.</li>
+<li>Cole aqui embaixo e salve. Pronto, a cota gratuita é da sua conta.</li>
+</ol>
+<label for="apiKey">Chave da Gemini</label>
+<div class="row"><input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="Cole sua chave aqui">
+<button class="primary shrink" id="saveKey" type="button">Salvar no meu navegador</button>
+<button class="shrink" id="deleteKey" type="button">Apagar chave</button></div>
+<p class="ok" id="keyStatus"></p>
+<p class="warn">Sua chave fica salva só neste navegador, neste aparelho. Esta página não tem servidor, não recebe sua chave e não envia sua chave para ninguém além da Gemini, quando você clica em gerar. Seu roteiro, sua letra e seu áudio também vão para a Gemini pela sua conta do Google. Nunca cole sua chave em outro site que peça isso em nome da @ufu_ia.</p>
+</section>
+
+<section class="card">
+<div class="row"><div><h2 style="margin:0">Projetos neste navegador</h2><p class="small">Salva roteiro, letra e configurações aqui mesmo, sem nuvem e sem conta.</p></div>
+<button class="shrink" id="saveProject" type="button">Salvar projeto</button></div>
+<div id="projects" class="note"></div>
+</section>
+
+<div class="tabs" role="tablist" aria-label="Ferramentas do Studio">
+<button role="tab" data-tab="musica" aria-selected="true" type="button">Criar Música</button>
+<button role="tab" data-tab="audio" aria-selected="false" type="button">Só Áudio</button>
+<button role="tab" data-tab="reel" aria-selected="false" type="button">Reel</button>
+<button role="tab" data-tab="clipe" aria-selected="false" type="button">Clipe Musical</button>
+</div>
+<p class="err" id="error"></p><p class="note" id="status"></p>
+
+<section class="card panel on" id="panel-musica">
+<h2>Estúdio Musical com IA</h2>
+<div class="row"><div><label for="songTitle">Nome da música</label><input id="songTitle" placeholder="Ex: Noite em Udi"></div>
+<div><label for="songTheme">Tema</label><input id="songTheme" placeholder="Ex: superação, UFU, Timão"></div></div>
+<div class="row"><div><label for="songGenre">Estilo musical</label><select id="songGenre"></select></div>
+<div><label for="songVoice">Voz</label><select id="songVoice"></select></div>
+<button class="shrink" id="previewSongVoice" type="button">Ouvir voz</button></div>
+<label for="lyricsMode">Como criar a letra</label>
+<select id="lyricsMode"><option value="auto">IA cria tudo</option><option value="keywords">Palavras obrigatórias</option><option value="full">Minha letra completa</option></select>
+<label for="songKeywords">Palavras ou frases obrigatórias</label>
+<input id="songKeywords" placeholder="Ex: Uberlândia, café quente, madrugada">
+<label for="songLyrics">Letra, editável</label>
+<textarea id="songLyrics" placeholder="Gere a letra para revisar antes, cole a sua, ou produza direto que a IA cria na hora."></textarea>
+<div class="row"><button id="genLyrics" type="button">Gerar letra</button><button id="polishLyrics" type="button">Lapidar rimas</button></div>
+<label for="beatVolume">Volume do instrumental: <span id="beatLabel">45%</span></label>
+<input id="beatVolume" type="range" min="0" max="0.85" step="0.05" value="0.45">
+<p class="small">Zero é só voz. A batida é sintetizada no seu aparelho e mixada com o vocal.</p>
+<button class="primary" id="produceSong" type="button">Produzir música completa</button>
+<div id="songResult"></div>
+</section>
+
+<section class="card panel" id="panel-audio">
+<h2>Narração em áudio</h2>
+<label for="scriptAudio">Roteiro</label>
+<textarea id="scriptAudio" placeholder="Digite o texto ou uma ideia rápida e use a magia no roteiro."></textarea>
+<div class="row"><div><label for="voiceAudio">Voz</label><select id="voiceAudio"></select></div>
+<button class="shrink" id="previewVoiceAudio" type="button">Ouvir voz</button></div>
+<div class="row"><button id="enhanceAudio" type="button">Magia no roteiro</button>
+<button class="primary" id="genAudio" type="button">Gerar áudio</button></div>
+<div id="audioResult"></div>
+</section>
+
+<section class="card panel" id="panel-reel">
+<h2>Reel com cenas e legenda</h2>
+<label for="scriptReel">Roteiro do reel</label>
+<textarea id="scriptReel" placeholder="Escreva o roteiro ou jogue uma ideia e use a magia."></textarea>
+<div class="row"><div><label for="voiceReel">Narração</label><select id="voiceReel"></select></div>
+<button class="shrink" id="previewVoiceReel" type="button">Ouvir voz</button></div>
+<div class="row"><button id="enhanceReel" type="button">Magia no roteiro</button>
+<button class="primary" id="genReel" type="button">Criar cenas do reel</button></div>
+</section>
+
+<section class="card panel" id="panel-clipe">
+<h2>Clipe musical</h2>
+<label for="musicFile">Música do seu aparelho, até 18 MB</label>
+<input id="musicFile" type="file" accept="audio/*">
+<label for="clipLyrics">Letra da música, opcional, ajuda a sincronizar as cenas</label>
+<textarea id="clipLyrics" placeholder="Cole a letra se tiver."></textarea>
+<button class="primary" id="genClip" type="button">Criar storyboard do clipe</button>
+</section>
+
+<section class="card" id="visual-card">
+<h2>Visual das cenas</h2>
+<div class="row"><div><label for="imageStyle">Estilo de imagem</label><select id="imageStyle"></select></div>
+<div><label for="fontSel">Fonte da legenda</label><select id="fontSel"></select></div>
+<div><label for="colorSel">Cor da legenda</label><select id="colorSel"></select></div></div>
+<label><input id="includeMascot" type="checkbox" checked style="width:auto"> Incluir cérebro rosa de óculos e assinatura ufu_ia nas cenas</label>
+</section>
+
+<section class="card" id="director-card" hidden>
+<h2>Mesa de diretor</h2>
+<p class="note">Confira cada cena. Dá para editar o comando da imagem e regerar só aquela cena antes de renderizar.</p>
+<div class="grid" id="scenes"></div>
+<div class="row" style="margin-top:14px"><button class="primary" id="renderVideo" type="button">Renderizar vídeo</button>
+<button id="genCaption" type="button">Gerar legenda do post</button></div>
+<label for="caption">Legenda do post</label><textarea id="caption" style="min-height:90px"></textarea>
+<button id="copyCaption" type="button">Copiar legenda</button>
+<div id="videoResult"></div>
+<canvas id="canvas" width="540" height="960" hidden></canvas>
+</section>
+
+<section class="card">
+<h2>Ficha técnica</h2>
+<ul class="ficha">
+<li><strong>Nome:</strong> UFU IA Studio</li><li><strong>Marca:</strong> @ufu_ia</li>
+<li><strong>Formato:</strong> ferramenta web gratuita, sem instalação</li>
+<li><strong>Preço:</strong> R$ 0, com chave gratuita da Gemini do próprio usuário</li>
+<li><strong>Funções:</strong> música, narração, reel com legenda e clipe musical</li>
+<li><strong>Privacidade:</strong> chave e projetos só no navegador do usuário, sem servidor da @ufu_ia</li>
+</ul>
+<h2>Para quem é e para quem não é</h2>
+<p class="note">É para quem quer testar música, narração e vídeo curto com IA pelo celular, sem pagar ferramenta. Não é para quem quer geração ilimitada sem conta Google, porque a cota gratuita diária é da sua chave e pode acabar no dia.</p>
+</section>
+
+<section class="card">
+<h2>Perguntas frequentes</h2>
+<details><summary>O UFU IA Studio é grátis?</summary><p class="note">Sim. A página é gratuita e usa a faixa gratuita da Gemini com a chave do próprio usuário, criada no AI Studio.</p></details>
+<details><summary>Minha chave da Gemini fica onde?</summary><p class="note">Só no navegador do seu aparelho. A página não tem servidor, não recebe sua chave e tem botão para apagar a chave salva.</p></details>
+<details><summary>O que dá para criar no Studio?</summary><p class="note">Música com letra e batida, narração em áudio, reel vertical com cenas e legenda, e clipe musical a partir de uma música enviada.</p></details>
+<details><summary>Meu roteiro e meu áudio vão para onde?</summary><p class="note">Para a Gemini, pela sua conta do Google, quando você clica em gerar. Nada passa por servidor da @ufu_ia.</p></details>
+<details><summary>Preciso instalar alguma coisa?</summary><p class="note">Não. Funciona no navegador do celular ou do computador. Só precisa da chave gratuita da Gemini.</p></details>
+<details><summary>A cota gratuita acaba?</summary><p class="note">A faixa gratuita tem limite diário por projeto e reseta todo dia. Se acabar, espere o reset ou use outro projeto seu.</p></details>
+</section>
+</main>
+<footer>@ufu_ia · Studio gratuito · <a href="privacidade.html">Privacidade</a> · Suporte ufuiarti@gmail.com</footer>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const VOICES=[
+{id:"Mineiro_Udi",name:"Mineiro de Uberlândia (Masc)",baseVoice:"Zephyr"},
+{id:"Suspense",name:"Suspense Investigativo (Masc)",baseVoice:"Charon"},
+{id:"Aoede_Vuka",name:"Institucional Vuka (Fem)",baseVoice:"Aoede"},
+{id:"Charon_Vuka",name:"Institucional Vuka (Masc)",baseVoice:"Charon"},
+{id:"Galvao",name:"Narrador Esportivo (Galvão Style)",baseVoice:"Iapetus"},
+{id:"Iapetus",name:"O Hétero Top (Masc)",baseVoice:"Iapetus"},
+{id:"Fenrir",name:"O Cínico Raiz (Masc)",baseVoice:"Fenrir"},
+{id:"Kore",name:"A Debochada (Fem)",baseVoice:"Kore"},
+{id:"Zephyr",name:"O Locutor Padrão (Masc)",baseVoice:"Zephyr"},
+{id:"Puck_Cantor",name:"Vocal Pop / Trap Energético",baseVoice:"Puck"},
+{id:"Sulafat_Cantora",name:"Vocal Melódico Quente (Fem)",baseVoice:"Sulafat"}];
+const IMAGE_STYLES=[
+{id:"ufu_smart",name:"Arte Inteligente UFU_IA",promptBoost:"conceptual intelligent digital art, bold editorial illustration, vivid neon accents, ultra-detailed modern aesthetic, striking composition, dramatic lighting"},
+{id:"gta_vi",name:"GTA VI (Vice City)",promptBoost:"Grand Theft Auto VI official cover art style, Rockstar Games vector illustration aesthetic, Vice City neon pink and sunset orange palette, palm trees, sharp cel-shaded highlights, glossy modern graphic novel look"},
+{id:"cyberpunk",name:"Cyberpunk Futurista",promptBoost:"cyberpunk 2077 aesthetic, futuristic neon metropolis, rain-slicked reflections, cyan and magenta lighting, hyper-detailed sci-fi cinematic atmosphere"},
+{id:"pixar_3d",name:"Animação 3D (Pixar)",promptBoost:"Pixar and Disney 3D animation movie still, Octane render, stylized expressive lighting, rich subsurface scattering, cinematic depth of field, ultra-clean 3D art"},
+{id:"anime",name:"Anime Moderno",promptBoost:"high-budget modern Japanese anime key visual, Makoto Shinkai and MAPPA studio style, dramatic sky lighting, crisp lineart, vibrant cinematic anime aesthetic"},
+{id:"photorealistic",name:"Cinema Fotorealista",promptBoost:"award-winning cinematography film still, shot on ARRI Alexa 65, 35mm anamorphic lens, photorealistic textures, moody volumetric lighting, ultra-sharp 8K detail"},
+{id:"comic_hq",name:"Quadrinhos / HQ",promptBoost:"Spider-Verse and modern comic book art style, halftone dots, bold dynamic ink lines, vibrant pop-art color bursts, dramatic comic panel composition"},
+{id:"noir_suspense",name:"Suspense Noir",promptBoost:"dark neo-noir thriller cinematography, heavy chiaroscuro shadows, misty night atmosphere, moody desaturated tones with a single striking accent color"},
+{id:"pixel_art",name:"Pixel Art Retrô",promptBoost:"masterpiece 16-bit retro pixel art illustration, rich dithering, vibrant arcade color palette, detailed nostalgic video game scene"}];
+const MUSIC_GENRES=[
+{id:"trap",name:"Trap / Rap Pesado",bpm:138,mood:"batida pesada de 808, flow rimado e atitude",chords:[110,130.81,146.83,98],wave:"sawtooth"},
+{id:"funk_br",name:"Funk Brasileiro (Mandela/BH)",bpm:130,mood:"batidão envolvente, refrão chiclete e swing brasileiro",chords:[98,98,116.54,110],wave:"square"},
+{id:"phonk",name:"Phonk / Drift",bpm:126,mood:"energia acelerada, cowbell marcante e grave distorcido",chords:[110,103.83,98,92.5],wave:"sawtooth"},
+{id:"pop_eletronico",name:"Pop / Eletrônico Viral",bpm:124,mood:"vibrante, dançante, refrão explosivo e moderno",chords:[130.81,146.83,164.81,110],wave:"triangle"},
+{id:"lofi",name:"Lo-Fi / Rap Acústico",bpm:84,mood:"relaxante, poético, reflexivo e atmosférico",chords:[174.61,164.81,146.83,130.81],wave:"sine"},
+{id:"sertanejo",name:"Sertanejo Universitário",bpm:98,mood:"sofrência animada, emoção forte e refrão fácil de cantar junto",chords:[146.83,164.81,196,146.83],wave:"triangle"},
+{id:"rock",name:"Rock / Metal Alternativo",bpm:122,mood:"intenso, rebelde, energia de guitarra e impacto",chords:[82.41,98,110,87.31],wave:"sawtooth"},
+{id:"pagode",name:"Pagode / Samba Swing",bpm:102,mood:"alegre, cadenciado, resenha brasileira e refrão contagiante",chords:[130.81,164.81,146.83,196],wave:"triangle"}];
+const FONTS=[{id:"system-ui, sans-serif",name:"Moderno Punchy"},{id:"'Arial Narrow', sans-serif",name:"Estilo Dinâmico"},{id:"Verdana, sans-serif",name:"Tech Arredondada"},{id:"'Comic Sans MS', cursive",name:"Ironic Comic"}];
+const COLORS=[{id:"#FFE800",name:"Amarelo Viral"},{id:"#00FF00",name:"Verde Hacker"},{id:"#FF0055",name:"Rosa Tech"},{id:"#00E5FF",name:"Ciano Gelado"},{id:"#FFFFFF",name:"Branco"}];
+let activeTab='musica',chunks=[],decodedMusic=null,songBlob=null,videoBlob=null,audioCtx=null;
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',4200)}
+function setError(m){$('error').textContent=m||''}function setStatus(m){$('status').textContent=m||''}
+function fill(sel,items,label){sel.textContent='';items.forEach(i=>{const o=document.createElement('option');o.value=i.id;o.textContent=label(i);sel.appendChild(o)})}
+fill($('songGenre'),MUSIC_GENRES,g=>g.name+' ('+g.bpm+' BPM)');
+['songVoice','voiceAudio','voiceReel'].forEach(id=>fill($(id),VOICES,v=>v.name));
+$('songVoice').value='Puck_Cantor';
+fill($('imageStyle'),IMAGE_STYLES,s=>s.name);$('imageStyle').value='gta_vi';
+fill($('fontSel'),FONTS,f=>f.name);fill($('colorSel'),COLORS,c=>c.name);
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ activeTab=b.dataset.tab;
+ document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));
+ document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='panel-'+activeTab));
+ setError('');}));
+$('beatVolume').addEventListener('input',e=>$('beatLabel').textContent=Math.round(e.target.value*100)+'%');
+/* Chave: só localStorage deste navegador, nunca embutida */
+const KEY='ufu_studio_gemini_key';
+function refreshKey(){const k=localStorage.getItem(KEY);$('keyStatus').textContent=k?'Chave salva neste navegador. Pode gerar.':'Nenhuma chave salva ainda.';$('apiKey').value=k?'••••••••••••':''}
+$('saveKey').addEventListener('click',()=>{const v=$('apiKey').value.trim();
+ if(!v||v.startsWith('•')){toast('Cole a chave antes de salvar.');return}
+ localStorage.setItem(KEY,v);refreshKey();toast('Chave salva só neste navegador.')});
+$('deleteKey').addEventListener('click',()=>{localStorage.removeItem(KEY);$('apiKey').value='';refreshKey();toast('Chave apagada deste navegador.')});
+refreshKey();
+function apiKey(){const k=localStorage.getItem(KEY);if(!k)throw new Error('Cole e salve sua chave gratuita da Gemini primeiro, no topo da página.');return k}
+async function gemini(model,body){
+ const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{
+  method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':apiKey()},body:JSON.stringify(body)});
+ const data=await r.json().catch(()=>({}));
+ if(!r.ok)throw new Error((data.error&&data.error.message)||('Erro '+r.status+' na Gemini. Confira a chave e a cota do dia.'));
+ return data}
+async function retry(fn){let last;for(let i=0;i<3;i++){try{return await fn()}catch(e){last=e;await new Promise(r=>setTimeout(r,1000*(i+1)))}}throw last}
+async function geminiText(prompt,json){
+ const d=await gemini('gemini-3-flash-preview',{contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:json?'application/json':'text/plain'}});
+ const t=d.candidates&&d.candidates[0]&&d.candidates[0].content&&d.candidates[0].content.parts&&d.candidates[0].content.parts[0]&&d.candidates[0].content.parts[0].text;
+ if(!t)throw new Error('A Gemini devolveu resposta vazia. Tente de novo.');return t}
+function busy(on){document.querySelectorAll('button').forEach(b=>b.disabled=on)}
+async function run(label,fn){setError('');setStatus(label);busy(true);
+ try{await fn();setStatus('')}catch(e){setError(e.message);setStatus('')}finally{busy(false)}}
+/* Projetos locais, sem Firebase */
+const PKEY='ufu_studio_projects';
+function projects(){try{return JSON.parse(localStorage.getItem(PKEY)||'[]')}catch(e){return[]}}
+function renderProjects(){const box=$('projects');box.textContent='';const list=projects();
+ if(!list.length){box.textContent='Nenhum projeto salvo ainda.';return}
+ list.forEach((p,i)=>{const row=document.createElement('div');row.className='row';
+  const name=document.createElement('span');name.textContent=p.title+' · '+p.tab;
+  const load=document.createElement('button');load.type='button';load.className='shrink';load.textContent='Abrir';
+  load.addEventListener('click',()=>loadProject(p));
+  const del=document.createElement('button');del.type='button';del.className='shrink';del.textContent='Apagar';
+  del.addEventListener('click',()=>{const l=projects();l.splice(i,1);localStorage.setItem(PKEY,JSON.stringify(l));renderProjects()});
+  row.append(name,load,del);box.appendChild(row)})}
+function snapshot(){return{tab:activeTab,title:$('songTitle').value||$('scriptAudio').value.slice(0,32)||$('scriptReel').value.slice(0,32)||'Projeto UFU IA Studio',
+ songTitle:$('songTitle').value,songTheme:$('songTheme').value,songGenre:$('songGenre').value,songVoice:$('songVoice').value,
+ lyricsMode:$('lyricsMode').value,songKeywords:$('songKeywords').value,songLyrics:$('songLyrics').value,
+ scriptAudio:$('scriptAudio').value,scriptReel:$('scriptReel').value,voiceAudio:$('voiceAudio').value,voiceReel:$('voiceReel').value,
+ clipLyrics:$('clipLyrics').value,imageStyle:$('imageStyle').value,font:$('fontSel').value,color:$('colorSel').value,mascot:$('includeMascot').checked}}
+function loadProject(p){Object.entries({songTitle:p.songTitle,songTheme:p.songTheme,songKeywords:p.songKeywords,songLyrics:p.songLyrics,
+ scriptAudio:p.scriptAudio,scriptReel:p.scriptReel,clipLyrics:p.clipLyrics}).forEach(([id,v])=>{if(v!==undefined)$(id).value=v});
+ [['songGenre',p.songGenre],['songVoice',p.songVoice],['lyricsMode',p.lyricsMode],['voiceAudio',p.voiceAudio],['voiceReel',p.voiceReel],
+ ['imageStyle',p.imageStyle],['fontSel',p.font],['colorSel',p.color]].forEach(([id,v])=>{if(v)$(id).value=v});
+ if(typeof p.mascot==='boolean')$('includeMascot').checked=p.mascot;
+ const btn=document.querySelector('.tabs button[data-tab="'+p.tab+'"]');if(btn)btn.click();toast('Projeto aberto.')}
+$('saveProject').addEventListener('click',()=>{const l=projects();l.unshift(snapshot());
+ localStorage.setItem(PKEY,JSON.stringify(l.slice(0,30)));renderProjects();toast('Projeto salvo neste navegador.')});
+renderProjects();
+/* Áudio utilitário, do original */
+function b64ToBuffer(b64){const bin=atob(b64),bytes=new Uint8Array(bin.length);
+ for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return bytes.buffer}
+function wavBlobFromPcm(pcm,sampleRate){const buf=new ArrayBuffer(44+pcm.length),v=new DataView(buf);
+ const ws=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+ ws(0,'RIFF');v.setUint32(4,36+pcm.length,true);ws(8,'WAVE');ws(12,'fmt ');
+ v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+ v.setUint32(24,sampleRate,true);v.setUint32(28,sampleRate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);
+ ws(36,'data');v.setUint32(40,pcm.length,true);
+ const pcmView=new Int16Array(pcm.buffer,pcm.byteOffset,pcm.byteLength/2);
+ for(let i=0;i<pcmView.length;i++)v.setInt16(44+i*2,pcmView[i],true);
+ return new Blob([buf],{type:'audio/wav'})}
+function wavBlobFromBuffer(ab){const ch=ab.numberOfChannels,sr=ab.sampleRate,len=ab.length*ch*2;
+ const buf=new ArrayBuffer(44+len),v=new DataView(buf);
+ const ws=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+ ws(0,'RIFF');v.setUint32(4,36+len,true);ws(8,'WAVE');ws(12,'fmt ');
+ v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,ch,true);
+ v.setUint32(24,sr,true);v.setUint32(28,sr*ch*2,true);v.setUint16(32,ch*2,true);v.setUint16(34,16,true);
+ ws(36,'data');v.setUint32(40,len,true);
+ const chans=[];for(let c=0;c<ch;c++)chans.push(ab.getChannelData(c));
+ let off=44;for(let i=0;i<ab.length;i++)for(let c=0;c<ch;c++){
+  const s=Math.max(-1,Math.min(1,chans[c][i]));v.setInt16(off,s<0?s*0x8000:s*0x7FFF,true);off+=2}
+ return new Blob([buf],{type:'audio/wav'})}
+async function ensureAudio(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')await audioCtx.resume();return audioCtx}
+async function ttsBuffer(text,voiceId,genreId){
+ const voice=VOICES.find(v=>v.id===voiceId)||VOICES[0];
+ const clean=text.replace(/\[.*?\]/g,'').replace(/\n{2,}/g,'\n').trim();
+ let prompt='Fale de forma clara e direta. Leia o EXATO texto a seguir: '+clean;
+ if(genreId){const g=MUSIC_GENRES.find(x=>x.id===genreId)||MUSIC_GENRES[0];
+  prompt='Cante ou interprete de forma extremamente musical, rítmica e cadenciada no estilo '+g.name+' ('+g.mood+'), respeitando rimas, pausas e emoção do refrão. Interprete a EXATA letra a seguir:\n'+clean}
+ else if(voiceId==='Galvao')prompt='Fale EXTREMAMENTE RÁPIDO, ritmo vibrante de narrador esportivo brasileiro em final de campeonato. Leia o EXATO texto a seguir: '+clean;
+ else if(voiceId==='Mineiro_Udi')prompt='Fale com sotaque mineiro natural de Uberlândia, puxando levemente o R, tom descontraído e amigável. Leia o EXATO texto a seguir: '+clean;
+ else if(voiceId==='Suspense')prompt='Leia com suspense profundo, sombrio e misterioso, pausas dramáticas de documentário investigativo. Leia o EXATO texto a seguir: '+clean;
+ else if(voiceId==='Kore')prompt='Fale com tom debochado, sarcástico e cheio de atitude. Leia o EXATO texto a seguir: '+clean;
+ else if(voiceId==='Fenrir')prompt='Fale com tom extremamente cínico, irônico e ácido. Leia o EXATO texto a seguir: '+clean;
+ const d=await gemini('gemini-2.5-flash-preview-tts',{contents:[{parts:[{text:prompt}]}],
+  generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:voice.baseVoice}}}}});
+ const inline=d.candidates&&d.candidates[0]&&d.candidates[0].content&&d.candidates[0].content.parts&&d.candidates[0].content.parts[0]&&d.candidates[0].content.parts[0].inlineData;
+ if(!inline||!inline.data)throw new Error('A API de voz não devolveu áudio.');
+ const m=(inline.mimeType||'').match(/rate=(\d+)/);
+ return wavBlobFromPcm(new Uint8Array(b64ToBuffer(inline.data)),m?parseInt(m[1],10):24000).arrayBuffer()}
+async function previewVoice(voiceId){await run('Gerando prévia da voz...',async()=>{
+ const buf=await retry(()=>ttsBuffer('Teste de voz concluído no UFU IA Studio. Tudo pronto para criar.',voiceId));
+ const ctx=await ensureAudio();const ab=await ctx.decodeAudioData(buf.slice(0));
+ const src=ctx.createBufferSource();src.buffer=ab;src.connect(ctx.destination);src.start()})}
+$('previewSongVoice').addEventListener('click',()=>previewVoice($('songVoice').value));
+$('previewVoiceAudio').addEventListener('click',()=>previewVoice($('voiceAudio').value));
+$('previewVoiceReel').addEventListener('click',()=>previewVoice($('voiceReel').value));
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function showAudio(box,blob,name){box.textContent='';const url=URL.createObjectURL(blob);
+ const audio=document.createElement('audio');audio.controls=true;audio.src=url;
+ const row=document.createElement('div');row.className='row';
+ const dl=document.createElement('button');dl.type='button';dl.className='primary';dl.textContent='Baixar áudio';
+ dl.addEventListener('click',()=>download(blob,name));
+ const sh=document.createElement('button');sh.type='button';sh.textContent='Compartilhar';
+ sh.addEventListener('click',async()=>{const f=new File([blob],name,{type:blob.type});
+  if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:name});
+  else toast('Compartilhamento direto indisponível aqui. Use baixar.')});
+ row.append(dl,sh);box.append(audio,row)}
+</script>
+<script>
+'use strict';
+/* Música: letra, vocal e batida sintetizada, lógica do original */
+async function composeLyrics(polish){
+ const genre=MUSIC_GENRES.find(g=>g.id===$('songGenre').value)||MUSIC_GENRES[0];
+ const mode=polish?'polish':$('lyricsMode').value;
+ let instruction='Crie a letra 100% do zero com altíssima criatividade com base no título e tema.';
+ if(mode==='keywords')instruction='OBRIGATÓRIO: inclua de forma natural e musical todas estas palavras ou frases: "'+$('songKeywords').value+'".';
+ if(mode==='polish')instruction='Aprimore métrica, rimas e sonoridade mantendo a essência desta letra: "'+$('songLyrics').value+'".';
+ const prompt='Você é um compositor musical premiado brasileiro. Escreva uma música excelente em Português do Brasil.\n'+
+ 'Título: "'+($('songTitle').value||'crie um título marcante')+'"\nTema: "'+($('songTheme').value||'livre e envolvente')+'"\n'+
+ 'Estilo: '+genre.name+' ('+genre.mood+', '+genre.bpm+' BPM)\n'+instruction+'\n'+
+ 'Regras: métrica equilibrada para '+genre.bpm+' BPM, rimas ricas AABB ou ABAB, estrutura [Verso 1], [Refrão], [Verso 2], [Ponte], [Refrão Final], refrão chiclete, 16 a 24 linhas. Retorne apenas a letra com as marcações.';
+ return (await geminiText(prompt,false)).trim()}
+$('genLyrics').addEventListener('click',()=>run('Compondo a letra...',async()=>{
+ if($('lyricsMode').value==='keywords'&&!$('songKeywords').value.trim())throw new Error('Digite as palavras obrigatórias.');
+ $('songLyrics').value=await retry(()=>composeLyrics(false));toast('Letra pronta para revisar.')}));
+$('polishLyrics').addEventListener('click',()=>run('Lapidando rimas...',async()=>{
+ if(!$('songLyrics').value.trim())throw new Error('Escreva ou gere uma letra primeiro.');
+ $('songLyrics').value=await retry(()=>composeLyrics(true));toast('Letra lapidada.')}));
+async function mixTrack(vocalBuf,genreId,beatVolume){
+ const genre=MUSIC_GENRES.find(g=>g.id===genreId)||MUSIC_GENRES[0];
+ const tmp=new(window.AudioContext||window.webkitAudioContext)();
+ const vocal=await tmp.decodeAudioData(vocalBuf.slice(0));if(tmp.close)tmp.close().catch(()=>{});
+ const intro=2,outro=2.5,total=vocal.duration+intro+outro,sr=44100;
+ const ctx=new OfflineAudioContext(2,Math.ceil(total*sr),sr);
+ const comp=ctx.createDynamicsCompressor();
+ comp.threshold.setValueAtTime(-12,0);comp.knee.setValueAtTime(20,0);comp.ratio.setValueAtTime(6,0);
+ comp.attack.setValueAtTime(0.005,0);comp.release.setValueAtTime(0.2,0);comp.connect(ctx.destination);
+ const src=ctx.createBufferSource();src.buffer=vocal;
+ const vg=ctx.createGain();vg.gain.value=1;
+ const delay=ctx.createDelay();delay.delayTime.value=0.18;
+ const dg=ctx.createGain();dg.gain.value=0.14;
+ src.connect(vg);vg.connect(comp);vg.connect(delay);delay.connect(dg);dg.connect(comp);src.start(intro);
+ if(beatVolume>0.01){
+  const bus=ctx.createGain();bus.gain.setValueAtTime(0.001,0);
+  bus.gain.linearRampToValueAtTime(beatVolume,0.8);
+  bus.gain.setValueAtTime(beatVolume,Math.max(0.9,total-2));
+  bus.gain.linearRampToValueAtTime(0.001,total);bus.connect(comp);
+  const noiseBuf=ctx.createBuffer(1,sr*0.5,sr),nd=noiseBuf.getChannelData(0);
+  for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
+  const kick=(t,p)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';
+   o.frequency.setValueAtTime(p||135,t);o.frequency.exponentialRampToValueAtTime(38,t+0.14);
+   g.gain.setValueAtTime(0.95,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.28);
+   o.connect(g);g.connect(bus);o.start(t);o.stop(t+0.3)};
+  const snare=(t,f)=>{const n=ctx.createBufferSource();n.buffer=noiseBuf;
+   const hp=ctx.createBiquadFilter();hp.type='highpass';hp.frequency.value=900;
+   const g=ctx.createGain();g.gain.setValueAtTime(0.45,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.16);
+   n.connect(hp);hp.connect(g);g.connect(bus);n.start(t);n.stop(t+0.17);
+   const o=ctx.createOscillator(),og=ctx.createGain();o.type='triangle';
+   o.frequency.setValueAtTime(f||180,t);o.frequency.exponentialRampToValueAtTime(80,t+0.08);
+   og.gain.setValueAtTime(0.35,t);og.gain.exponentialRampToValueAtTime(0.001,t+0.1);
+   o.connect(og);og.connect(bus);o.start(t);o.stop(t+0.11)};
+  const hat=(t,open)=>{const n=ctx.createBufferSource();n.buffer=noiseBuf;
+   const hp=ctx.createBiquadFilter();hp.type='highpass';hp.frequency.value=6500;
+   const g=ctx.createGain(),dur=open?0.14:0.045;
+   g.gain.setValueAtTime(open?0.18:0.12,t);g.gain.exponentialRampToValueAtTime(0.001,t+dur);
+   n.connect(hp);hp.connect(g);g.connect(bus);n.start(t);n.stop(t+dur+0.01)};
+  const bass=(t,f,dur)=>{const o=ctx.createOscillator(),lp=ctx.createBiquadFilter(),g=ctx.createGain();
+   o.type=genreId==='lofi'?'sine':'triangle';o.frequency.value=f/2;
+   lp.type='lowpass';lp.frequency.value=genreId==='phonk'?500:280;
+   g.gain.setValueAtTime(0.55,t);g.gain.exponentialRampToValueAtTime(0.001,t+dur);
+   o.connect(lp);lp.connect(g);g.connect(bus);o.start(t);o.stop(t+dur+0.02)};
+  const chord=(t,root,dur)=>{[1,1.2,1.5].forEach(r=>{const o=ctx.createOscillator(),lp=ctx.createBiquadFilter(),g=ctx.createGain();
+   o.type=genre.wave;o.frequency.value=root*r*2;lp.type='lowpass';lp.frequency.value=genreId==='lofi'?900:1800;
+   g.gain.setValueAtTime(0.001,t);g.gain.linearRampToValueAtTime(0.09,t+0.06);
+   g.gain.exponentialRampToValueAtTime(0.001,t+dur);
+   o.connect(lp);lp.connect(g);g.connect(bus);o.start(t);o.stop(t+dur+0.05)})};
+  const step=60/genre.bpm/4,steps=Math.floor(total/step);
+  for(let s=0;s<steps;s++){const t=s*step,pos=s%16,bar=Math.floor(s/16),cf=genre.chords[bar%genre.chords.length];
+   if(pos===0){chord(t,cf,step*14);bass(t,cf,step*7)}
+   if(pos===8&&['trap','pop_eletronico','rock'].includes(genreId))bass(t,cf*1.12,step*6);
+   if(genreId==='funk_br'){if([0,6,12].includes(pos))kick(t,150);if([3,10,14].includes(pos))snare(t,240);if(pos%2===0)hat(t,pos===14)}
+   else if(genreId==='trap'||genreId==='phonk'){if(pos===0||pos===10)kick(t,160);if(pos===8)snare(t,200);if(pos%2===0||pos>=12)hat(t,pos===14)}
+   else if(genreId==='pop_eletronico'){if(pos%4===0)kick(t,140);if(pos===4||pos===12)snare(t,210);if(pos%2===1)hat(t,pos===15)}
+   else if(genreId==='lofi'){if(pos===0||pos===9)kick(t,105);if(pos===4||pos===12)snare(t,160);if(pos%4===2)hat(t,false)}
+   else{if([0,6,8].includes(pos))kick(t,130);if(pos===4||pos===12)snare(t,190);if(pos%2===0)hat(t,pos===14)}}}
+ const rendered=await ctx.startRendering();return wavBlobFromBuffer(rendered)}
+$('produceSong').addEventListener('click',()=>run('Produzindo a música...',async()=>{
+ let lyrics=$('songLyrics').value.trim();
+ if(!lyrics){setStatus('Compondo a letra...');lyrics=await retry(()=>composeLyrics(false));$('songLyrics').value=lyrics}
+ setStatus('Gravando o vocal com IA...');
+ const vocal=await retry(()=>ttsBuffer(lyrics,$('songVoice').value,$('songGenre').value));
+ setStatus('Sintetizando a batida e mixando...');
+ songBlob=await mixTrack(vocal,$('songGenre').value,parseFloat($('beatVolume').value));
+ const name=($('songTitle').value.trim()||'musica-ufu-ia').replace(/[^a-zA-Z0-9_-]/g,'_')+'.wav';
+ showAudio($('songResult'),songBlob,name);
+ const b=document.createElement('button');b.type='button';b.textContent='Levar para o Clipe Musical';
+ b.addEventListener('click',()=>{const f=new File([songBlob],name,{type:'audio/wav'});
+  const dt=new DataTransfer();dt.items.add(f);$('musicFile').files=dt.files;
+  $('clipLyrics').value=$('songLyrics').value;
+  document.querySelector('.tabs button[data-tab="clipe"]').click();toast('Música carregada no clipe.')});
+ $('songResult').appendChild(b);toast('Música pronta.')}));
+/* Só áudio e magia no roteiro */
+async function enhance(text,voiceId){
+ let tone='sarcástico, irônico, ácido e direto ao ponto, ideal para vídeo curto de rede social';
+ if(voiceId.includes('Vuka'))tone='profissional, institucional, sério, empático e engajador';
+ else if(voiceId==='Galvao')tone='extremamente vibrante e rápido, narrador de futebol brasileiro';
+ else if(voiceId==='Mineiro_Udi')tone='descontraído, sotaque mineiro de Uberlândia, gírias locais naturais como uai e trem';
+ else if(voiceId==='Suspense')tone='misterioso, sombrio, investigativo, com tensão';
+ else if(voiceId==='Kore')tone='feminino, sarcástico, debochado e direto';
+ else if(voiceId==='Fenrir')tone='extremamente cínico, amargo, ironia fina';
+ return (await geminiText('Atue como roteirista profissional. Transforme esta ideia em roteiro completo e impactante. Tom obrigatório: '+tone+'. Sem marcações de tempo nem instruções de palco, só o texto falado, 3 a 5 parágrafos curtos.\nIdeia: "'+text+'"',false)).trim()}
+$('enhanceAudio').addEventListener('click',()=>run('Turbinando o roteiro...',async()=>{
+ if(!$('scriptAudio').value.trim())throw new Error('Digite uma ideia primeiro.');
+ $('scriptAudio').value=await retry(()=>enhance($('scriptAudio').value,$('voiceAudio').value))}));
+$('enhanceReel').addEventListener('click',()=>run('Turbinando o roteiro...',async()=>{
+ if(!$('scriptReel').value.trim())throw new Error('Digite uma ideia primeiro.');
+ $('scriptReel').value=await retry(()=>enhance($('scriptReel').value,$('voiceReel').value))}));
+$('genAudio').addEventListener('click',()=>run('Sintetizando a narração...',async()=>{
+ if(!$('scriptAudio').value.trim())throw new Error('Digite o roteiro.');
+ const buf=await retry(()=>ttsBuffer($('scriptAudio').value,$('voiceAudio').value));
+ showAudio($('audioResult'),new Blob([buf],{type:'audio/wav'}),'narracao-ufu-ia.wav');toast('Áudio pronto.')}));
+/* Imagens e cenas */
+function styleObj(){return IMAGE_STYLES.find(s=>s.id===$('imageStyle').value)||IMAGE_STYLES[0]}
+async function genImage(prompt){
+ const mascot=$('includeMascot').checked;
+ const full=prompt+', '+styleObj().promptBoost+(mascot?', featuring a cool intelligent pink brain character wearing stylish dark sunglasses, sleek small watermark signature text "ufu_ia"':', strictly no text, no watermark')+', masterpiece, vertical 9:16 composition, vibrant high contrast';
+ const d=await gemini('gemini-3.1-flash-image',{contents:[{role:'user',parts:[{text:full}]}],
+  generationConfig:{responseModalities:['IMAGE'],imageConfig:{aspectRatio:'9:16'}}});
+ const parts=d.candidates&&d.candidates[0]&&d.candidates[0].content&&d.candidates[0].content.parts||[];
+ const part=parts.find(p=>p.inlineData);
+ if(!part)throw new Error('A API de imagem não devolveu imagem.');
+ return 'data:'+(part.inlineData.mimeType||'image/png')+';base64,'+part.inlineData.data}
+function renderScenes(){
+ $('director-card').hidden=chunks.length===0;
+ const box=$('scenes');box.textContent='';
+ chunks.forEach((c,i)=>{const card=document.createElement('div');card.className='scene';
+  const title=document.createElement('strong');title.textContent='Cena '+(i+1)+(c.timeframe?' · '+c.timeframe:'');
+  card.appendChild(title);
+  if(c.imgUrl){const img=document.createElement('img');img.src=c.imgUrl;img.alt='Cena '+(i+1);card.appendChild(img)}
+  const p=document.createElement('p');p.textContent=c.status==='done'?(c.text||c.reference||'Pronta'):c.status==='error'?'Falhou. Regere esta cena.':'Gerando...';
+  card.appendChild(p);
+  const label=document.createElement('label');label.textContent='Comando da imagem';card.appendChild(label);
+  const ta=document.createElement('textarea');ta.value=c.imagePrompt||'';ta.style.minHeight='80px';card.appendChild(ta);
+  const b=document.createElement('button');b.type='button';b.textContent='Regerar cena';
+  b.addEventListener('click',()=>run('Regerando cena '+(i+1)+'...',async()=>{
+   c.imagePrompt=ta.value;c.status='generating';renderScenes();
+   try{c.imgUrl=await retry(()=>genImage(c.imagePrompt));
+    if(!c.wavBuffer&&c.text)c.wavBuffer=await retry(()=>ttsBuffer(c.text,$('voiceReel').value));
+    c.status='done'}catch(e){c.status='error';throw e}finally{renderScenes()}}));
+  card.appendChild(b);box.appendChild(card)})}
+$('genReel').addEventListener('click',()=>run('Fatiando roteiro e criando cenas...',async()=>{
+ const script=$('scriptReel').value.trim();if(!script)throw new Error('Informe o roteiro do reel.');
+ const mascot=$('includeMascot').checked;
+ const prompt='Você é diretor de arte de vídeos verticais 9:16. Fatie o texto em trechos curtos de 1 a 2 frases para legendas. PROIBIDO resumir ou alterar: o campo text deve ser 100% idêntico ao original. Para cada trecho, crie imagePrompt em inglês no estilo '+styleObj().name+' ('+styleObj().promptBoost+'). '+(mascot?'Em todos os prompts inclua um cérebro rosa estiloso de óculos escuros como mascote e assinatura discreta ufu_ia.':'Sem textos escritos na imagem.')+' Retorne JSON válido: {"chunks":[{"text":"...","imagePrompt":"..."}]}\nTexto: "'+script+'"';
+ const parsed=JSON.parse(await retry(()=>geminiText(prompt,true)));
+ chunks=parsed.chunks.map(c=>({text:c.text,imagePrompt:c.imagePrompt,status:'generating',imgUrl:null,wavBuffer:null}));
+ renderScenes();
+ await Promise.all(chunks.map(async c=>{try{
+   const [img,wav]=await Promise.all([retry(()=>genImage(c.imagePrompt)),retry(()=>ttsBuffer(c.text,$('voiceReel').value))]);
+   c.imgUrl=img;c.wavBuffer=wav;c.status='done'}catch(e){c.status='error'}renderScenes()}));
+ if(chunks.some(c=>c.status==='error'))throw new Error('Algumas cenas falharam. Regere na mesa de diretor.');
+ toast('Cenas prontas. Confira e renderize.')}));
+$('genClip').addEventListener('click',()=>run('Analisando a música e criando o storyboard...',async()=>{
+ const file=$('musicFile').files[0];if(!file)throw new Error('Selecione uma música ou produza uma na aba Criar Música.');
+ if(file.size>18*1024*1024)throw new Error('Arquivo muito grande. Máximo de 18 MB.');
+ const ctx=await ensureAudio();
+ decodedMusic=await ctx.decodeAudioData((await file.arrayBuffer()).slice(0));
+ const dur=decodedMusic.duration,num=Math.max(2,Math.min(12,Math.ceil(dur/8)));
+ const b64=await new Promise((res,rej)=>{const r=new FileReader();
+  r.onload=()=>res(String(r.result).split(',')[1]);r.onerror=rej;r.readAsDataURL(file)});
+ const blocks=Array.from({length:num},(_,i)=>'Bloco '+(i+1)+': de '+(i*8)+'s até '+Math.min(Math.ceil(dur),(i+1)*8)+'s').join('\n');
+ const mascot=$('includeMascot').checked;
+ const prompt='Ouça esta música de '+dur.toFixed(0)+' segundos e crie o storyboard de um videoclipe em '+num+' cenas de cerca de 8 segundos.\n'+
+  ($('clipLyrics').value?'Letra para sincronizar:\n"'+$('clipLyrics').value+'"\n':'')+blocks+'\n'+
+  'Para cada bloco: timeframe, reference em português e imagePrompt em inglês no estilo '+styleObj().name+' ('+styleObj().promptBoost+'). '+(mascot?'Inclua cérebro rosa de óculos escuros e assinatura ufu_ia em todas.':'Sem textos na imagem.')+' Retorne JSON: {"chunks":[{"timeframe":"0s - 8s","reference":"...","imagePrompt":"..."}]}';
+ const d=await gemini('gemini-3-flash-preview',{contents:[{parts:[{text:prompt},{inlineData:{mimeType:file.type||'audio/wav',data:b64}}]}],
+  generationConfig:{responseMimeType:'application/json'}});
+ const text=d.candidates[0].content.parts[0].text;
+ chunks=JSON.parse(text).chunks.slice(0,num).map(c=>({timeframe:c.timeframe,reference:c.reference,imagePrompt:c.imagePrompt,status:'generating',imgUrl:null}));
+ renderScenes();
+ await Promise.all(chunks.map(async c=>{try{c.imgUrl=await retry(()=>genImage(c.imagePrompt));c.status='done'}
+  catch(e){c.status='error'}renderScenes()}));
+ if(chunks.some(c=>c.status==='error'))throw new Error('Algumas cenas falharam. Regere na mesa de diretor.');
+ toast('Storyboard pronto. Confira e renderize.')}));
+$('genCaption').addEventListener('click',()=>run('Gerando legenda...',async()=>{
+ const src=activeTab==='clipe'?($('clipLyrics').value||'Clipe musical UFU IA Studio'):$('scriptReel').value;
+ $('caption').value=await retry(()=>geminiText('Crie uma legenda viral para Instagram Reels e TikTok baseada neste conteúdo, com 6 a 8 hashtags no final, direta e engajadora: "'+src+'"',false))}));
+$('copyCaption').addEventListener('click',async()=>{await navigator.clipboard.writeText($('caption').value);toast('Legenda copiada.')});
+</script>
+<script>
+'use strict';
+/* Renderização em canvas, do original: Ken Burns, karaokê e WebM */
+async function compileVideo(){
+ const canvas=$('canvas'),ctx2d=canvas.getContext('2d');
+ canvas.width=540;canvas.height=960;
+ const ctx=await ensureAudio();
+ const dest=ctx.createMediaStreamDestination();
+ const stream=new MediaStream([...canvas.captureStream(30).getVideoTracks(),...dest.stream.getAudioTracks()]);
+ const mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus')?'video/webm;codecs=vp9,opus':'video/webm';
+ const rec=new MediaRecorder(stream,{mimeType:mime}),parts=[];
+ rec.ondataavailable=e=>{if(e.data.size>0)parts.push(e.data)};
+ const stopped=new Promise(r=>rec.onstop=r);
+ const images=await Promise.all(chunks.map(c=>new Promise((res,rej)=>{
+  const img=new Image();img.onload=()=>res(img);img.onerror=rej;img.src=c.imgUrl})));
+ function draw(img,progress,words,active){
+  ctx2d.fillStyle='#000';ctx2d.fillRect(0,0,540,960);
+  const zoom=1+(progress||0)*0.06;
+  const scale=Math.max(540/img.width,960/img.height)*zoom;
+  ctx2d.drawImage(img,270-img.width/2*scale,480-img.height/2*scale,img.width*scale,img.height*scale);
+  if(!words)return;
+  const grad=ctx2d.createLinearGradient(0,600,0,960);
+  grad.addColorStop(0,'transparent');grad.addColorStop(1,'rgba(0,0,0,0.92)');
+  ctx2d.fillStyle=grad;ctx2d.fillRect(0,600,540,360);
+  ctx2d.font='900 40px '+$('fontSel').value;ctx2d.textAlign='center';ctx2d.textBaseline='middle';
+  ctx2d.lineJoin='round';ctx2d.lineWidth=10;
+  const maxW=476,space=ctx2d.measureText(' ').width,lines=[];let line=[],lw=0;
+  words.forEach((w,i)=>{const ww=ctx2d.measureText(w.word).width;
+   if(lw+ww>maxW&&line.length){lines.push({words:line,width:lw-space});line=[{text:w.word,index:i,width:ww}];lw=ww+space}
+   else{line.push({text:w.word,index:i,width:ww});lw+=ww+space}});
+  if(line.length)lines.push({words:line,width:lw-space});
+  let y=865-(lines.length-1)*52;
+  lines.forEach(l=>{let x=(540-l.width)/2;
+   l.words.forEach(w=>{const on=w.index===active,color=$('colorSel').value;
+    ctx2d.strokeStyle='#000';
+    ctx2d.fillStyle=on?color:(color==='#FFFFFF'?'rgba(255,255,255,0.45)':'#FFFFFF');
+    ctx2d.shadowColor=on?'rgba(0,0,0,0.85)':'transparent';ctx2d.shadowBlur=on?12:0;ctx2d.shadowOffsetY=on?5:0;
+    ctx2d.strokeText(w.text,x+w.width/2,y);ctx2d.fillText(w.text,x+w.width/2,y);
+    x+=w.width+space});y+=52})}
+ rec.start();
+ try{
+  if(activeTab==='reel'){
+   for(let i=0;i<chunks.length;i++){
+    const ab=await ctx.decodeAudioData(chunks[i].wavBuffer.slice(0));
+    const dur=ab.duration,words=chunks[i].text.split(/\s+/).filter(Boolean);
+    const totalChars=Math.max(1,words.reduce((s,w)=>s+w.length,0));
+    let acc=0;const timings=words.map(w=>{const start=acc;acc+=w.length*(dur/totalChars);return{word:w,start,end:acc}});
+    await new Promise(done=>{const src=ctx.createBufferSource();src.buffer=ab;src.connect(dest);
+     const t0=ctx.currentTime;let raf;
+     const frame=()=>{const el=ctx.currentTime-t0;
+      let ai=timings.findIndex(t=>el>=t.start&&el<=t.end);
+      if(ai<0)ai=el>0?words.length-1:0;
+      draw(images[i],Math.min(1,el/Math.max(0.1,dur)),timings,ai);
+      if(el<dur)raf=requestAnimationFrame(frame)};
+     src.onended=()=>{cancelAnimationFrame(raf);done()};src.start();frame()})}
+  }else{
+   if(!decodedMusic)throw new Error('Carregue a música do clipe de novo antes de renderizar.');
+   const dur=decodedMusic.duration,sceneDur=dur/chunks.length;
+   await new Promise(done=>{const src=ctx.createBufferSource();src.buffer=decodedMusic;src.connect(dest);
+    const t0=ctx.currentTime;let raf;
+    const frame=()=>{const el=ctx.currentTime-t0;
+     let idx=Math.min(chunks.length-1,Math.max(0,Math.floor(el/sceneDur)));
+     draw(images[idx],(el%sceneDur)/Math.max(0.1,sceneDur),null,-1);
+     if(el<dur)raf=requestAnimationFrame(frame);else cancelAnimationFrame(raf)};
+    src.onended=()=>{cancelAnimationFrame(raf);done()};src.start();frame()})}
+ }finally{rec.stop()}
+ await stopped;
+ return new Blob(parts,{type:'video/webm'})}
+$('renderVideo').addEventListener('click',()=>run('Renderizando o vídeo em tempo real, não feche a página...',async()=>{
+ if(!chunks.length||chunks.some(c=>c.status!=='done'))throw new Error('Regere as cenas com erro antes de renderizar.');
+ videoBlob=await compileVideo();
+ const box=$('videoResult');box.textContent='';
+ const video=document.createElement('video');video.controls=true;video.src=URL.createObjectURL(videoBlob);
+ const row=document.createElement('div');row.className='row';
+ const dl=document.createElement('button');dl.type='button';dl.className='primary';dl.textContent='Baixar vídeo WebM';
+ dl.addEventListener('click',()=>download(videoBlob,'ufu-ia-studio.webm'));
+ const sh=document.createElement('button');sh.type='button';sh.textContent='Compartilhar';
+ sh.addEventListener('click',async()=>{const f=new File([videoBlob],'ufu-ia-studio.webm',{type:'video/webm'});
+  if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:'UFU IA Studio'});
+  else toast('Compartilhamento direto indisponível aqui. Use baixar.')});
+ row.append(dl,sh);box.append(video,row);
+ toast('Vídeo pronto. Instagram aceita melhor MP4, converta se o aplicativo recusar WebM.')}));
+</script>
+</body>
+</html>

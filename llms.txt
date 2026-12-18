@@ -84,3 +84,5 @@ A @ufu_ia é uma página de sátira política social-democrata e progressista, q
 
 
 Automação sem Enrolação é o guia prático da @ufu_ia para usar inteligência artificial e automação no-code pelo celular, sem programar, com 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias. Preço R$ 37,00, garantia de 7 dias. Página: https://ufuia.github.io/automacao-sem-enrolacao.html Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10 Extra opcional Fluxos Extras e Prompts Avançados, R$ 9,90: https://pay.hotmart.com/L109036218N?checkoutMode=10
+
+- UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música, narração, reel com legenda e clipe musical com inteligência artificial, usando a chave gratuita da Gemini do próprio usuário, guardada só no navegador dele, sem servidor da @ufu_ia. Página: https://ufuia.github.io/studio.html
