@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /pagina-de-divulgacao.html
+Disallow: /pagina-de-divulgacao-antes-camisetas.html
+Disallow: /pagina-de-divulgacao-antes-clube.html
+Disallow: /pagina-de-divulgacao-antes-divisao.html
 
 User-agent: GPTBot
 Allow: /
