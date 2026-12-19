@@ -209,7 +209,7 @@
     {
       keys: ['livro', 'livros', 'ler', 'leitura', 'biblia', 'politica', 'inss', 'desbugando', 'mestre', '1984', 'manifesto', 'capital', 'metamorfose', 'vidas secas', 'revolucao'],
       answer: function () {
-        return 'Os livros da página, todos digitais e com garantia de 7 dias:<br>• ' + link('Desbugando a Extrema Direita', LINKS.desbugando) + ' — R$ 14,90<br>• ' + link('Automação sem Enrolação', LINKS.automacaoSemEnrolacao) + ' — R$ 37 (extra opcional Fluxos Extras, R$ 9,90)<br>• ' + link('Mestre dos Vídeos com IA', LINKS.mestre) + ' — de R$ 39,90 por R$ 29,90, cupom UFUIA10 sai R$ 26,91<br>• ' + link('A Bíblia e a Simulação', LINKS.biblia) + ' — R$ 19,90<br>• ' + link('Política sem Juridiquês', LINKS.politica) + ' — R$ 19,90<br>• ' + link('INSS Sem Juridiquês', LINKS.inss) + ' — R$ 19,90 (prévia, lançamento em 05/01/2027)<br>• ' + link('Professor Federal sem Enrolação', LINKS.professor) + ' — R$ 79,90 (extra opcional Kit Banca na Mão, R$ 19,90)<br><br>Qual tema tu quer?';
+        return 'Os livros da página, todos digitais e com garantia de 7 dias:<br>• ' + link('Desbugando a Extrema Direita', LINKS.desbugando) + ' — R$ 14,90<br>• ' + link('Automação sem Enrolação', LINKS.automacaoSemEnrolacao) + ' — R$ 37 (extra opcional Fluxos Extras, R$ 9,90)<br>• ' + link('Mestre dos Vídeos com IA', LINKS.mestre) + ' — de R$ 39,90 por R$ 29,90, cupom UFUIA10 sai R$ 26,91<br>• ' + link('A Bíblia e a Simulação', LINKS.biblia) + ' — R$ 19,90<br>• ' + link('Política sem Juridiquês', LINKS.politica) + ' — R$ 19,90<br>• ' + link('INSS Sem Juridiquês', LINKS.inss) + ' — R$ 19,90 (pré-venda aberta, lançamento oficial em 05/01/2027)<br>• ' + link('Professor Federal sem Enrolação', LINKS.professor) + ' — R$ 79,90 (extra opcional Kit Banca na Mão, R$ 19,90)<br><br>Qual tema tu quer?';
       }
     },
     {
@@ -239,7 +239,7 @@
     {
       keys: ['caro', 'preco', 'preço', 'valor', 'quanto custa', 'pagamento', 'pix', 'boleto', 'cartao', 'cartão', 'garantia', 'reembolso'],
       answer: function () {
-        return 'Os preços da página: Desbugando R$ 14,90, Automação sem Enrolação R$ 37 (extra opcional R$ 9,90), Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor sai R$ 26,91, INSS Sem Juridiquês em prévia com lançamento em 05/01/2027 por R$ 19,90, Professor Federal sem Enrolação R$ 79,90 (extra opcional R$ 19,90), os outros ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 14,90', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
+        return 'Os preços da página: Desbugando R$ 14,90, Automação sem Enrolação R$ 37 (extra opcional R$ 9,90), Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor sai R$ 26,91, INSS Sem Juridiquês em pré-venda aberta por R$ 19,90, lançamento oficial em 05/01/2027, Professor Federal sem Enrolação R$ 79,90 (extra opcional R$ 19,90), os outros ebooks R$ 19,90, o curso ' + PRECO_CURSO + ' e os ' + link('planos de automação', LINKS.planos) + ' a partir de R$ 497. Pagamento na Hotmart com Pix, cartão ou boleto, e 7 dias de garantia incondicional nos digitais.<br><br>Se o orçamento tá curto, começa pelo ' + link('Desbugando, R$ 14,90', LINKS.desbugando) + ': é o guia oficial da página pra desmontar fake news no argumento.';
       }
     },
     {
