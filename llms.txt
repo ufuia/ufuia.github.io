@@ -47,8 +47,8 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 ## Loja (Uma Penca)
 
-- 118 produtos no ar, a partir de R$ 29,90.
-- 27 camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca).
+- Produtos no ar a partir de R$ 29,90.
+- Camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca).
 - 26 pôsteres a partir de R$ 44,60 (A5 R$ 44,60, A4 R$ 53,60, A3 R$ 72,60).
 - 27 canecas a R$ 66,60.
 - 27 ecobags a R$ 58,60.
@@ -101,5 +101,19 @@ Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com
 - [Diagnóstico Express (10 questões) Receita FGV](https://ufuia.github.io/simulado-rfb.html): 10 questões comentadas das novidades 2026.
 - [Caravana Popular da Posse](https://ufuia.github.io/caravana-posse.html): Uberlândia para Brasília em 05/01/2027, R$ 300 segundo lote esgotando, reservas WhatsApp (34) 98413-4339, embarque a confirmar, horários em Brasília previstos.
 
+- [Edital Receita Federal 2026](https://ufuia.github.io/edital-receita-federal-2026.html): vagas, prova em 21/03/2027, pesos, mínimos e disciplinas do Edital nº 1/2026 FGV.
+- [Fluência em Dados e IA na prova da Receita](https://ufuia.github.io/fluencia-dados-ia-receita-federal.html): 10 questões para os dois cargos, Microsoft Fabric, SQL, Python, LLMs e governança de IA.
+- [Reforma Tributária na prova da Receita](https://ufuia.github.io/reforma-tributaria-prova-receita-federal.html): CBS, Imposto Seletivo e o que muda em 2027.
+- [Ação Conjunta (encerrada)](https://ufuia.github.io/acao-conjunta.html): registro histórico encerrado em 18/12/2026, sem protocolo aberto.
+
 ## Camisetas da Posse do Lula
 19 camisetas para a posse de Lula em 05/01/2027, R$ 79,22 cada na Uma Penca: https://ufuia.github.io/camisetas.html#camisetas-posse
+
+## Navegação
+- Loja: camisetas da posse, camisetas, canecas, kits e ecobags em camisetas.html
+- Cursos: Instagram no Automático, Mestre dos Vídeos com IA, Automação sem Enrolação e Feito Pra Você
+- Clube: Clube ufu_ia com cupons e UFU IA Studio
+- Concursos: Professor Federal UFU, Receita Federal, estratégia grátis UFU, guia grátis Receita, simulado, edital Receita 2026, Fluência em Dados e IA e Reforma Tributária na prova
+- Guia grátis: 5 automações no Muse, vídeo com IA (7 prompts) e escala 5x2 sem juridiquês
+- Sobre: página Sobre a @ufu_ia em sobre.html, sátira política social-democrata e progressista, personagem de IA, adm homem e corinthiano, bordão Cérebro ligado, deboche afiado
+- Livros: A Bíblia e a Simulação, Desbugando a Extrema Direita, Política sem Juridiquês e INSS Sem Juridiquês

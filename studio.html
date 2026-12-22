@@ -55,13 +55,10 @@ details{border:1px solid #2a2a2a;border-radius:14px;padding:14px;margin:10px 0;b
 input[type=range]{padding:0}.small{font-size:12px;color:#aaa}
 @media(max-width:640px){.hero{align-items:flex-start}.hero img{width:78px}.row>*{flex:1 1 100%}.row .shrink{flex:1 1 auto}}
 </style>
+<link rel="stylesheet" href="menu-ufu.css"><link rel="stylesheet" href="padrao-ufu.css">
 </head>
-<body>
-<nav class="topnav" aria-label="Navegação principal"><div class="wrap">
-<a class="brand" href="index.html">@ufu_<span>ia</span></a>
-<a href="index.html">Cursos e Livros</a><a href="studio.html" aria-current="page">Studio grátis</a>
-<a href="clube.html">Clube ufu_ia</a><a href="afiliados.html">Afiliados</a><a href="privacidade.html">Privacidade</a>
-</div></nav>
+<body><header class="ufumenu"><div class="ufumenu-in"><a class="logo" href="index.html">@ufu<b>_ia</b></a><button class="burger" aria-label="Abrir menu">Menu</button><nav aria-label="Navegação principal"><a href="index.html">Início</a><div class="drop"><button type="button">Loja ▾</button><div class="submenu"><a href="camisetas.html#camisetas-posse">Camisetas da Posse</a><a href="camisetas.html#camisetas">Camisetas</a><a href="camisetas.html#caneca">Canecas</a><a href="camisetas.html#kits">Kits</a><a href="camisetas.html#ecobag">Ecobags</a></div></div><div class="drop"><button type="button">Cursos ▾</button><div class="submenu"><a href="instagram-no-automatico.html">Instagram no Automático</a><a href="mestre-videos-ia.html">Mestre dos Vídeos com IA</a><a href="automacao-sem-enrolacao.html">Automação sem Enrolação</a><a href="automacao.html">Feito Pra Você</a></div></div><div class="drop"><button type="button">Concursos ▾</button><div class="submenu"><a href="concurso-professor-ufu.html">Professor Federal UFU</a><a href="receita-federal.html">Receita Federal</a><a href="estrategia-gratis-concurso-ufu.html">Estratégia grátis UFU</a><a href="guia-rfb.html">Guia grátis Receita</a><a href="simulado-rfb.html">Simulado Receita</a><a href="edital-receita-federal-2026.html">Edital Receita 2026</a><a href="fluencia-dados-ia-receita-federal.html">Fluência em Dados e IA</a><a href="reforma-tributaria-prova-receita-federal.html">Reforma Tributária na prova</a></div></div><div class="drop"><button type="button">Livros ▾</button><div class="submenu"><a href="biblia-e-simulacao.html">A Bíblia e a Simulação</a><a href="desbugando-extrema-direita.html">Desbugando a Extrema Direita</a><a href="politica-sem-juridiques.html">Política sem Juridiquês</a><a href="inss-sem-juridiques.html">INSS Sem Juridiquês</a></div></div><div class="drop"><button type="button">Clube ▾</button><div class="submenu"><a href="clube.html">Clube ufu_ia · cupons</a><a href="studio.html">UFU IA Studio</a></div></div><a href="caravana-posse.html">Caravana</a><div class="drop"><button type="button">Guia grátis ▾</button><div class="submenu"><a href="guia-gratis.html">5 automações no Muse</a><a href="guia-video-ia.html">Vídeo com IA: 7 prompts</a><a href="guia-escala-5x2.html">Escala 5x2 sem juridiquês</a></div></div><a href="afiliados.html">Afiliados</a><a href="sobre.html">Sobre</a></nav></div></header>
+
 <main class="wrap">
 <section class="hero">
 <img src="assets/mascote-cerebro-rosa.webp" alt="Mascote da @ufu_ia: cérebro rosa de óculos" width="1200" height="1200">
@@ -621,5 +618,5 @@ $('renderVideo').addEventListener('click',()=>run('Renderizando o vídeo em temp
  row.append(dl,sh);box.append(video,row);
  toast('Vídeo pronto. Instagram aceita melhor MP4, converta se o aplicativo recusar WebM.')}));
 </script>
-</body>
+<script src="menu-ufu.js" defer></script></body>
 </html>
