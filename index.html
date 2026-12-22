@@ -162,6 +162,15 @@
         animation: floaty 5s ease-in-out infinite;
       }
       @keyframes floaty { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+
+      /* ---------- ponte de conversão ---------- */
+      .ponte { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:6px; }
+      .ponte a { display:block; padding:16px; border:2px solid var(--line); border-radius:14px; text-decoration:none; background:rgba(255,255,255,.03); }
+      .ponte a:hover,.ponte a:focus-visible { border-color:var(--pink); }
+      .ponte b { display:block; font-size:17px; margin-bottom:4px; }
+      .ponte span { color:var(--muted); font-size:14px; line-height:1.4; display:block; }
+      .ponte .tag { color:var(--pink-hot); font-weight:800; text-transform:uppercase; letter-spacing:.12em; font-size:12px; margin-bottom:8px; }
+      @media (max-width:760px){ .ponte{grid-template-columns:1fr;} }
       .hero-facts {
         display: flex;
         flex-wrap: wrap;
@@ -471,6 +480,7 @@
         <a href="camisetas.html">Loja</a>
         <a href="afiliados.html">Afiliados</a>
         <a href="guia-escala-5x2.html">Guia 5x2</a>
+        <a href="caravana-posse.html">Caravana da Posse</a>
       </div>
     </nav>
 
@@ -481,10 +491,34 @@
           <span class="hero-eyebrow">A loja oficial da @ufu_ia</span>
           <h1>Cursos e livros pra quem <span class="pink">pensa</span>, e ri <span class="stroke">enquanto pensa</span></h1>
           <p class="hero-sub">Nada de guru de palco nem promessa milagrosa. Aqui tem <strong>cursos e livros diretos ao ponto</strong>, feitos pela página que desmonta fake news todo dia: a <strong>@ufu_ia</strong>. Cursos práticos de IA, automação e vídeo, além de livros diretos ao ponto sobre política, INSS e filosofia. Escolhe o teu, paga na Hotmart e recebe na hora.</p>
-          <div class="hero-ctas">
-            <a class="btn btn-pink" href="#produtos">Ver os cursos e livros</a>
-            <a class="btn btn-ghost" href="clube.html">Clube ufu_ia: cupons</a>
-          </div>
+          <nav class="ponte" aria-label="Três caminhos da @ufu_ia">
+            <a data-ponte="guia-gratuito" href="guia-gratis.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
+              <span class="tag">Começa grátis</span><b>Guia gratuito</b>
+              <span>5 automações que a @ufu_ia usa todo dia no Muse, direto no seu e-mail.</span>
+            </a>
+            <a data-ponte="produto-tecnologia" href="automacao-sem-enrolacao.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
+              <span class="tag">Tecnologia</span><b>Automação sem Enrolação</b>
+              <span>IA e automação no-code para leigos, sem juridiquês e sem palco.</span>
+            </a>
+            <a data-ponte="clube" href="clube.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
+              <span class="tag">Da casa</span><b>Clube ufu_ia</b>
+              <span>Cupons, lista de espera e as ofertas da página num lugar só.</span>
+            </a>
+          </nav>
+          <p style="margin:14px 0 0"><a href="caravana-posse.html">Caravana da Posse: Uberlândia para Brasília</a> · <a href="#produtos">Ver todos os cursos e livros</a></p>
+          <script>
+            (function(){
+              var q=new URLSearchParams(location.search);
+              var origem=(q.get('origem')||q.get('utm_content')||'outros').toLowerCase();
+              if(['mobilizacao','tecnologia','livro','outros'].indexOf(origem)<0) origem='outros';
+              document.querySelectorAll('[data-ponte]').forEach(function(a){
+                var u=new URL(a.getAttribute('href'),location.href);
+                u.searchParams.set('utm_content',origem);
+                u.searchParams.set('utm_term',a.getAttribute('data-ponte'));
+                a.setAttribute('href',u.pathname.split('/').pop()+u.search);
+              });
+            })();
+          </script>
           <div class="hero-facts">
             <span><b>8</b> cursos e livros autorais no ar</span>
             <span><b>7 dias</b> de garantia</span>

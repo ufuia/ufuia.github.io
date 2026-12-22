@@ -47,8 +47,8 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 ## Loja (Uma Penca)
 
-- 121 produtos no ar, a partir de R$ 29,90.
-- 30 camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca). Novidades: Punch 2025-2026 (branca), Eterno Punch (preta) e Punch Para Sempre no Coração (branca), homenagem ao macaquinho Punch.
+- 118 produtos no ar, a partir de R$ 29,90.
+- 27 camisetas a R$ 79,22 (de R$ 89,90), com frases de humor político da página. Destaque: Detergente Zero (branca).
 - 26 pôsteres a partir de R$ 44,60 (A5 R$ 44,60, A4 R$ 53,60, A3 R$ 72,60).
 - 27 canecas a R$ 66,60.
 - 27 ecobags a R$ 58,60.
@@ -96,3 +96,7 @@ Automação sem Enrolação é o guia prático da @ufu_ia para usar inteligênci
 Professor Federal sem Enrolação é o núcleo comum completo do concurso UFU de professor, Edital PROGEP 206/2026, sem matéria específica de área: material principal de 112 páginas ensinando as matérias em 11 módulos, mais guia gratuito separado de estratégia e edital de 53 páginas, sem promessa de aprovação. Preço R$ 79,90, garantia de 7 dias. Página: https://ufuia.github.io/concurso-professor-ufu.html Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10 Extra opcional Kit Banca na Mão, R$ 19,90 no checkout.
 
 Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com cadastro e consentimento: https://ufuia.github.io/estrategia-gratis-concurso-ufu.html Formulário: https://docs.google.com/forms/d/e/1FAIpQLSfDbnVrBrh4ngq05oM9i7ospySEGn8x9p58eaK6Pmc1O8UrzA/viewform
+- [Receita Federal sem Enrolação](https://ufuia.github.io/receita-federal.html): preparação para Auditor-Fiscal e Analista-Tributário, Edital 1/2026 FGV, prova 21/03/2027. Analista R$ 127, Auditor R$ 147, Combo R$ 197.
+- [Guia gratuito Raio-X da Receita](https://ufuia.github.io/guia-rfb.html): Raio-X do edital, cronograma de 90 dias e 3 mapas mentais.
+- [Diagnóstico Express (10 questões) Receita FGV](https://ufuia.github.io/simulado-rfb.html): 10 questões comentadas das novidades 2026.
+- [Caravana Popular da Posse](https://ufuia.github.io/caravana-posse.html): Uberlândia para Brasília em 05/01/2027, R$ 300 segundo lote esgotando, reservas WhatsApp (34) 98413-4339, embarque a confirmar, horários em Brasília previstos.
