@@ -91,7 +91,7 @@ A @ufu_ia é uma página de sátira política social-democrata e progressista, q
 
 Automação sem Enrolação é o guia prático da @ufu_ia para usar inteligência artificial e automação no-code pelo celular, sem programar, com 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias. Preço R$ 37,00, garantia de 7 dias. Página: https://ufuia.github.io/automacao-sem-enrolacao.html Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10 Extra opcional Fluxos Extras e Prompts Avançados, R$ 9,90, oferecido no checkout principal.
 
-- UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música, narração, reel com legenda e clipe musical com inteligência artificial, usando a chave gratuita da Gemini do próprio usuário, guardada só no navegador dele, sem servidor da @ufu_ia. Página: https://ufuia.github.io/studio.html
+- UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música e narração com inteligência artificial, sem chave e sem cadastro, com cota compartilhada da @ufu_ia e limite por pessoa; reel e clipe com imagem estão desativados porque a cota gratuita de imagem é zero. Página: https://ufuia.github.io/studio.html
 
 Professor Federal sem Enrolação é o núcleo comum completo do concurso UFU de professor, Edital PROGEP 206/2026, sem matéria específica de área: material principal de 112 páginas ensinando as matérias em 11 módulos, mais guia gratuito separado de estratégia e edital de 53 páginas, sem promessa de aprovação. Preço R$ 79,90, garantia de 7 dias. Página: https://ufuia.github.io/concurso-professor-ufu.html Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10 Extra opcional Kit Banca na Mão, R$ 19,90 no checkout.
 
