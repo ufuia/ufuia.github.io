@@ -117,3 +117,4 @@ Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com
 - Guia grátis: 5 automações no Muse, vídeo com IA (7 prompts) e escala 5x2 sem juridiquês
 - Sobre: página Sobre a @ufu_ia em sobre.html, sátira política social-democrata e progressista, personagem de IA, adm homem e corinthiano, bordão Cérebro ligado, deboche afiado
 - Livros: A Bíblia e a Simulação, Desbugando a Extrema Direita, Política sem Juridiquês e INSS Sem Juridiquês
+- Wellhub para empresas (publicidade por indicação): https://ufuia.github.io/wellhub.html — academia, terapia, nutrição e bem-estar para a equipe, 20% de desconto nas primeiras 12 faturas pelo link de indicação.
