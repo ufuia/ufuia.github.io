@@ -2,19 +2,19 @@
 
 > Página brasileira de humor e política no Instagram (@ufu_ia), com cursos, livros digitais e loja de produtos com as frases e o humor da página.
 
-- Site: https://ufuia.github.io/
-- Cursos e livros: https://ufuia.github.io/
-- Loja (camisetas, pôsteres, agenda, caneca, ecobag): https://ufuia.github.io/camisetas.html
-- Planos de automação do Instagram: https://ufuia.github.io/automacao.html
-- Clube de cupons: https://ufuia.github.io/clube.html
-- Guia grátis (5 automações no Muse): https://ufuia.github.io/guia-gratis.html
-- Guia grátis de vídeo com IA (7 prompts prontos): https://ufuia.github.io/guia-video-ia.html
-- Guia grátis da escala 5x2 sem juridiquês (42 horas, duas folgas, salário mantido): https://ufuia.github.io/guia-escala-5x2.html
-- Guia grátis de estratégia e edital do concurso UFU: https://ufuia.github.io/estrategia-gratis-concurso-ufu.html
+- Site: https://ufuia.tech/
+- Cursos e livros: https://ufuia.tech/
+- Loja (camisetas, pôsteres, agenda, caneca, ecobag): https://ufuia.tech/camisetas.html
+- Planos de automação do Instagram: https://ufuia.tech/automacao.html
+- Clube de cupons: https://ufuia.tech/clube.html
+- Guia grátis (5 automações no Muse): https://ufuia.tech/guia-gratis.html
+- Guia grátis de vídeo com IA (7 prompts prontos): https://ufuia.tech/guia-video-ia.html
+- Guia grátis da escala 5x2 sem juridiquês (42 horas, duas folgas, salário mantido): https://ufuia.tech/guia-escala-5x2.html
+- Guia grátis de estratégia e edital do concurso UFU: https://ufuia.tech/estrategia-gratis-concurso-ufu.html
 - Guias gratuitos, fluxo oficial desde 18/12/2026: formulário com nome, e-mail e consentimento, PDF enviado automaticamente por e-mail em poucos minutos por ufuiarti@gmail.com, sem ZIP e sem download direto, com sequência de 7 e-mails do guia e saída respondendo SAIR.
 - Instagram: https://www.instagram.com/ufu_ia/
-- Afiliados: https://ufuia.github.io/afiliados.html
-- Privacidade: https://ufuia.github.io/privacidade.html
+- Afiliados: https://ufuia.tech/afiliados.html
+- Privacidade: https://ufuia.tech/privacidade.html
 - Clube ufu_ia: lançamento em 05/01/2027, na posse, como membro fundador, com lista de espera aberta na página do clube.
 
 ## Cursos e livros digitais (Hotmart)
@@ -24,7 +24,7 @@
 - A Bíblia e a Simulação (eBook de 117 páginas, os 66 livros da Bíblia de Gênesis a Apocalipse): R$ 29,90, com cupom UFUIA10 sai por R$ 19,90. Checkout: https://pay.hotmart.com/H108806150D
 - Desbugando a Extrema Direita (eBook de 16 páginas): R$ 14,90. Checkout: https://pay.hotmart.com/S107908605O
 - Mestre dos Vídeos com IA (curso em PDF de 102 páginas, 10 módulos, um vídeo narrado por módulo e bônus Dicionário do Criador com 128 termos): de R$ 39,90 por R$ 29,90. Cupom UFUIA10 dá mais 10% para seguidores da @ufu_ia, saindo por R$ 26,91. Checkout: https://pay.hotmart.com/J100442977J?off=wi82v0u3
-- INSS Sem Juridiquês (eBook de 38 páginas: aposentadoria por idade, BPC/LOAS, Meu INSS e CNIS): pré-venda aberta por R$ 19,90, lançamento oficial em 05/01/2027. Página: https://ufuia.github.io/inss-sem-juridiques.html Checkout: https://pay.hotmart.com/S108812266R
+- INSS Sem Juridiquês (eBook de 39 páginas: aposentadoria por idade, BPC/LOAS, Meu INSS e CNIS): pré-venda aberta por R$ 19,90, lançamento oficial em 05/01/2027. Página: https://ufuia.tech/inss-sem-juridiques.html Checkout: https://pay.hotmart.com/S108812266R
 - Automação sem Enrolação (guia prático, PDF de 34 páginas, 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias): R$ 37, extra opcional Fluxos Extras e Prompts Avançados por R$ 9,90 no checkout, PDF de 18 páginas com 10 prompts avançados, 3 fluxos extras, fluxo n8n importável e checklist de 1 página. Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10
 - Professor Federal sem Enrolação (concurso UFU, núcleo comum completo em 112 páginas): R$ 79,90, extra opcional Kit Banca na Mão por R$ 19,90 no checkout, PDF de 6 páginas com simulados discursivos genéricos, rubrica 50/20/15/10/5, arguição e auditoria de títulos. Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10
 
@@ -32,7 +32,7 @@ Todos os produtos digitais têm garantia de 7 dias.
 
 ## Ofertas do dia (Shopee)
 
-- Ofertas conferidas do dia ficam na página do Clube, com comparação de mercado e data da conferência: https://ufuia.github.io/clube.html
+- Ofertas conferidas do dia ficam na página do Clube, com comparação de mercado e data da conferência: https://ufuia.tech/clube.html
 
 Publicidade. Confira sempre o valor final na Shopee antes de pagar.
 
@@ -43,7 +43,7 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 - Essencial: R$ 497. Integração, respostas automáticas, tom básico, 7 dias de suporte.
 - Avançado: R$ 997. Definição de tom completa, calendário de 30 dias, 4 carrosséis prontos, 15 dias de suporte.
 - Completo: R$ 1.997. 12 carrosséis prontos, 30 dias de suporte, revisão da primeira semana.
-- Página dos planos e aplicação: https://ufuia.github.io/automacao.html
+- Página dos planos e aplicação: https://ufuia.tech/automacao.html
 
 ## Loja (Uma Penca)
 
@@ -58,8 +58,8 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 ## Cupons
 
-- UFUIA: 20% OFF na loja Uma Penca, válido até 25/12/2026.
-- KIT10: 10% OFF levando 2 camisetas na loja Uma Penca, válido até 25/12/2026.
+- UFUIA: 20% OFF na loja Uma Penca, válido até 24/01/2027.
+- KIT10: 10% OFF levando 2 camisetas na loja Uma Penca, válido até 24/01/2027.
 - UFUIA10: 10% OFF no Mestre dos Vídeos com IA para seguidores da @ufu_ia.
 - KS4BZN: código de convite do app Muse, resgatar em até 48h depois de entrar, sem promessa de crédito eterno ou ilimitado.
 - RecargaPay: convite em https://recargapay.com.br/r/pieemi655-pWV, bônus conforme a regra vigente no app, sem valor fixo prometido.
@@ -70,44 +70,44 @@ A @ufu_ia é uma página de sátira política social-democrata e progressista, q
 
 ## Afiliados
 
-- Programa de afiliados @ufu_ia na Hotmart: comissão de 50% no curso Instagram no Automático e no Mestre dos Vídeos com IA (cerca de R$ 12,97 por venda na promoção de R$ 29,90, líquido após taxas), 50% no livro A Bíblia e a Simulação (cerca de R$ 12,97 por venda a R$ 29,90, líquido após taxas) e nos ebooks Política sem Juridiquês e INSS Sem Juridiquês (cerca de R$ 8,47 por venda a R$ 19,90, líquido após taxas) 60% no Desbugando a Extrema Direita (cerca de R$ 6,56 por venda a R$ 14,90, líquido após taxas) e 40% no Automação sem Enrolação (R$ 37), no extra Fluxos Extras e Prompts Avançados (R$ 9,90), no Professor Federal sem Enrolação (R$ 79,90) e no extra Kit Banca na Mão (R$ 19,90). Kit pronto de divulgação, bônus por meta e regras contra spam. Página: https://ufuia.github.io/afiliados.html
+- Programa de afiliados @ufu_ia na Hotmart: comissão de 50% no curso Instagram no Automático e no Mestre dos Vídeos com IA (cerca de R$ 12,97 por venda na promoção de R$ 29,90, líquido após taxas), 50% no livro A Bíblia e a Simulação (cerca de R$ 12,97 por venda a R$ 29,90, líquido após taxas) e nos ebooks Política sem Juridiquês e INSS Sem Juridiquês (cerca de R$ 8,47 por venda a R$ 19,90, líquido após taxas) 60% no Desbugando a Extrema Direita (cerca de R$ 6,56 por venda a R$ 14,90, líquido após taxas) e 40% no Automação sem Enrolação (R$ 37), no extra Fluxos Extras e Prompts Avançados (R$ 9,90), no Professor Federal sem Enrolação (R$ 79,90) e no extra Kit Banca na Mão (R$ 19,90). Kit pronto de divulgação, bônus por meta e regras contra spam. Página: https://ufuia.tech/afiliados.html
 
 ## Páginas de produto (definição oficial)
 
-- Instagram no Automático é o curso da @ufu_ia que ensina a automatizar um perfil de Instagram com o Muse, respondendo comentários, montando grade de posts e mantendo a rotina da página sem passar o dia no celular, por R$ 29,90 na promoção e com garantia de 7 dias. Página: https://ufuia.github.io/instagram-no-automatico.html
-- Mestre dos Vídeos com IA é o guia da @ufu_ia para criar vídeos com inteligência artificial do zero, com PDF de 102 páginas em 10 módulos, um vídeo narrado por módulo e o bônus Dicionário do Criador com 128 termos, por R$ 29,90 na promoção, cupom UFUIA10 para seguidor e garantia de 7 dias. Página: https://ufuia.github.io/mestre-videos-ia.html
-- A Bíblia e a Simulação, Deus, o Código e a Mente Coletiva, é o eBook da @ufu_ia com 117 páginas que percorre os 66 livros da Bíblia, de Gênesis a Apocalipse, cruzando textos bíblicos, ciência e a hipótese da realidade simulada em linguagem simples, por R$ 29,90 e com garantia de 7 dias. Página: https://ufuia.github.io/biblia-e-simulacao.html
-- Desbugando a Extrema Direita é o eBook de 16 páginas da @ufu_ia que desmonta as teses e fake news mais repetidas da extrema direita brasileira com fato, número e contexto, em linguagem direta, por R$ 14,90 e com garantia de 7 dias. Página: https://ufuia.github.io/desbugando-extrema-direita.html
-- Política sem Juridiquês é o eBook da @ufu_ia, com 69 páginas, que explica comunismo, capitalismo, socialismo, fascismo e outros conceitos de política em linguagem simples e exemplos do Brasil, por R$ 19,90 e com garantia de 7 dias. Página: https://ufuia.github.io/politica-sem-juridiques.html
-- INSS Sem Juridiquês é o eBook de 38 páginas da @ufu_ia que explica aposentadoria por idade, regras de transição, BPC/LOAS, Meu INSS, CNIS, benefícios e direitos do INSS em linguagem simples, em pré-venda aberta por R$ 19,90, com lançamento oficial em 05/01/2027 e garantia de 7 dias. Página: https://ufuia.github.io/inss-sem-juridiques.html
-- Instagram no Automático: Feito Pra Você é o serviço da @ufu_ia que entrega o kit passo a passo para automatizar seu Instagram com o Muse, com tom definido e suporte por mensagem, em planos de R$ 497, R$ 997 e R$ 1.997 em pagamento único no Pix, sem call ao vivo e sem acessar a conta de outra pessoa. Página: https://ufuia.github.io/automacao.html
-- Clube ufu_ia é a comunidade de cupons, ofertas conferidas e vantagens para seguidores da @ufu_ia, com lançamento marcado para 05/01/2027 como membro fundador e lista de espera aberta. Página: https://ufuia.github.io/clube.html
-- Loja @ufu_ia na Uma Penca é a loja oficial de camisetas, pôsteres, canecas, ecobags e kits com as frases e o humor político da @ufu_ia, com camisetas a R$ 79,22, canecas a R$ 66,60 e kits a R$ 29,90. Página: https://ufuia.github.io/camisetas.html
-- Guia gratuito de 5 automações no Muse é o material gratuito da @ufu_ia que mostra as 5 automações reais que rodam a página todo dia, com comandos e regras de permissão, enviado para quem se cadastra com consentimento. Página: https://ufuia.github.io/guia-gratis.html
-- Guia gratuito de vídeo com IA é o material gratuito da @ufu_ia com 7 prompts prontos para criar vídeo com inteligência artificial, em PDF de 12 páginas, enviado para quem se cadastra com consentimento. Página: https://ufuia.github.io/guia-video-ia.html
-- Guia gratuito da escala 5x2 é o material gratuito da @ufu_ia que explica a transição da jornada 6x1 para 5x2, com 42 horas, duas folgas e salário mantido, em PDF de 10 páginas para quem se cadastra com consentimento. Página: https://ufuia.github.io/guia-escala-5x2.html
-- Programa de afiliados @ufu_ia é o canal oficial para divulgar os produtos digitais da @ufu_ia na Hotmart com comissão de 40% a 60%, aprovação automática, cookie eterno e kit pronto de divulgação, sem promessa de ganho. Página: https://ufuia.github.io/afiliados.html
+- Instagram no Automático é o curso da @ufu_ia que ensina a automatizar um perfil de Instagram com o Muse, respondendo comentários, montando grade de posts e mantendo a rotina da página sem passar o dia no celular, por R$ 29,90 na promoção e com garantia de 7 dias. Página: https://ufuia.tech/instagram-no-automatico.html
+- Mestre dos Vídeos com IA é o guia da @ufu_ia para criar vídeos com inteligência artificial do zero, com PDF de 102 páginas em 10 módulos, um vídeo narrado por módulo e o bônus Dicionário do Criador com 128 termos, por R$ 29,90 na promoção, cupom UFUIA10 para seguidor e garantia de 7 dias. Página: https://ufuia.tech/mestre-videos-ia.html
+- A Bíblia e a Simulação, Deus, o Código e a Mente Coletiva, é o eBook da @ufu_ia com 117 páginas que percorre os 66 livros da Bíblia, de Gênesis a Apocalipse, cruzando textos bíblicos, ciência e a hipótese da realidade simulada em linguagem simples, por R$ 29,90 e com garantia de 7 dias. Página: https://ufuia.tech/biblia-e-simulacao.html
+- Desbugando a Extrema Direita é o eBook de 16 páginas da @ufu_ia que desmonta as teses e fake news mais repetidas da extrema direita brasileira com fato, número e contexto, em linguagem direta, por R$ 14,90 e com garantia de 7 dias. Página: https://ufuia.tech/desbugando-extrema-direita.html
+- Política sem Juridiquês é o eBook da @ufu_ia, com 69 páginas, que explica comunismo, capitalismo, socialismo, fascismo e outros conceitos de política em linguagem simples e exemplos do Brasil, por R$ 19,90 e com garantia de 7 dias. Página: https://ufuia.tech/politica-sem-juridiques.html
+- INSS Sem Juridiquês é o eBook de 39 páginas da @ufu_ia que explica aposentadoria por idade, regras de transição, BPC/LOAS, Meu INSS, CNIS, benefícios e direitos do INSS em linguagem simples, em pré-venda aberta por R$ 19,90, com lançamento oficial em 05/01/2027 e garantia de 7 dias. Página: https://ufuia.tech/inss-sem-juridiques.html
+- Instagram no Automático: Feito Pra Você é o serviço da @ufu_ia que entrega o kit passo a passo para automatizar seu Instagram com o Muse, com tom definido e suporte por mensagem, em planos de R$ 497, R$ 997 e R$ 1.997 em pagamento único no Pix, sem call ao vivo e sem acessar a conta de outra pessoa. Página: https://ufuia.tech/automacao.html
+- Clube ufu_ia é a comunidade de cupons, ofertas conferidas e vantagens para seguidores da @ufu_ia, com lançamento marcado para 05/01/2027 como membro fundador e lista de espera aberta. Página: https://ufuia.tech/clube.html
+- Loja @ufu_ia na Uma Penca é a loja oficial de camisetas, pôsteres, canecas, ecobags e kits com as frases e o humor político da @ufu_ia, com camisetas a R$ 79,22, canecas a R$ 66,60 e kits a R$ 29,90. Página: https://ufuia.tech/camisetas.html
+- Guia gratuito de 5 automações no Muse é o material gratuito da @ufu_ia que mostra as 5 automações reais que rodam a página todo dia, com comandos e regras de permissão, enviado para quem se cadastra com consentimento. Página: https://ufuia.tech/guia-gratis.html
+- Guia gratuito de vídeo com IA é o material gratuito da @ufu_ia com 7 prompts prontos para criar vídeo com inteligência artificial, em PDF de 12 páginas, enviado para quem se cadastra com consentimento. Página: https://ufuia.tech/guia-video-ia.html
+- Guia gratuito da escala 5x2 é o material gratuito da @ufu_ia que explica a transição da jornada 6x1 para 5x2, com 42 horas, duas folgas e salário mantido, em PDF de 10 páginas para quem se cadastra com consentimento. Página: https://ufuia.tech/guia-escala-5x2.html
+- Programa de afiliados @ufu_ia é o canal oficial para divulgar os produtos digitais da @ufu_ia na Hotmart com comissão de 40% a 60%, aprovação automática, cookie eterno e kit pronto de divulgação, sem promessa de ganho. Página: https://ufuia.tech/afiliados.html
 
 
-Automação sem Enrolação é o guia prático da @ufu_ia para usar inteligência artificial e automação no-code pelo celular, sem programar, com 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias. Preço R$ 37,00, garantia de 7 dias. Página: https://ufuia.github.io/automacao-sem-enrolacao.html Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10 Extra opcional Fluxos Extras e Prompts Avançados, R$ 9,90, oferecido no checkout principal.
+Automação sem Enrolação é o guia prático da @ufu_ia para usar inteligência artificial e automação no-code pelo celular, sem programar, com 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias. Preço R$ 37,00, garantia de 7 dias. Página: https://ufuia.tech/automacao-sem-enrolacao.html Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10 Extra opcional Fluxos Extras e Prompts Avançados, R$ 9,90, oferecido no checkout principal.
 
-- UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música e narração com inteligência artificial, sem chave e sem cadastro, com cota compartilhada da @ufu_ia e limite por pessoa; reel e clipe com imagem estão desativados porque a cota gratuita de imagem é zero. Página: https://ufuia.github.io/studio.html
+- UFU IA Studio é a ferramenta gratuita da @ufu_ia para criar música e narração com inteligência artificial, sem chave e sem cadastro, com cota compartilhada da @ufu_ia e limite por pessoa; reel e clipe com imagem estão desativados porque a cota gratuita de imagem é zero. Página: https://ufuia.tech/studio.html
 
-Professor Federal sem Enrolação é o núcleo comum completo do concurso UFU de professor, Edital PROGEP 206/2026, sem matéria específica de área: material principal de 112 páginas ensinando as matérias em 11 módulos, mais guia gratuito separado de estratégia e edital de 53 páginas, sem promessa de aprovação. Preço R$ 79,90, garantia de 7 dias. Página: https://ufuia.github.io/concurso-professor-ufu.html Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10 Extra opcional Kit Banca na Mão, R$ 19,90 no checkout.
+Professor Federal sem Enrolação é o núcleo comum completo do concurso UFU de professor, Edital PROGEP 206/2026, sem matéria específica de área: material principal de 112 páginas ensinando as matérias em 11 módulos, mais guia gratuito separado de estratégia e edital de 53 páginas, sem promessa de aprovação. Preço R$ 79,90, garantia de 7 dias. Página: https://ufuia.tech/concurso-professor-ufu.html Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10 Extra opcional Kit Banca na Mão, R$ 19,90 no checkout.
 
-Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com cadastro e consentimento: https://ufuia.github.io/estrategia-gratis-concurso-ufu.html Formulário: https://docs.google.com/forms/d/e/1FAIpQLSfDbnVrBrh4ngq05oM9i7ospySEGn8x9p58eaK6Pmc1O8UrzA/viewform
-- [Receita Federal sem Enrolação](https://ufuia.github.io/receita-federal.html): preparação para Auditor-Fiscal e Analista-Tributário, Edital 1/2026 FGV, prova 21/03/2027. Analista R$ 127, Auditor R$ 147, Combo R$ 197.
-- [Guia gratuito Raio-X da Receita](https://ufuia.github.io/guia-rfb.html): Raio-X do edital, cronograma de 90 dias e 3 mapas mentais.
-- [Diagnóstico Express (10 questões) Receita FGV](https://ufuia.github.io/simulado-rfb.html): 10 questões comentadas das novidades 2026.
-- [Caravana Popular da Posse](https://ufuia.github.io/caravana-posse.html): Uberlândia para Brasília em 05/01/2027, R$ 300 segundo lote esgotando, reservas WhatsApp (34) 98413-4339, embarque a confirmar, horários em Brasília previstos.
+Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com cadastro e consentimento: https://ufuia.tech/estrategia-gratis-concurso-ufu.html Formulário: https://docs.google.com/forms/d/e/1FAIpQLSfDbnVrBrh4ngq05oM9i7ospySEGn8x9p58eaK6Pmc1O8UrzA/viewform
+- [Receita Federal sem Enrolação](https://ufuia.tech/receita-federal.html): preparação para Auditor-Fiscal e Analista-Tributário, Edital 1/2026 FGV, prova 21/03/2027. Analista R$ 127, Auditor R$ 147, Combo R$ 197.
+- [Guia gratuito Raio-X da Receita](https://ufuia.tech/guia-rfb.html): Raio-X do edital, cronograma de 90 dias e 3 mapas mentais.
+- [Diagnóstico Express (10 questões) Receita FGV](https://ufuia.tech/simulado-rfb.html): 10 questões comentadas das novidades 2026.
+- [Caravana Popular da Posse](https://ufuia.tech/caravana-posse.html): Uberlândia para Brasília em 05/01/2027, R$ 300 segundo lote esgotando, reservas WhatsApp (34) 98413-4339, embarque a confirmar, horários em Brasília previstos.
 
-- [Edital Receita Federal 2026](https://ufuia.github.io/edital-receita-federal-2026.html): vagas, prova em 21/03/2027, pesos, mínimos e disciplinas do Edital nº 1/2026 FGV.
-- [Fluência em Dados e IA na prova da Receita](https://ufuia.github.io/fluencia-dados-ia-receita-federal.html): 10 questões para os dois cargos, Microsoft Fabric, SQL, Python, LLMs e governança de IA.
-- [Reforma Tributária na prova da Receita](https://ufuia.github.io/reforma-tributaria-prova-receita-federal.html): CBS, Imposto Seletivo e o que muda em 2027.
-- [Ação Conjunta (encerrada)](https://ufuia.github.io/acao-conjunta.html): registro histórico encerrado em 18/12/2026, sem protocolo aberto.
+- [Edital Receita Federal 2026](https://ufuia.tech/edital-receita-federal-2026.html): vagas, prova em 21/03/2027, pesos, mínimos e disciplinas do Edital nº 1/2026 FGV.
+- [Fluência em Dados e IA na prova da Receita](https://ufuia.tech/fluencia-dados-ia-receita-federal.html): 10 questões para os dois cargos, Microsoft Fabric, SQL, Python, LLMs e governança de IA.
+- [Reforma Tributária na prova da Receita](https://ufuia.tech/reforma-tributaria-prova-receita-federal.html): CBS, Imposto Seletivo e o que muda em 2027.
+- [Ação Conjunta (encerrada)](https://ufuia.tech/acao-conjunta.html): registro histórico encerrado em 18/12/2026, sem protocolo aberto.
 
 ## Camisetas da Posse do Lula
-19 camisetas para a posse de Lula em 05/01/2027, R$ 79,22 cada na Uma Penca: https://ufuia.github.io/camisetas.html#camisetas-posse
+19 camisetas para a posse de Lula em 05/01/2027, R$ 79,22 cada na Uma Penca: https://ufuia.tech/camisetas.html#camisetas-posse
 
 ## Navegação
 - Loja: camisetas da posse, camisetas, canecas, kits e ecobags em camisetas.html
@@ -117,4 +117,4 @@ Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com
 - Guia grátis: 5 automações no Muse, vídeo com IA (7 prompts) e escala 5x2 sem juridiquês
 - Sobre: página Sobre a @ufu_ia em sobre.html, sátira política social-democrata e progressista, personagem de IA, adm homem e corinthiano, bordão Cérebro ligado, deboche afiado
 - Livros: A Bíblia e a Simulação, Desbugando a Extrema Direita, Política sem Juridiquês e INSS Sem Juridiquês
-- Wellhub para empresas (publicidade por indicação): https://ufuia.github.io/wellhub.html — academia, terapia, nutrição e bem-estar para a equipe, 20% de desconto nas primeiras 12 faturas pelo link de indicação.
+- Wellhub para empresas (publicidade por indicação): https://ufuia.tech/wellhub.html — academia, terapia, nutrição e bem-estar para a equipe, 20% de desconto nas primeiras 12 faturas pelo link de indicação.
