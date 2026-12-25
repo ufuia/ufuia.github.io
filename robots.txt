@@ -23,4 +23,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://ufuia.github.io/sitemap.xml
+Sitemap: https://ufuia.tech/sitemap.xml
