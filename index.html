@@ -436,6 +436,39 @@
       .topnav .brand { color: #fff; font-family: "Archivo", sans-serif; font-weight: 900; font-size: 17px; letter-spacing: .02em; margin-right: auto; padding: 8px 0; }
       .topnav .brand span { color: #FF0066; }
     img { max-width: 100%; height: auto; }
+
+      /* Gemini 6,5: mobile menu + Feito Pra Você cards */
+      .ufusearch-home{display:none!important}
+      .proof-strip{max-width:1120px;margin:0 auto;padding:8px 20px 0}
+      .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:center}
+      .proof-grid>div{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(255,255,255,.025)}
+      .proof-grid b{display:block;font-size:1.65rem;line-height:1.1;color:var(--pink)}
+      .proof-grid span,.proof-note{color:var(--muted)}
+      .proof-note{text-align:center;margin:12px 0 0}
+      .wellhub-footer{max-width:1120px;margin:0 auto;padding:20px}
+      .wellhub-card{border:2px solid var(--pink);border-radius:20px;padding:22px;background:#111}
+      .wellhub-kicker{color:var(--pink);font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+      .feito-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+      .feito-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+      .feito-card h3{font-family:"Archivo",sans-serif;font-size:22px;text-transform:none;margin:0}
+      .feito-price{font-family:"Anton",sans-serif;font-size:42px;line-height:1;color:var(--pink)}
+      .feito-card p{color:var(--muted);margin:0}
+      .feito-card .btn{margin-top:auto;width:100%}
+      @media(max-width:900px){
+        .ufumenu-in{flex-wrap:wrap;gap:10px;padding:10px 14px}
+        .ufumenu .burger{display:block;min-height:44px}
+        .ufumenu nav{display:none;width:100%;max-height:calc(100dvh - 132px);overflow-y:auto;flex-direction:column;align-items:stretch;margin:0;padding:6px 0 12px}
+        .ufumenu nav.open{display:flex}
+        .ufumenu nav>a,.ufumenu .drop>button{width:100%;min-height:48px;text-align:left}
+        .ufumenu .submenu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}
+        .ufumenu .ufusearch{order:3;flex:1 1 100%;max-width:none;margin:0}
+        .hero-ctas .btn{width:100%}
+        .proof-grid,.feito-grid{grid-template-columns:1fr}
+        .proof-grid>div{padding:14px}
+        .wellhub-footer{padding:16px}
+        .wellhub-card{padding:20px}
+        .wellhub-card .btn{width:100%}
+      }
 </style>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "@ufu_ia", "url": "https://ufuia.tech/", "sameAs": ["https://www.instagram.com/ufu_ia", "https://www.threads.net/@ufu_ia"], "email": "ufuiarti@gmail.com"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é o Muse?", "acceptedAnswer": {"@type": "Answer", "text": "O Muse é o agente pessoal de inteligência artificial da Meta. Diferente de um chatbot comum, ele executa tarefas em nome do usuário: envia e-mail, organiza compromissos, reserva viagem, compara preços e conclui compras. Chegou ao Brasil em 3 de dezembro de 2026, grátis, em português, no aplicativo, no site muse.ai e no WhatsApp."}}, {"@type": "Question", "name": "Como automatizar o Instagram com o Muse?", "acceptedAnswer": {"@type": "Answer", "text": "O curso Instagram no Automático ensina o passo a passo: conectar o Muse ao Instagram, criar as tarefas agendadas que verificam os comentários, postam os carrosséis e compartilham os stories. Tudo sem gastar nada com ferramenta. É o mesmo sistema que roda a @ufu_ia todos os dias."}}, {"@type": "Question", "name": "O Muse substitui o ManyChat?", "acceptedAnswer": {"@type": "Answer", "text": "Para automação de comentários e mensagens no Instagram, sim. O Muse faz o trabalho sem mensalidade, enquanto ferramentas como o ManyChat cobram assinatura mensal. O curso mostra como montar essa automação com o Muse, de graça."}}, {"@type": "Question", "name": "Preciso pagar para usar o Muse?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O Muse tem versão gratuita para a maioria das necessidades do dia a dia, e o curso ensina a automatizar o Instagram usando a versão gratuita, sem gastar nada com ferramenta."}}, {"@type": "Question", "name": "O curso serve para quem nunca usou IA?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. São 156 páginas em 8 módulos, do setup da conta até a rotina diária da página automatizada, com modelos prontos de legendas e respostas, checklists e perguntas frequentes."}}, {"@type": "Question", "name": "O que é comunismo?", "acceptedAnswer": {"@type": "Answer", "text": "Comunismo é a ideologia que defende a propriedade coletiva dos meios de produção e uma sociedade sem classes, formulada por Karl Marx e Friedrich Engels no século 19. O livro Política sem Juridiquês explica a teoria, onde foi tentada e o que aconteceu em cada país, com dados de IDH, PIB por pessoa e Gini."}}, {"@type": "Question", "name": "O que é socialismo?", "acceptedAnswer": {"@type": "Answer", "text": "Socialismo é a ideologia que defende a propriedade social ou estatal dos meios de produção e a redução das desigualdades, com o Estado garantindo saúde, educação e proteção social. O livro Política sem Juridiquês explica os teóricos, a história e os países que adotaram o modelo."}}, {"@type": "Question", "name": "Qual a diferença entre socialismo e comunismo?", "acceptedAnswer": {"@type": "Answer", "text": "Na teoria de Marx, o socialismo é a fase de transição, com o Estado controlando os meios de produção, e o comunismo é a fase final, sem Estado e sem classes sociais. Na prática, nenhum país chegou ao comunismo como Marx descreveu. O livro Política sem Juridiquês compara os dois lado a lado, com exemplos e dados."}}, {"@type": "Question", "name": "O que é social-democracia?", "acceptedAnswer": {"@type": "Answer", "text": "Social-democracia é a ideologia que combina mercado livre com Estado forte na saúde, na educação e na proteção de quem precisa, e impostos que pesam mais em quem tem mais, sempre dentro da democracia. É o modelo dos países nórdicos, como Noruega, Dinamarca e Suécia. O livro Política sem Juridiquês dedica um capítulo a ela."}}, {"@type": "Question", "name": "Automação serve para quem não programa?", "acceptedAnswer": {"@type": "Answer", "text": "Serve. Ferramentas no-code como Make e n8n montam fluxos arrastando blocos, e o WhatsApp Business já traz respostas rápidas e catálogo prontos. O começo é mapear a tarefa repetida, não escrever código. É esse o caminho do guia Automação sem Enrolação da @ufu_ia."}}, {"@type": "Question", "name": "Por onde começo a automatizar minha rotina?", "acceptedAnswer": {"@type": "Answer", "text": "Pela tarefa que mais se repete: responder a mesma pergunta, copiar dado de planilha ou lembrar vencimento. Uma automação pequena funcionando vale mais que dez planos parados, como mostra o plano de 7 dias do guia Automação sem Enrolação da @ufu_ia."}}, {"@type": "Question", "name": "Como recebo o produto depois de comprar?", "acceptedAnswer": {"@type": "Answer", "text": "A entrega é feita pela Hotmart logo após a confirmação do pagamento, no e-mail usado na compra e na área de membros da plataforma."}}, {"@type": "Question", "name": "Posso pedir reembolso?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Os produtos têm garantia de 7 dias pela Hotmart, conforme o Código de Defesa do Consumidor."}}, {"@type": "Question", "name": "Como falo com o suporte?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo e-mail ufuiarti@gmail.com, contando em qual produto e em qual passo você travou."}}]}</script>
@@ -449,7 +482,7 @@
 {"@context":"https://schema.org","@type":"Product","name":"Mestre dos Vídeos com IA: como criar vídeo com inteligência artificial","image":"https://ufuia.tech/assets/capa-mestre-v2.webp","description":"Curso em PDF de 102 páginas e 10 módulos para criar vídeo com IA: prompt para vídeos IA, ferramentas e planos, roteiro, edição, algoritmo e ganhar dinheiro com vídeos de IA. Inclui um vídeo narrado por módulo e o bônus Dicionário do Criador com 128 termos.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://pay.hotmart.com/J100442977J?off=wi82v0u3","priceCurrency":"BRL","price":"29.90","availability":"https://schema.org/InStock"}}
 </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"A Bíblia e a Simulação","image":"https://ufuia.tech/assets/capa-biblia-e-simulacao.webp","description":"eBook sobre João 1.1, o Verbo como logos, palavra, razão, lógica e código, e a tese da Mente Coletiva.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/H108806150D","priceCurrency":"BRL","price":"29.90","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"Product","name":"A Bíblia e a Simulação","image":"https://ufuia.tech/assets/capa-biblia-e-simulacao.webp","description":"eBook de 117 páginas sobre João 1.1, o Verbo como logos, palavra, razão, lógica e código, e a tese da Mente Coletiva. Preço de R$ 29,90; com o cupom UFUIA10 no checkout, sai por R$ 19,90.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://go.hotmart.com/H108806150D","priceCurrency":"BRL","price":"29.90","availability":"https://schema.org/InStock"}}
 </script>
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":"INSS Sem Juridiquês","image":"https://ufuia.tech/assets/capa-inss-sem-juridiques.webp","description":"eBook que explica aposentadoria, BPC/LOAS e o Meu INSS sem juridiquês. Pré-venda aberta por R$ 19,90, lançamento oficial em 05/01/2027.","brand":{"@type":"Brand","name":"@ufu_ia"},"offers":{"@type":"Offer","url":"https://pay.hotmart.com/S108812266R","priceCurrency":"BRL","price":"19.90","availability":"https://schema.org/InStock"}}
@@ -461,7 +494,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Professor Federal sem Enrolação, Concurso UFU 206/2026","image":"https://ufuia.tech/assets/mascote-cerebro-rosa.webp","brand":{"@type":"Brand","name":"@ufu_ia"},"description":"Material digital de preparação para o concurso de professor do magistério superior da UFU, Edital PROGEP 206/2026: núcleo comum completo em PDF de 112 páginas e 11 módulos, sem matéria específica de área e sem promessa de aprovação, por R$ 79,90. Extra opcional Kit Banca na Mão, R$ 19,90 no checkout.","offers":{"@type":"Offer","price":"79.90","priceCurrency":"BRL","url":"https://pay.hotmart.com/U109045887A?checkoutMode=10","availability":"https://schema.org/InStock"}}</script>
 <link rel="stylesheet" href="menu-ufu.css"><link rel="stylesheet" href="padrao-ufu.css">
 </head>
-  <body><header class="ufumenu"><div class="ufumenu-in"><a class="logo" href="index.html">@ufu<b>_ia</b></a><button class="burger" aria-label="Abrir menu">Menu</button><nav aria-label="Navegação principal"><a href="index.html">Início</a><div class="drop"><button type="button">Loja ▾</button><div class="submenu"><a href="camisetas.html#camisetas-posse">Camisetas da Posse</a><a href="camisetas.html#camisetas">Camisetas</a><a href="camisetas.html#caneca">Canecas</a><a href="camisetas.html#kits">Kits</a><a href="camisetas.html#ecobag">Ecobags</a></div></div><div class="drop"><button type="button">Cursos ▾</button><div class="submenu"><a href="instagram-no-automatico.html">Instagram no Automático</a><a href="mestre-videos-ia.html">Mestre dos Vídeos com IA</a><a href="automacao-sem-enrolacao.html">Automação sem Enrolação</a><a href="automacao.html">Feito Pra Você</a></div></div><div class="drop"><button type="button">Concursos ▾</button><div class="submenu"><a href="concurso-professor-ufu.html">Professor Federal UFU</a><a href="receita-federal.html">Receita Federal</a><a href="estrategia-gratis-concurso-ufu.html">Estratégia grátis UFU</a><a href="guia-rfb.html">Guia grátis Receita</a><a href="simulado-rfb.html">Simulado Receita</a><a href="edital-receita-federal-2026.html">Edital Receita 2026</a><a href="fluencia-dados-ia-receita-federal.html">Fluência em Dados e IA</a><a href="reforma-tributaria-prova-receita-federal.html">Reforma Tributária na prova</a></div></div><div class="drop"><button type="button">Livros ▾</button><div class="submenu"><a href="biblia-e-simulacao.html">A Bíblia e a Simulação</a><a href="desbugando-extrema-direita.html">Desbugando a Extrema Direita</a><a href="politica-sem-juridiques.html">Política sem Juridiquês</a><a href="inss-sem-juridiques.html">INSS Sem Juridiquês</a></div></div><div class="drop"><button type="button">Clube ▾</button><div class="submenu"><a href="clube.html">Clube ufu_ia · cupons</a><a href="studio.html">UFU IA Studio</a></div></div><a href="caravana-posse.html">Caravana</a><div class="drop"><button type="button">Guia grátis ▾</button><div class="submenu"><a href="guia-gratis.html">5 automações no Muse</a><a href="guia-video-ia.html">Vídeo com IA: 7 prompts</a><a href="guia-escala-5x2.html">Escala 5x2 sem juridiquês</a></div></div><a href="afiliados.html">Afiliados</a><a href="sobre.html">Sobre</a></nav></div></header>
+  <body><header class="ufumenu"><div class="ufumenu-in"><a class="logo" href="index.html">@ufu<b>_ia</b></a><button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">Menu</button><nav id="menu-principal" aria-label="Navegação principal"><a href="index.html">Início</a><div class="drop"><button type="button">Loja ▾</button><div class="submenu"><a href="camisetas.html#camisetas-posse">Camisetas da Posse</a><a href="camisetas.html#camisetas">Camisetas</a><a href="camisetas.html#caneca">Canecas</a><a href="camisetas.html#kits">Kits</a><a href="camisetas.html#ecobag">Ecobags</a></div></div><div class="drop"><button type="button">Cursos ▾</button><div class="submenu"><a href="instagram-no-automatico.html">Instagram no Automático</a><a href="mestre-videos-ia.html">Mestre dos Vídeos com IA</a><a href="automacao-sem-enrolacao.html">Automação sem Enrolação</a><a href="automacao.html">Feito Pra Você</a></div></div><div class="drop"><button type="button">Concursos ▾</button><div class="submenu"><a href="concurso-professor-ufu.html">Professor Federal UFU</a><a href="receita-federal.html">Receita Federal</a><a href="estrategia-gratis-concurso-ufu.html">Estratégia grátis UFU</a><a href="guia-rfb.html">Guia grátis Receita</a><a href="simulado-rfb.html">Simulado Receita</a><a href="edital-receita-federal-2026.html">Edital Receita 2026</a><a href="fluencia-dados-ia-receita-federal.html">Fluência em Dados e IA</a><a href="reforma-tributaria-prova-receita-federal.html">Reforma Tributária na prova</a></div></div><div class="drop"><button type="button">Livros ▾</button><div class="submenu"><a href="biblia-e-simulacao.html">A Bíblia e a Simulação</a><a href="desbugando-extrema-direita.html">Desbugando a Extrema Direita</a><a href="politica-sem-juridiques.html">Política sem Juridiquês</a><a href="inss-sem-juridiques.html">INSS Sem Juridiquês</a></div></div><div class="drop"><button type="button">Clube ▾</button><div class="submenu"><a href="clube.html">Clube ufu_ia · cupons</a><a href="studio.html">UFU IA Studio</a></div></div><a href="caravana-posse.html">Caravana</a><div class="drop"><button type="button">Guia grátis ▾</button><div class="submenu"><a href="guia-gratis.html">5 automações no Muse</a><a href="guia-video-ia.html">Vídeo com IA: 7 prompts</a><a href="guia-escala-5x2.html">Escala 5x2 sem juridiquês</a></div></div><a href="afiliados.html">Afiliados</a><a href="sobre.html">Sobre</a></nav></div></header>
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track" id="tickerTrack">
         <span>Lançamento novo na área</span><span>✦</span>
@@ -476,40 +509,14 @@
 
 
 
-<section aria-labelledby="wellhub-empresas" style="background:#111;color:#fff;border:2px solid #00c853;border-radius:18px;margin:18px auto;max-width:1100px;padding:24px"><p style="color:#00e676;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0">Publicidade · Indicação</p><h2 id="wellhub-empresas" style="font-size:clamp(26px,4vw,42px);line-height:1.1;margin:10px 0">Wellhub para empresas: 20% OFF nas 12 primeiras faturas</h2><p style="font-size:1.05rem;line-height:1.6;margin:0 0 18px">Benefício de bem-estar para sua equipe com condição especial de indicação. Ao contratar pelo nosso link, podemos ganhar créditos — sem custo extra para você.</p><p style="margin:0"><a href="wellhub.html" style="display:inline-block;background:#00c853;color:#06130a;font-weight:900;text-decoration:none;padding:14px 22px;border-radius:999px">Ver Wellhub para empresas →</a></p></section> <header class="hero">
-      <header class="hero"><div class="wrap hero-grid">
+
+<header class="hero">
+      <div class="wrap hero-grid">
         <div>
           <span class="hero-eyebrow">A loja oficial da @ufu_ia</span>
           <h1>Cursos e livros pra quem <span class="pink">pensa</span>, e ri <span class="stroke">enquanto pensa</span></h1>
           <p class="hero-sub">Nada de guru de palco nem promessa milagrosa. Aqui tem <strong>cursos e livros diretos ao ponto</strong>, feitos pela página que desmonta fake news todo dia: a <strong>@ufu_ia</strong>. Cursos práticos de IA, automação e vídeo, além de livros diretos ao ponto sobre política, INSS e filosofia. Escolhe o teu, paga na Hotmart e recebe na hora.</p>
-          <nav class="ponte" aria-label="Três caminhos da @ufu_ia">
-            <a data-ponte="guia-gratuito" href="guia-gratis.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
-              <span class="tag">Começa grátis</span><b>Guia gratuito</b>
-              <span>5 automações que a @ufu_ia usa todo dia no Muse, direto no seu e-mail.</span>
-            </a>
-            <a data-ponte="produto-tecnologia" href="automacao-sem-enrolacao.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
-              <span class="tag">Tecnologia</span><b>Automação sem Enrolação</b>
-              <span>IA e automação no-code para leigos, sem juridiquês e sem palco.</span>
-            </a>
-            <a data-ponte="clube" href="clube.html?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ponte-conversao&amp;utm_content=outros">
-              <span class="tag">Da casa</span><b>Clube ufu_ia</b>
-              <span>Cupons, lista de espera e as ofertas da página num lugar só.</span>
-            </a>
-          </nav>
-          <p style="margin:14px 0 0"><a href="caravana-posse.html">Caravana da Posse: Uberlândia para Brasília</a> · <a href="#produtos">Ver todos os cursos e livros</a></p>
-          <script>
-            (function(){
-              var q=new URLSearchParams(location.search);
-              var origem=(q.get('origem')||q.get('utm_content')||'outros').toLowerCase();
-              if(['mobilizacao','tecnologia','livro','outros'].indexOf(origem)<0) origem='outros';
-              document.querySelectorAll('[data-ponte]').forEach(function(a){
-                var u=new URL(a.getAttribute('href'),location.href);
-                u.searchParams.set('utm_content',origem);
-                u.searchParams.set('utm_term',a.getAttribute('data-ponte'));
-                a.setAttribute('href',u.pathname.split('/').pop()+u.search);
-              });
-            })();
-          </script>
+          <div class="ufusearch-home" hidden aria-hidden="true"></div><p class="hero-ctas"><a class="btn btn-pink" href="#catalogo">Ver catálogo</a></p>
           <div class="hero-facts">
             <span><b>8</b> cursos e livros autorais no ar</span>
             <span><b>7 dias</b> de garantia</span>
@@ -521,7 +528,7 @@
         </div>
       </div>
     </header>
-
+<section class="proof-strip" aria-label="Números verificáveis da @ufu_ia"><div class="proof-grid"><div><b>57 mil+</b><span>seguidores no Instagram, conferido em dezembro de 2026</span></div><div><b>Todo dia</b><span>posts novos na grade da @ufu_ia</span></div><div><b>7 dias</b><span>de garantia nos produtos vendidos pela Hotmart</span></div></div><p class="proof-note">Sem depoimento inventado: confere a página em <a href="https://www.instagram.com/ufu_ia" target="_blank" rel="noopener">instagram.com/ufu_ia</a>.</p></section>
 <main class="wrap" id="produtos">
       <section aria-labelledby="destaque-titulo">
         <div class="sec-head reveal">
@@ -558,14 +565,14 @@
         </article>
       </section>
 
-<section aria-labelledby="catalogo-titulo">
+<section id="catalogo" aria-labelledby="catalogo-titulo">
         <div class="sec-head reveal">
           <h2 id="catalogo-titulo">Catálogo <span class="pink">completo</span></h2>
           <p>Os clássicos da página: um guia para desmontar a extrema direita no argumento, um eBook para dominar vídeo com IA, o livro novo que relê a Bíblia inteira como uma simulação, o guia novo do INSS explicado sem juridiquês e o livro novo Política sem Juridiquês, que explica comunismo, capitalismo, socialismo e o resto em linguagem simples. Barato, direto e sem desculpa para não ter.</p>
         </div>
 
-        <div class="grid">
-<h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">IA e <span class="pink">Automação</span></h3><article class="card reveal">
+        <div role="group" aria-label="Filtrar catálogo" style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0"><button class="btn" data-filter="all">Tudo</button><button class="btn" data-filter="ia">IA e Automação</button><button class="btn" data-filter="politica">Política</button><button class="btn" data-filter="concursos">Concursos</button><button class="btn" data-filter="guias">Guias e Filosofia</button></div><script>document.querySelectorAll("[data-filter]").forEach(function(b){b.onclick=function(){var f=b.dataset.filter;document.querySelectorAll("[data-cat]").forEach(function(c){c.style.display=(f==="all"||c.dataset.cat===f)?"":"none"})}})</script><div class="grid">
+<h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase" data-cat="ia">IA e <span class="pink">Automação</span></h3><article class="card reveal">
             <div class="card-media">
               <img src="assets/capa-mestre-v2.webp" alt="Capa nova do Mestre dos Vídeos com IA, cérebro rosa de óculos com claquete, play neon e elementos de vídeo" width="900" height="1350" loading="lazy" />
             </div>
@@ -577,15 +584,13 @@
                 <span class="price-old">R$ 39,90</span>
                 <span class="price-now">R$ 29,90</span>
               </div>
-              <p class="price-note">Seguidor da @ufu_ia usa o cupom <strong>UFUIA10</strong> e ganha mais 10% de desconto.</p>
+              <p class="price-note">Com cupom <strong>UFUIA10</strong>, sai por R$ 26,91 no checkout.</p>
               <div class="buy-row">
                 <a class="btn btn-pink" href="https://pay.hotmart.com/J100442977J?off=wi82v0u3" target="_blank" rel="noopener">Comprar por R$ 29,90</a>
                 <a class="details-link" href="guia-video-ia.html">Guia grátis de 7 prompts</a>
               </div>
             </div>
-          </article><article class="card reveal">
-            <div class="card-body">
-              <span class="tag">Guia prático · Novo</span>
+          </article><article data-cat="ia" class="card reveal"><div class="card-media"><img src="assets/capa-automacao-sem-enrolacao.svg" alt="Capa Automação sem Enrolação" width="900" height="1350" loading="lazy"></div><div class="card-body"><span class="tag">Guia prático · Novo</span>
               <h3>Automação sem Enrolação</h3>
               <p class="desc"><strong>Para organizar rotina, trabalho e atendimento.</strong> WhatsApp Business, planilhas, Make, n8n, apps no-code, 30 prompts copiáveis, 12 fluxos passo a passo e produtividade para quem tem TDAH, sem programar e pelo celular.</p>
               <div class="price-row"><span class="price-now">R$ 37,00</span></div>
@@ -595,7 +600,7 @@
                 <a class="details-link" href="https://pay.hotmart.com/G109036055S?checkoutMode=10" target="_blank" rel="noopener">Comprar direto</a>
               </div>
             </div>
-          </article><h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Política e <span class="pink">Argumentação</span></h3><article class="card card-wide reveal">
+          </article><h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase" data-cat="politica">Política e <span class="pink">Argumentação</span></h3><article data-cat="politica" class="card card-wide reveal">
             <div class="card-media">
               <img src="assets/capa-politica-sem-juridiques.jpg" alt="Capa do eBook Política sem Juridiquês" width="1280" height="1920" loading="lazy" />
             </div>
@@ -627,7 +632,7 @@
                 <a class="details-link" href="https://go.hotmart.com/S107908605O" target="_blank" rel="noopener">Detalhes</a>
               </div>
             </div>
-          </article><article class="card reveal"><div class="card-body"><span class="tag">Concurso · Novo</span><h3>Professor Federal sem Enrolação</h3><p class="desc"><strong>Para o concurso UFU de professor, Edital PROGEP 206/2026.</strong> Núcleo comum completo em 112 páginas, guia gratuito de estratégia de 53 páginas, plano até a prova escrita, didática e títulos. Sem matéria específica de área. Sem promessa de aprovação.</p><div class="price-row"><span class="price-now">R$ 79,90</span></div><p class="price-note">Garantia de 7 dias. Extra opcional no checkout: Kit Banca na Mão, R$ 19,90.</p><div class="buy-row"><a class="btn btn-pink" href="concurso-professor-ufu.html">Ver o material por R$ 79,90</a><a class="details-link" href="https://pay.hotmart.com/U109045887A?checkoutMode=10" target="_blank" rel="noopener">Comprar direto</a></div></div></article><h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Guias Práticos e <span class="pink">Filosofia</span></h3><article class="card card-wide reveal">
+          </article><h3 data-cat="concursos" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Concursos</h3><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-professor-federal.svg" alt="Capa Professor Federal sem Enrolação" width="900" height="1350" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Novo</span><h3>Professor Federal sem Enrolação</h3><p class="desc"><strong>Para o concurso UFU de professor, Edital PROGEP 206/2026.</strong> Núcleo comum completo em 112 páginas, guia gratuito de estratégia de 53 páginas, plano até a prova escrita, didática e títulos. Sem matéria específica de área. Sem promessa de aprovação.</p><div class="price-row"><span class="price-now">R$ 79,90</span></div><p class="price-note">Garantia de 7 dias. Extra opcional no checkout: Kit Banca na Mão, R$ 19,90.</p><div class="buy-row"><a class="btn btn-pink" href="concurso-professor-ufu.html">Ver o material por R$ 79,90</a><a class="details-link" href="https://pay.hotmart.com/U109045887A?checkoutMode=10" target="_blank" rel="noopener">Comprar direto</a></div></div></article><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-receita-federal.svg" alt="Capa Receita Federal sem Enrolação" width="900" height="1350" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Em breve, sem venda no momento</span><h3>Receita Federal sem Enrolação</h3><p class="desc">Material em preparação para Auditor e Analista. Preços previstos do lote 1: Analista R$ 88, Auditor R$ 118 e Combo R$ 148. Ainda não está à venda.</p><div class="buy-row"><a class="btn btn-pink" href="receita-federal.html">Ver detalhes</a></div></div></article><h3 data-cat="guias" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Guias Práticos e <span class="pink">Filosofia</span></h3><article class="card card-wide reveal">
             <div class="card-media">
               <img src="assets/capa-inss-sem-juridiques.webp" alt="Capa do eBook INSS Sem Juridiquês: cérebro rosa de óculos segurando um documento e uma caneta, com ícones de calendário, dinheiro e cartão sobre fundo preto" width="1120" height="2240" loading="lazy" />
             </div>
@@ -643,7 +648,7 @@
                 <a class="details-link" href="inss-sem-juridiques.html">Detalhes</a>
               </div>
             </div>
-          </article><article class="card card-wide reveal">
+          </article><article data-cat="guias" class="card card-wide reveal">
             <div class="card-media">
               <img src="assets/capa-biblia-e-simulacao.webp" alt="Capa do livro A Bíblia e a Simulação: figuras humanas luminosas conectadas por uma rede de luz sobre um fundo cósmico escuro" width="1200" height="1697" loading="lazy" />
             </div>
@@ -652,10 +657,9 @@
               <h3>A Bíblia e a Simulação, Deus, o Código e a Mente Coletiva</h3>
               <p class="desc">Uma leitura completa da Bíblia, de Gênesis a Apocalipse, livro por livro, à luz da hipótese da simulação: a criação como código, os milagres como intervenções no sistema, e Deus como a Mente Coletiva de todos nós. São <b>117 páginas</b> cobrindo os 66 livros, sem pular nenhum.</p>
               <div class="price-row">
-                <span class="price-now">R$ 29,90</span>
-              </div>
+                <span class="price-old">R$ 29,90</span> <span class="price-now">R$ 19,90</span></div><p class="price-note"><strong>117 páginas.</strong> No checkout da Hotmart, aplica o cupom <strong>UFUIA10</strong> para fechar por <strong>R$ 19,90</strong>.</p><div class="coupon"><span class="coupon-code">UFUIA10</span><button class="btn-copy" type="button" data-code="UFUIA10">Copiar cupom</button></div>
               <div class="buy-row">
-                <a class="btn btn-pink" href="https://pay.hotmart.com/H108806150D" target="_blank" rel="noopener">Comprar por R$ 19,90</a>
+                <a class="btn btn-pink" href="https://pay.hotmart.com/H108806150D" target="_blank" rel="noopener">Comprar com cupom por R$ 19,90</a>
                 <a class="details-link" href="https://go.hotmart.com/H108806150D" target="_blank" rel="noopener">Detalhes</a>
               </div>
             </div>
@@ -663,18 +667,18 @@
         </div>
       </section>
 
-<section aria-labelledby="planos-titulo" style="padding: 40px 0 10px;">
+<!-- Combos ocultos até existir checkout real de combo. --><section aria-labelledby="planos-titulo" style="padding: 40px 0 10px;">
         <div class="sec-head reveal">
           <h2 id="planos-titulo">Teu Instagram <span class="pink">rodando sozinho</span></h2>
           <p>Planos de automação com o Muse: integração que responde comentários de forma automática, com o tom da tua página. Essencial R$ 497, Avançado R$ 997, Completo R$ 1.997. Pagamento único no Pix, sem mensalidade de ferramenta.</p>
-          <p><a class="btn btn-pink" href="automacao.html">Ver os planos</a></p>
+          <div class="feito-grid"><article class="feito-card"><h3>Essencial</h3><div class="feito-price">R$ 497</div><p>Pagamento único no Pix.</p><p>Para começar a automação de comentários.</p><a class="btn btn-pink" href="automacao.html">Ver o Essencial</a></article><article class="feito-card"><h3>Avançado</h3><div class="feito-price">R$ 997</div><p>Pagamento único no Pix.</p><p>Tom da página e grade mais completa.</p><a class="btn btn-pink" href="automacao.html">Ver o Avançado</a></article><article class="feito-card"><h3>Completo</h3><div class="feito-price">R$ 1.997</div><p>Pagamento único no Pix.</p><p>Operação completa, com mais carrosséis e suporte.</p><a class="btn btn-pink" href="automacao.html">Ver o Completo</a></article></div><p>Sem call ao vivo e sem passar senha. Suporte por mensagem.</p>
         </div>
       </section>
       <section aria-labelledby="guia-gratis-titulo" style="padding: 40px 0 10px;">
         <div class="featured" style="grid-template-columns: 1fr; padding: 34px 30px;">
           <span class="hero-eyebrow">Guia gratuito</span>
           <h2 id="guia-gratis-titulo" style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(30px, 5vw, 46px); line-height: 1.05; text-transform: uppercase; margin: 14px 0 12px;">5 automações que a @ufu_ia usa <span style="color: var(--pink);">todo dia</span> no Muse</h2>
-          <p style="color: var(--muted); max-width: 46em; margin: 0 0 22px;">Responder comentários no teu tom, postar carrossel na grade, story com aprovação, cobrança diária e comentário fixado da loja. Preenche o formulário com nome, e-mail e consentimento que o PDF chega automaticamente no teu e-mail em poucos minutos, enviado por ufuiarti@gmail.com, sem ZIP e sem download direto, com os comandos e as regras que protegem a conta. Sem spam: só entra quem pediu, e tu sai da lista quando quiser.</p>
+          <p style="color: var(--muted); max-width: 46em; margin: 0 0 22px;">PDF direto no teu e-mail, com consentimento e sem spam. Sai da lista quando quiser.</p>
           <p style="margin: 0;"><a class="btn btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSd7bKKzlLpyv61BAc-4kV4GCu_mMJE4jt1mgjFK9DCYye0gWQ/viewform" target="_blank" rel="noopener">Quero o guia grátis</a></p>
           <p style="margin:10px 0 0;font-size:.9rem">Guias gratuitos: <a href="guia-gratis.html">5 automações no Muse</a> · <a href="guia-video-ia.html">Vídeo com IA</a> · <a href="guia-escala-5x2.html">Escala 5x2 sem juridiquês</a> · <a href="estrategia-gratis-concurso-ufu.html">Estratégia do concurso UFU</a></p>
           <p style="margin:10px 0 0;font-size:.9rem"><a href="privacidade.html">Como cuidamos do teu e-mail</a></p>
@@ -688,7 +692,7 @@
         <div class="featured" style="grid-template-columns: 1fr; padding: 34px 30px;">
           <span class="hero-eyebrow">Guia gratuito de vídeo com IA</span>
           <h2 id="guia-video-ia-titulo" style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(30px, 5vw, 46px); line-height: 1.05; text-transform: uppercase; margin: 14px 0 12px;">7 prompts prontos para <span style="color: var(--pink);">criar vídeo com IA</span></h2>
-          <p style="color: var(--muted); max-width: 46em; margin: 0 0 22px;">Prompt para copiar e colar, fluxo do zero ao primeiro vídeo, ferramentas gratuitas comparadas e os erros que queimam crédito. Preenche o formulário com nome, e-mail e consentimento que o PDF chega automaticamente no teu e-mail em poucos minutos, enviado por ufuiarti@gmail.com, sem ZIP e sem download direto. Sem spam: só entra quem pediu, e tu sai da lista quando quiser.</p>
+          <p style="color: var(--muted); max-width: 46em; margin: 0 0 22px;">7 prompts prontos, PDF direto no teu e-mail, com consentimento e sem spam.</p>
           <p style="margin: 0;"><a class="btn btn-pink" href="guia-video-ia.html">Ver o guia grátis</a></p>
           <p style="margin:10px 0 0;font-size:.9rem"><a href="privacidade.html">Como cuidamos do teu e-mail</a></p>
         </div>
@@ -768,8 +772,8 @@
             </div>
           </div>
 </section>
+<section class="wellhub-footer" aria-label="Wellhub para empresas"><div class="wellhub-card"><span class="wellhub-kicker">Publicidade · Indicação</span><h2 style="margin:8px 0">Wellhub para empresas: 20% OFF nas 12 primeiras faturas</h2><p>Contratando pelo nosso link, a página pode ganhar créditos, sem custo extra para a empresa.</p><a class="btn btn-pink" href="wellhub.html">Ver Wellhub para empresas</a></div></section>
       </main>
-    </main>
 
 <div class="trust">
       <div class="wrap">
@@ -870,6 +874,29 @@
       })();
     </script>
   <script src="assistente-ufu-ia.js" defer></script>
-<!-- seo-geo-links --><nav style="max-width:860px;margin:30px auto;padding:0 20px;font-size:.95rem">Páginas de produto: <a href="instagram-no-automatico.html">instagram no automatico</a> <a href="mestre-videos-ia.html">mestre videos ia</a> <a href="biblia-e-simulacao.html">biblia e simulacao</a> <a href="desbugando-extrema-direita.html">desbugando extrema direita</a> <a href="politica-sem-juridiques.html">politica sem juridiques</a> <a href="inss-sem-juridiques.html">inss sem juridiques</a></nav><script src="menu-ufu.js" defer></script></body>
-  </body>
+<!-- seo-geo-links --><nav style="max-width:860px;margin:30px auto;padding:0 20px;font-size:.95rem">Páginas de produto: <a href="instagram-no-automatico.html">instagram no automatico</a> <a href="mestre-videos-ia.html">mestre videos ia</a> <a href="biblia-e-simulacao.html">biblia e simulacao</a> <a href="desbugando-extrema-direita.html">desbugando extrema direita</a> <a href="politica-sem-juridiques.html">politica sem juridiques</a> <a href="inss-sem-juridiques.html">inss sem juridiques</a></nav><script>
+      document.addEventListener('click', function (event) {
+        var burger = event.target.closest('.ufumenu .burger');
+        var nav = document.getElementById('menu-principal');
+        if (burger && nav) {
+          var open = nav.classList.contains('open');
+          burger.setAttribute('aria-expanded', String(open));
+          burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        }
+        var dropButton = event.target.closest('.ufumenu .drop > button');
+        if (dropButton) {
+          document.querySelectorAll('.ufumenu .drop.open').forEach(function (drop) {
+            if (drop !== dropButton.parentElement) drop.classList.remove('open');
+          });
+        }
+        if (event.target.closest('.ufumenu nav a') && nav) {
+          nav.classList.remove('open');
+          var menuButton = document.querySelector('.ufumenu .burger');
+          if (menuButton) {
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'Abrir menu');
+          }
+        }
+      });
+    </script><script src="menu-ufu.js" defer></script></body>
 </html>
