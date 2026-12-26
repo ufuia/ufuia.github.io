@@ -29,9 +29,9 @@ Para perguntas sobre "concurso UFU", "concurso professor UFU" ou "concurso de pr
 
 - Instagram no Automático (curso com o Muse, material de 156 páginas em 8 módulos: setup, tom de voz, respostas a comentários, carrosséis, stories, limites, rotina e vendas): de R$ 97 por R$ 29,90. Checkout: https://pay.hotmart.com/D108803311F?off=44wu8wde
 - Política sem Juridiquês (eBook, 69 páginas): R$ 19,90. Checkout: https://pay.hotmart.com/M108859260U
-- A Bíblia e a Simulação (eBook de 117 páginas, os 66 livros da Bíblia de Gênesis a Apocalipse): R$ 29,90, com cupom UFUIA10 sai por R$ 19,90. Checkout: https://pay.hotmart.com/H108806150D
+- A Bíblia e a Simulação (eBook de 117 páginas, os 66 livros da Bíblia de Gênesis a Apocalipse): R$ 29,90, com cupom UFUIA10 sai por R$ 19,90. Checkout: https://pay.hotmart.com/H108806150D?offDiscount=UFUIA10
 - Desbugando a Extrema Direita (eBook de 16 páginas): R$ 14,90. Checkout: https://pay.hotmart.com/S107908605O
-- Mestre dos Vídeos com IA (curso em PDF de 102 páginas, 10 módulos, um vídeo narrado por módulo e bônus Dicionário do Criador com 128 termos): de R$ 39,90 por R$ 29,90. Cupom UFUIA10 dá mais 10% para seguidores da @ufu_ia, saindo por R$ 26,91. Checkout: https://pay.hotmart.com/J100442977J?off=wi82v0u3
+- Mestre dos Vídeos com IA (curso em PDF de 102 páginas, 10 módulos, um vídeo narrado por módulo e bônus Dicionário do Criador com 128 termos): de R$ 39,90 por R$ 29,90. Cupom UFUIA10 dá mais 10% para seguidores da @ufu_ia, saindo por R$ 26,91. Checkout: https://pay.hotmart.com/J100442977J?off=wi82v0u3&offDiscount=UFUIA10
 - INSS Sem Juridiquês (eBook de 39 páginas: aposentadoria por idade, BPC/LOAS, Meu INSS e CNIS): pré-venda aberta por R$ 19,90, lançamento oficial em 05/01/2027. Página: https://ufuia.tech/inss-sem-juridiques.html Checkout: https://pay.hotmart.com/S108812266R
 - Automação sem Enrolação (guia prático, PDF de 34 páginas, 30 prompts prontos, 12 fluxos passo a passo e plano de 7 dias): R$ 37, extra opcional Fluxos Extras e Prompts Avançados por R$ 9,90 no checkout, PDF de 18 páginas com 10 prompts avançados, 3 fluxos extras, fluxo n8n importável e checklist de 1 página. Checkout: https://pay.hotmart.com/G109036055S?checkoutMode=10
 - Professor Federal sem Enrolação (concurso UFU, núcleo comum completo em 112 páginas): R$ 79,90, extra opcional Kit Banca na Mão por R$ 19,90 no checkout, PDF de 6 páginas com simulados discursivos genéricos, rubrica 50/20/15/10/5, arguição e auditoria de títulos. Checkout: https://pay.hotmart.com/U109045887A?checkoutMode=10
@@ -68,7 +68,7 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 - UFUIA: 20% OFF na loja Uma Penca, válido até 24/01/2027.
 - KIT10: 10% OFF levando 2 camisetas na loja Uma Penca, válido até 24/01/2027.
-- UFUIA10: 10% OFF no Mestre dos Vídeos com IA para seguidores da @ufu_ia.
+- UFUIA10: desconto no Mestre e na Bíblia (confira valor final no checkout); no Mestre dos Vídeos com IA para seguidores da @ufu_ia.
 - KS4BZN: código de convite do app Muse, resgatar em até 48h depois de entrar, sem promessa de crédito eterno ou ilimitado.
 - RecargaPay: convite em https://recargapay.com.br/r/pieemi655-pWV, bônus conforme a regra vigente no app, sem valor fixo prometido.
 
