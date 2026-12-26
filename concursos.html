@@ -15,12 +15,15 @@
 </head><body><main>
 <p class=rosa><b>@ufu_ia · Concursos pelo Brasil</b></p>
 <h1>Concursos abertos no Brasil, <span class=rosa>sem enrolação</span></h1>
-<p><b>Resposta direta:</b> filtre <b>Brasil inteiro</b>, depois o <b>estado</b> e dentro dele o <b>município</b>. Cada concurso cadastrado mostra órgão, banca, cargo, remuneração, início e fim das inscrições e data da prova, com edital para baixar e o curso daquele edital. Cadastro atualizado em 26/12/2026, com conferência na fonte indicada em cada card. Retificação manda: confira sempre o edital oficial antes de pagar taxa.</p>
+<p><b>Resposta direta:</b> filtre <b>Brasil inteiro</b>, <b>estado</b>, <b>município</b>, <b>cargo</b> e <b>remuneração</b>. Cada concurso cadastrado mostra órgão, banca, cargo, remuneração, início e fim das inscrições e data da prova, com edital para baixar e o curso daquele edital. Cadastro atualizado em 26/12/2026, com conferência na fonte indicada em cada card. Retificação manda: confira sempre o edital oficial antes de pagar taxa.</p>
 
 <section class=filtros aria-label="Filtros de concursos">
 <label>Onde<select id=f-abrangencia><option value="">Brasil inteiro</option><option value="Brasil">Nacional, Brasil todo</option><option value="Estadual">Estadual</option><option value="Municipal">Municipal</option></select></label>
 <label>Estado<select id=f-uf><option value="">Todos os estados</option></select></label>
 <label>Município<select id=f-municipio><option value="">Todos os municípios</option></select></label>
+<label>Cargo<select id=f-cargo><option value="">Todos os cargos</option><option>Professor e educação</option><option>Polícia e segurança</option><option>Saúde</option><option>Administrativo e atendimento</option><option>Fiscal, auditoria e regulação</option><option>Jurídico e defensoria</option><option>Militar e marinha</option><option>Outros cargos</option></select></label>
+<label>Remuneração<select id=f-remuneracao><option value="">Qualquer remuneração</option><option value="0-3000">Até R$ 3 mil</option><option value="3000-6000">R$ 3 mil a R$ 6 mil</option><option value="6000-10000">R$ 6 mil a R$ 10 mil</option><option value="10000-999999">Acima de R$ 10 mil</option><option value="ver">Ver edital</option></select></label>
+<label>Ordenar<select id=f-ordem><option value="prazo">Fim das inscrições</option><option value="remuneracao">Maior remuneração</option></select></label>
 <label>Buscar órgão, banca ou cargo<input id=f-busca type=search placeholder="Ex.: professor, Cebraspe, guarda"></label>
 </section>
 <p id=contador role=status></p>
@@ -30,7 +33,7 @@
 <section class=card><h2>Como o cadastro funciona</h2>
 <ul>
 <li><b>Busca pelo Brasil todo:</b> editais federais, estaduais e municipais entram no cadastro com órgão, banca, cargo, remuneração, inscrições e prova.</li>
-<li><b>Filtro em cascata:</b> Brasil, estado e município. Concurso nacional aparece em Brasil inteiro; estadual aparece no estado; municipal aparece no estado e no município.</li>
+<li><b>Filtro em cascata:</b> Brasil, estado, município, cargo e remuneração. Concurso nacional aparece em Brasil inteiro; estadual aparece no estado; municipal aparece no estado e no município.</li>
 <li><b>Edital para baixar:</b> o botão de cada card leva ao edital ou à página oficial indicada. Confira retificações antes de se inscrever.</li>
 <li><b>Curso do edital:</b> cada concurso tem o curso daquele edital. Os que ainda não existem entram em produção a partir de 27/12/2026, um por vez, na ordem de prazo e procura.</li>
 <li><b>Sem promessa:</b> material organiza e traduz o edital. Aprovação é estudo, método e prova bem feita. Guru que vende atalho entra no deboche, não no cadastro.</li>
@@ -53,11 +56,23 @@ const fmt=d=>{if(!d)return"Ver edital";const[a,m,dd]=d.split("-");return dd+"/"+
 let dados=[];
 const $=id=>document.getElementById(id);
 function opcoes(sel,valores,rotulo){const atual=sel.value;sel.innerHTML='<option value="">'+rotulo+"</option>"+valores.map(v=>'<option value="'+v+'">'+v+"</option>").join("");sel.value=valores.includes(atual)?atual:""}
+function categoriaCargo(c){const t=(c.cargo+" "+c.orgao).toLowerCase();
+ if(/professor|magistério|docente|educação|pedagog/.test(t))return"Professor e educação";
+ if(/polícia|policial|guarda|penal|segurança|delegado|investigador|escrivão/.test(t))return"Polícia e segurança";
+ if(/saúde|enferm|médic|farmac|fisioterap|psicólog|nutricion|dentista/.test(t))return"Saúde";
+ if(/auditor|fiscal|tribut|regulaç/.test(t))return"Fiscal, auditoria e regulação";
+ if(/defensor|jurídic|advogad|procurador|juiz|promotor/.test(t))return"Jurídico e defensoria";
+ if(/marinheiro|efomm|militar|oficial|praça|soldado|cfo/.test(t))return"Militar e marinha";
+ if(/administrat|atendimento|assistente|auxiliar|escriturário/.test(t))return"Administrativo e atendimento";
+ return"Outros cargos"}
+function maiorRemuneracao(c){const v=[...(c.remuneracao||"").matchAll(/R\$\s*([\d.]+,\d{2})/g)].map(m=>parseFloat(m[1].replace(/\./g,"").replace(",",".")));return v.length?Math.max(...v):null}
 function render(){
- const ab=$("f-abrangencia").value,uf=$("f-uf").value,mun=$("f-municipio").value,q=$("f-busca").value.trim().toLowerCase();
- const lista=dados.filter(c=>(!ab||c.abrangencia===ab)&&(!uf||c.uf===uf||c.uf==="BR")&&(!mun||c.municipio===mun)&&(!q||(c.orgao+" "+c.banca+" "+c.cargo+" "+c.municipio+" "+c.uf).toLowerCase().includes(q)))
- .sort((a,b)=>(a.inscricao_fim||"9999").localeCompare(b.inscricao_fim||"9999"));
- $("contador").textContent=lista.length+" concurso(s) no filtro, de "+dados.length+" cadastrados. Ordenado pelo fim das inscrições.";
+ const ab=$("f-abrangencia").value,uf=$("f-uf").value,mun=$("f-municipio").value,cargo=$("f-cargo").value,rem=$("f-remuneracao").value,ordem=$("f-ordem").value,q=$("f-busca").value.trim().toLowerCase();
+ const lista=dados.filter(c=>{const mr=maiorRemuneracao(c);let okRem=true;
+ if(rem==="ver")okRem=mr===null;else if(rem){const[min,max]=rem.split("-").map(Number);okRem=mr!==null&&mr>min&&mr<=max}
+ return(!ab||c.abrangencia===ab)&&(!uf||c.uf===uf||c.uf==="BR")&&(!mun||c.municipio===mun)&&(!cargo||categoriaCargo(c)===cargo)&&okRem&&(!q||(c.orgao+" "+c.banca+" "+c.cargo+" "+c.municipio+" "+c.uf).toLowerCase().includes(q))})
+ .sort((a,b)=>ordem==="remuneracao"?((maiorRemuneracao(b)||0)-(maiorRemuneracao(a)||0)):(a.inscricao_fim||"9999").localeCompare(b.inscricao_fim||"9999"));
+ $("contador").textContent=lista.length+" concurso(s) no filtro, de "+dados.length+" cadastrados. Ordenado por "+(ordem==="remuneracao"?"maior remuneração":"fim das inscrições")+". Remuneração usa o maior valor citado no card.";
  $("lista").innerHTML=lista.map(c=>'<section class=card><span class=tag>'+c.abrangencia.toUpperCase()+"</span><span class=tag>"+(c.uf==="BR"?"BRASIL":c.uf+" · "+c.municipio)+"</span>"+
  "<h2>"+c.orgao+"</h2><table>"+
  "<tr><th>Banca</th><td>"+c.banca+"</td></tr>"+
@@ -68,13 +83,13 @@ function render(){
  "<tr><th>Curso deste edital</th><td>"+c.curso_status+"</td></tr></table>"+
  '<p><a class=btn href="'+c.edital_url+'" target=_blank rel="noopener">Baixar edital / fonte oficial</a>'+
  (c.curso_url?'<a class=btn2 href="'+c.curso_url+'">Ver curso deste edital</a>':'<a class=btn2 href="clube.html">Entrar na lista do curso</a>')+"</p>"+
- "<p><small>Conferido em "+fmt(c.conferido_em)+". Confira retificações na fonte oficial.</small></p></section>").join("")||"<section class=card><h2>Nada nesse filtro ainda</h2><p>Troque o estado ou o município. O cadastro cresce todo dia, edital por edital.</p></section>";
+ "<p><small>Conferido em "+fmt(c.conferido_em)+". Confira retificações na fonte oficial.</small></p></section>").join("")||"<section class=card><h2>Nada nesse filtro ainda</h2><p>Troque estado, município, cargo ou remuneração. O cadastro cresce todo dia, edital por edital.</p></section>";
 }
 fetch("concursos.json").then(r=>r.json()).then(j=>{dados=j.concursos;
  opcoes($("f-uf"),[...new Set(dados.map(c=>c.uf).filter(u=>u!=="BR"))].sort(),"Todos os estados");
  const atualizarMunicipios=()=>{const uf=$("f-uf").value;opcoes($("f-municipio"),[...new Set(dados.filter(c=>!uf||c.uf===uf).map(c=>c.municipio))].sort(),"Todos os municípios")};
  $("f-uf").addEventListener("change",()=>{atualizarMunicipios();render()});
- ["f-abrangencia","f-municipio"].forEach(id=>$(id).addEventListener("change",render));
+ ["f-abrangencia","f-municipio","f-cargo","f-remuneracao","f-ordem"].forEach(id=>$(id).addEventListener("change",render));
  $("f-busca").addEventListener("input",render);
  atualizarMunicipios();render();
 }).catch(()=>{$("contador").textContent="Não consegui carregar o cadastro agora. Recarregue a página."});
