@@ -11,6 +11,7 @@ const UFU_INDEX=[
 {t:'Automação sem Enrolação',c:'Cursos',u:'automacao-sem-enrolacao.html',k:'curso automacao muse fluxos produtividade'},
 {t:'Feito Pra Você',c:'Cursos · Serviço',u:'automacao.html',k:'servico feito pra voce automacao consultoria planos'},
 {t:'UFU IA Studio',c:'Clube · Ferramenta',u:'studio.html',k:'studio ferramenta ia gemini gerar conteudo'},
+{t:'Concursos pelo Brasil',c:'Concursos',u:'concursos.html',k:'concursos brasil edital aberto cargo remuneracao estado municipio filtrar'},
 {t:'Professor Federal UFU',c:'Concursos',u:'concurso-professor-ufu.html',k:'concurso ufu concurso professor federal ufu edital progep universidade'},
 {t:'Receita Federal',c:'Concursos',u:'receita-federal.html',k:'receita federal concurso auditor analista tributario fgv edital prova'},
 {t:'Guia grátis Receita Federal',c:'Concursos · Grátis',u:'guia-rfb.html',k:'receita federal guia gratis concurso estrategia rfb'},
