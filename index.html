@@ -333,8 +333,8 @@
         border-color: var(--pink);
         box-shadow: 0 22px 46px rgba(255,46,136,.18);
       }
-      .card-media { aspect-ratio: 4 / 3.4; overflow: hidden; }
-      .card-media img { width: 100%; height: 100%; object-fit: cover; }
+      .card-media { aspect-ratio: 4 / 3.4; overflow: hidden; background: var(--bg); }
+      .card-media img { width: 100%; height: 100%; object-fit: contain; object-position: center; background: var(--bg); }
       .card-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
       .card h3 { font-size: 27px; }
       .card .desc { flex: 0 0 auto; }
@@ -344,7 +344,7 @@
       .card .btn { flex: 1; }
       .card-wide { grid-column: 1 / -1; flex-direction: row; }
       .card-wide .card-media { flex: 0 0 42%; aspect-ratio: auto; }
-      .card-wide .card-media img { object-position: center top; }
+      .card-wide .card-media img { object-fit: contain; object-position: center; }
       .card-wide .card-body { justify-content: center; }
 
       /* ---------- trust band ---------- */
@@ -576,7 +576,7 @@
         <div role="group" aria-label="Filtrar catálogo" style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0"><button class="btn" data-filter="all" aria-pressed="true">Tudo</button><button class="btn" data-filter="ia" aria-pressed="false">IA e Automação</button><button class="btn" data-filter="politica" aria-pressed="false">Política</button><button class="btn" data-filter="concursos" aria-pressed="false">Concursos</button><button class="btn" data-filter="guias" aria-pressed="false">Guias e Filosofia</button></div><script>document.querySelectorAll("[data-filter]").forEach(function(b){b.onclick=function(){var f=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});document.querySelectorAll("[data-cat]").forEach(function(c){c.style.display=(f==="all"||c.dataset.cat===f)?"":"none"})}})</script><div class="grid">
 <h3 style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase" data-cat="ia">IA e <span class="pink">Automação</span></h3><article data-cat="ia" class="card reveal">
             <div class="card-media">
-              <img src="assets/capa-mestre-v2.webp" alt="Capa nova do Mestre dos Vídeos com IA, cérebro rosa de óculos com claquete, play neon e elementos de vídeo" width="720" height="1080" loading="lazy" />
+              <img src="assets/capa-mestre-v2.webp" alt="Capa nova do Mestre dos Vídeos com IA, cérebro rosa de óculos com claquete, play neon e elementos de vídeo" width="900" height="1350" loading="lazy" />
             </div>
             <div class="card-body">
               <span class="tag">Curso em PDF + vídeos</span>
@@ -592,7 +592,7 @@
                 <a class="details-link" href="guia-video-ia.html">Guia grátis de 7 prompts</a>
               </div>
             </div>
-          </article><article data-cat="ia" class="card reveal"><div class="card-media"><img src="assets/capa-automacao-sem-enrolacao.webp" alt="Capa Automação sem Enrolação" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Guia prático · Novo</span>
+          </article><article data-cat="ia" class="card reveal"><div class="card-media"><img src="assets/capa-automacao-sem-enrolacao.webp" alt="Capa do guia Automação sem Enrolação da @ufu_ia" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Guia prático · Novo</span>
               <h3>Automação sem Enrolação</h3>
               <p class="desc"><strong>Para organizar rotina, trabalho e atendimento.</strong> WhatsApp Business, planilhas, Make, n8n, apps no-code, 30 prompts copiáveis, 12 fluxos passo a passo e produtividade para quem tem TDAH, sem programar e pelo celular.</p>
               <div class="price-row"><span class="price-now">R$ 37,00</span></div>
@@ -634,7 +634,7 @@
                 <a class="details-link" href="https://go.hotmart.com/S107908605O" target="_blank" rel="noopener">Detalhes</a>
               </div>
             </div>
-          </article><h3 data-cat="concursos" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Concursos</h3><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-professor-federal.webp" alt="Capa Professor Federal sem Enrolação" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Novo</span><h3>Professor Federal sem Enrolação</h3><p class="desc"><strong>Para o concurso UFU de professor, Edital PROGEP 206/2026.</strong> Núcleo comum completo em 112 páginas, guia gratuito de estratégia de 53 páginas, plano até a prova escrita, didática e títulos. Sem matéria específica de área. Sem promessa de aprovação.</p><div class="price-row"><span class="price-now">R$ 79,90</span></div><p class="price-note">Garantia de 7 dias. Extra opcional no checkout: Kit Banca na Mão, R$ 19,90.</p><div class="buy-row"><a class="btn btn-pink" href="https://pay.hotmart.com/U109045887A?checkoutMode=10" target="_blank" rel="noopener">Comprar por R$ 79,90</a><a class="details-link" href="concurso-professor-ufu.html">Ver detalhes do material</a></div></div></article><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-receita-federal.webp" alt="Capa Receita Federal sem Enrolação" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Em breve, sem venda no momento</span><h3>Receita Federal sem Enrolação</h3><p class="desc">Material em preparação para Auditor e Analista. Preços previstos do lote 1: Analista R$ 88, Auditor R$ 118 e Combo R$ 148. Ainda não está à venda.</p><div class="buy-row"><a class="btn btn-pink" href="guia-rfb.html">Pegar o guia grátis da Receita</a><a class="details-link" href="receita-federal.html">Ver detalhes, em breve</a><a class="details-link" href="#comece-gratis">Comece grátis</a></div></div></article><h3 data-cat="guias" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Guias Práticos e <span class="pink">Filosofia</span></h3><article data-cat="guias" class="card card-wide reveal">
+          </article><h3 data-cat="concursos" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Concursos</h3><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-professor-federal.webp" alt="Capa do material Professor Federal sem Enrolação para o concurso de professor da UFU" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Novo</span><h3>Professor Federal sem Enrolação</h3><p class="desc"><strong>Para o concurso UFU de professor, Edital PROGEP 206/2026.</strong> Núcleo comum completo em 112 páginas, guia gratuito de estratégia de 53 páginas, plano até a prova escrita, didática e títulos. Sem matéria específica de área. Sem promessa de aprovação.</p><div class="price-row"><span class="price-now">R$ 79,90</span></div><p class="price-note">Garantia de 7 dias. Extra opcional no checkout: Kit Banca na Mão, R$ 19,90.</p><div class="buy-row"><a class="btn btn-pink" href="https://pay.hotmart.com/U109045887A?checkoutMode=10" target="_blank" rel="noopener">Comprar por R$ 79,90</a><a class="details-link" href="concurso-professor-ufu.html">Ver detalhes do material</a></div></div></article><article data-cat="concursos" class="card reveal"><div class="card-media"><img src="assets/capa-receita-federal.webp" alt="Capa do material Receita Federal sem Enrolação para Auditor e Analista" width="720" height="1080" loading="lazy"></div><div class="card-body"><span class="tag">Concurso · Em breve, sem venda no momento</span><h3>Receita Federal sem Enrolação</h3><p class="desc">Material em preparação para Auditor e Analista. Preços previstos do lote 1: Analista R$ 88, Auditor R$ 118 e Combo R$ 148. Ainda não está à venda.</p><div class="buy-row"><a class="btn btn-pink" href="guia-rfb.html">Pegar o guia grátis da Receita</a><a class="details-link" href="receita-federal.html">Ver detalhes, em breve</a><a class="details-link" href="#comece-gratis">Comece grátis</a></div></div></article><h3 data-cat="guias" style="grid-column:1/-1;margin:18px 0 0;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(22px,3.5vw,32px);text-transform:uppercase">Guias Práticos e <span class="pink">Filosofia</span></h3><article data-cat="guias" class="card card-wide reveal">
             <div class="card-media">
               <img src="assets/capa-inss-sem-juridiques.webp" alt="Capa do eBook INSS Sem Juridiquês: cérebro rosa de óculos segurando um documento e uma caneta, com ícones de calendário, dinheiro e cartão sobre fundo preto" width="1120" height="2240" loading="lazy" />
             </div>
