@@ -68,7 +68,7 @@ Integração do Muse com o Instagram para responder comentários de forma autom�
 
 - UFUIA: 20% OFF na loja Uma Penca, válido até 24/01/2027.
 - KIT10: 10% OFF levando 2 camisetas na loja Uma Penca, válido até 24/01/2027.
-- UFUIA10: desconto no Mestre e na Bíblia (confira valor final no checkout); no Mestre dos Vídeos com IA para seguidores da @ufu_ia.
+- UFUIA10: já aplicado no link do checkout. Na Bíblia e a Simulação tira R$ 10, de R$ 29,90 para R$ 19,90. No Mestre dos Vídeos com IA tira 10%, de R$ 29,90 para R$ 26,91. Valores conferidos no checkout em 26/12/2026.
 - KS4BZN: código de convite do app Muse, resgatar em até 48h depois de entrar, sem promessa de crédito eterno ou ilimitado.
 - RecargaPay: convite em https://recargapay.com.br/r/pieemi655-pWV, bônus conforme a regra vigente no app, sem valor fixo prometido.
 
@@ -105,7 +105,7 @@ Professor Federal sem Enrolação é o núcleo comum completo do concurso UFU de
 
 Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com cadastro e consentimento: https://ufuia.tech/estrategia-gratis-concurso-ufu.html Formulário: https://docs.google.com/forms/d/e/1FAIpQLSfDbnVrBrh4ngq05oM9i7ospySEGn8x9p58eaK6Pmc1O8UrzA/viewform
 - [Receita Federal sem Enrolação](https://ufuia.tech/receita-federal.html): preparação para Auditor-Fiscal e Analista-Tributário, Edital 1/2026 FGV, prova 21/03/2027. Em breve, venda ainda não aberta, sem checkout. Preços previstos do Lote 1: Analista R$ 88, Auditor R$ 118, Combo R$ 148. São 589 questões comentadas.
-- [Guia gratuito Raio-X da Receita](https://ufuia.tech/guia-rfb.html): Raio-X do edital, cronograma de 90 dias e 3 mapas mentais. Em breve: o formulário de envio ainda não está aberto.
+- [Guia gratuito Raio-X da Receita](https://ufuia.tech/guia-rfb.html): Raio-X do edital, cronograma de 90 dias e 3 mapas mentais. Status em 26/12/2026: em breve, o formulário de envio ainda não está aberto e nenhum PDF é enviado a partir dessa página hoje. A home anuncia do mesmo jeito, como "em breve", sem prometer entrega imediata.
 - [Diagnóstico Express (10 questões) Receita FGV](https://ufuia.tech/simulado-rfb.html): 10 questões comentadas das novidades 2026.
 - [Caravana Popular da Posse](https://ufuia.tech/caravana-posse.html): Uberlândia para Brasília em 05/01/2027, R$ 300 segundo lote esgotando, reservas WhatsApp (34) 98413-4339, embarque a confirmar, horários em Brasília previstos.
 
@@ -121,7 +121,7 @@ Guia gratuito de estratégia e edital do concurso UFU 206/2026, 53 páginas, com
 - Loja: camisetas da posse, camisetas, canecas, kits e ecobags em camisetas.html
 - Cursos: Instagram no Automático, Mestre dos Vídeos com IA, Automação sem Enrolação e Feito Pra Você
 - Clube: Clube ufu_ia com cupons e UFU IA Studio
-- Concursos: Professor Federal UFU, Receita Federal, estratégia grátis UFU, guia grátis Receita, simulado, edital Receita 2026, Fluência em Dados e IA e Reforma Tributária na prova
+- Concursos: radar de concursos no Brasil em https://ufuia.tech/concursos.html, Professor Federal UFU, Receita Federal, estratégia grátis UFU, guia grátis Receita em breve, simulado, edital Receita 2026, Fluência em Dados e IA e Reforma Tributária na prova
 - Guia grátis: 5 automações no Muse, vídeo com IA (7 prompts) e escala 5x2 sem juridiquês
 - Sobre: página Sobre a @ufu_ia em sobre.html, sátira política social-democrata e progressista, personagem de IA, adm homem e corinthiano, bordão Cérebro ligado, deboche afiado
 - Livros: A Bíblia e a Simulação, Desbugando a Extrema Direita, Política sem Juridiquês e INSS Sem Juridiquês
