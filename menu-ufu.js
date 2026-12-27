@@ -6,7 +6,7 @@ const UFU_INDEX=[
 {t:'Ecobags',c:'Loja',u:'camisetas.html#ecobag',k:'ecobag ecobags bolsa loja'},
 {t:'Caravana Popular da Posse',c:'Caravana',u:'caravana-posse.html',k:'caravana posse brasilia uberlandia onibus viagem lula reserva'},
 {t:'Clube ufu_ia · cupons',c:'Clube',u:'clube.html',k:'clube cupom cupons desconto membro fundador lista espera'},
-{t:'Instagram no Automático',c:'Cursos',u:'instagram-no-automatico.html',k:'curso instagram automatico automacao rede social crescer seguidores'},
+{t:'Instagram no Automático com o Muse',c:'Cursos',u:'instagram-no-automatico.html',k:'curso instagram automatico com o muse automacao rede social comentarios carrosseis rotina revisao humana'},
 {t:'Mestre dos Vídeos com IA',c:'Cursos',u:'mestre-videos-ia.html',k:'curso video videos ia inteligencia artificial reels'},
 {t:'Automação sem Enrolação',c:'Cursos',u:'automacao-sem-enrolacao.html',k:'curso automacao muse fluxos produtividade'},
 {t:'Feito Pra Você',c:'Cursos · Serviço',u:'automacao.html',k:'servico feito pra voce automacao consultoria planos'},
@@ -33,27 +33,54 @@ const UFU_INDEX=[
 {t:'Ação Conjunta (encerrada)',c:'Registro',u:'acao-conjunta.html',k:'acao conjunta encerrada registro milicia digital janones'},
 {t:'Início',c:'Página',u:'index.html',k:'inicio home loja produtos cursos livros concursos'}];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const escHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function ufuSearch(q){q=norm(q.trim());if(!q)return[];const words=q.split(/\s+/);
 return UFU_INDEX.map(x=>{const t=norm(x.t),c=norm(x.c),k=norm(x.k);let s=0;
 if(t===q)s+=100;if(t.startsWith(q))s+=60;if(t.includes(q))s+=45;if(k.includes(q))s+=35;if(c.includes(q))s+=15;
 words.forEach(w=>{if(t.includes(w))s+=12;if(k.includes(w))s+=8;if(c.includes(w))s+=4});
 return{x,s}}).filter(r=>r.s>0).sort((a,b)=>b.s-a.s).slice(0,7).map(r=>r.x)}
+let ufuSearchSeq=0;
 function makeSearch(home){
+const uid='ufu-search-'+(++ufuSearchSeq);
 const form=document.createElement('form');form.className='ufusearch'+(home?' ufusearch-home':'');form.setAttribute('role','search');
-form.innerHTML='<input type="search" autocomplete="off" aria-label="Buscar no site" placeholder="Buscar camiseta, curso, concurso, livro..."><button type="submit" aria-label="Buscar">→</button><div class="ufusuggest" role="listbox"></div>';
+form.innerHTML='<input type="search" autocomplete="off" role="combobox" aria-label="Buscar no site" aria-expanded="false" aria-controls="'+uid+'-list" aria-autocomplete="list" placeholder="Buscar camiseta, curso, concurso, livro..."><button type="submit" aria-label="Buscar">→</button><div class="ufusuggest" id="'+uid+'-list" role="listbox" aria-label="Sugestões de busca"></div>';
 const input=form.querySelector('input'),box=form.querySelector('.ufusuggest');let items=[],active=-1;
+function close(){box.classList.remove('open');input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant')}
 function render(){items=ufuSearch(input.value);active=items.length?0:-1;
-box.innerHTML=items.length?items.map((x,i)=>`<a href="${x.u}" class="${i===0?'active':''}"><small>${x.c}</small>${x.t}</a>`).join(''):(input.value.trim()?'<div class="none">Nada achado. Tenta camiseta, Receita, INSS ou cupom.</div>':'');
-box.classList.toggle('open',!!input.value.trim())}
+box.innerHTML=items.length?items.map((x,i)=>'<a href="'+escHtml(x.u)+'" id="'+uid+'-opt-'+i+'" role="option" aria-selected="'+(i===0)+'" class="'+(i===0?'active':'')+'"><small>'+escHtml(x.c)+'</small>'+escHtml(x.t)+'</a>').join(''):(input.value.trim()?'<div class="none" role="status">Nada achado. Tenta camiseta, Receita, INSS ou cupom.</div>':'');
+const open=!!input.value.trim();box.classList.toggle('open',open);input.setAttribute('aria-expanded',String(open));
+if(active>=0)input.setAttribute('aria-activedescendant',uid+'-opt-'+active);else input.removeAttribute('aria-activedescendant')}
 input.addEventListener('input',render);input.addEventListener('focus',render);
-input.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!items.length)return;active=(active+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;[...box.querySelectorAll('a')].forEach((a,i)=>a.classList.toggle('active',i===active))}if(e.key==='Escape')box.classList.remove('open')});
+input.addEventListener('keydown',e=>{
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!items.length){render();return}active=(active+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;[...box.querySelectorAll('a')].forEach((a,i)=>{a.classList.toggle('active',i===active);a.setAttribute('aria-selected',String(i===active))});input.setAttribute('aria-activedescendant',uid+'-opt-'+active)}
+else if(e.key==='Escape'){close();input.focus()}
+else if((e.key==='Home'||e.key==='End')&&items.length){e.preventDefault();active=e.key==='Home'?0:items.length-1;[...box.querySelectorAll('a')].forEach((a,i)=>{a.classList.toggle('active',i===active);a.setAttribute('aria-selected',String(i===active))});input.setAttribute('aria-activedescendant',uid+'-opt-'+active)}
+});
 form.addEventListener('submit',e=>{e.preventDefault();const r=ufuSearch(input.value);if(r.length)location.href=(items[active]||r[0]).u;else render()});
-document.addEventListener('click',e=>{if(!form.contains(e.target))box.classList.remove('open')});
+document.addEventListener('click',e=>{if(!form.contains(e.target))close()});
+form.addEventListener('focusout',e=>{if(!form.contains(e.relatedTarget))close()});
 return form}
+function closeDrops(except){document.querySelectorAll('.ufumenu .drop.open').forEach(d=>{if(d!==except){d.classList.remove('open');const b=d.querySelector(':scope > button');if(b)b.setAttribute('aria-expanded','false')}})}
 document.addEventListener('DOMContentLoaded',()=>{
 const bar=document.querySelector('.ufumenu-in');
 if(bar&&!bar.querySelector('.ufusearch')){const burger=bar.querySelector('.burger');bar.insertBefore(makeSearch(false),burger)}
 const hero=document.querySelector('.hero .hero-ctas, .hero .ponte');
 if(hero&&!document.querySelector('.ufusearch-home'))hero.before(makeSearch(true));
-document.addEventListener('click',e=>{const b=e.target.closest('.ufumenu .burger');if(b){b.parentElement.querySelector('nav').classList.toggle('open')}const d=e.target.closest('.ufumenu .drop>button');if(d){d.parentElement.classList.toggle('open')}});
+document.querySelectorAll('.ufumenu .drop').forEach((d,i)=>{const b=d.querySelector(':scope > button'),m=d.querySelector('.submenu');if(b&&m){if(!m.id)m.id='ufu-submenu-'+(i+1);b.setAttribute('aria-controls',m.id);b.setAttribute('aria-expanded','false')}});
+const nav=document.querySelector('.ufumenu nav'),burger=document.querySelector('.ufumenu .burger');
+if(nav&&burger){if(!nav.id)nav.id='ufu-nav';burger.setAttribute('aria-controls',nav.id);burger.setAttribute('aria-expanded','false')}
+document.addEventListener('click',e=>{
+const b=e.target.closest('.ufumenu .burger');
+if(b){const n=b.parentElement.querySelector('nav');const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');return}
+const d=e.target.closest('.ufumenu .drop > button');
+if(d){const drop=d.parentElement;const open=!drop.classList.contains('open');closeDrops(drop);drop.classList.toggle('open',open);d.setAttribute('aria-expanded',String(open));return}
+if(!e.target.closest('.ufumenu .drop'))closeDrops(null);
+});
+document.addEventListener('keydown',e=>{
+if(e.key!=='Escape')return;
+const openDrop=document.querySelector('.ufumenu .drop.open');
+if(openDrop){closeDrops(null);const b=openDrop.querySelector(':scope > button');if(b)b.focus();return}
+if(nav&&nav.classList.contains('open')){nav.classList.remove('open');if(burger){burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');burger.focus()}}
+});
+document.querySelectorAll('.ufumenu .drop').forEach(d=>{d.addEventListener('focusout',e=>{if(!d.contains(e.relatedTarget)){d.classList.remove('open');const b=d.querySelector(':scope > button');if(b)b.setAttribute('aria-expanded','false')}})});
 });
