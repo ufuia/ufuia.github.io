@@ -82,7 +82,7 @@ function render(){
  "<tr><th>Data da prova</th><td>"+c.prova+"</td></tr>"+
  "<tr><th>Curso deste edital</th><td>"+c.curso_status+"</td></tr></table>"+
  '<p><a class=btn href="'+c.edital_url+'" target=_blank rel="noopener">Baixar edital / fonte oficial</a>'+
- (c.curso_url?'<a class=btn2 href="'+c.curso_url+'">Ver curso deste edital</a>':'<a class=btn2 href="clube.html">Entrar na lista do curso</a>')+"</p>"+
+ (c.curso_url?'<a class=btn2 href="'+c.curso_url+'">Ver curso deste edital</a>':'<a class=btn2 href="lista-curso-concurso.html?concurso='+encodeURIComponent(c.orgao+" - "+c.cargo)+'">Entrar na lista do curso</a>')+"</p>"+
  "<p><small>Conferido em "+fmt(c.conferido_em)+". Confira retificações na fonte oficial.</small></p></section>").join("")||"<section class=card><h2>Nada nesse filtro ainda</h2><p>Troque estado, município, cargo ou remuneração. O cadastro cresce todo dia, edital por edital.</p></section>";
 }
 fetch("concursos.json").then(r=>r.json()).then(j=>{dados=j.concursos;
