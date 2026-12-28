@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-27",
-  "total": 46,
+  "atualizado_em": "2026-12-28",
+  "total": 47,
   "concursos": [
     {
       "id": "ufu-professor-206-2026",
@@ -35,8 +35,8 @@
       "prova": "21/03/2027",
       "edital_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
       "curso_url": "receita-federal.html",
-      "curso_status": "Material pronto, venda ainda não liberada",
-      "conferido_em": "2026-12-26"
+      "curso_status": "Curso disponível: Receita Federal sem Enrolação",
+      "conferido_em": "2026-12-28"
     },
     {
       "id": "anpd-2026",
@@ -829,6 +829,24 @@
       "curso_url": "",
       "curso_status": "Curso em produção a partir de 27/12/2026",
       "conferido_em": "2026-12-26"
+    },
+    {
+      "id": "uenf-professor-associado-lamav-2026",
+      "orgao": "Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF)",
+      "banca": "Comissão própria",
+      "cargo": "Professor Associado, Metalurgia Física e Soldagem, LAMAV/CCT",
+      "vagas": "1 vaga",
+      "remuneracao": "R$ 10.858,66",
+      "uf": "RJ",
+      "municipio": "Campos dos Goytacazes",
+      "abrangencia": "Municipal",
+      "inscricao_inicio": "2026-12-02",
+      "inscricao_fim": "2027-01-30",
+      "prova": "Ver edital, cronograma das provas em 01/04/2027",
+      "edital_url": "https://uenf.br/portal/noticias/concurso-para-professor-associado-do-lamav-na-area-de-metalurgia-fisica-e-soldagem/",
+      "curso_url": "",
+      "curso_status": "Lista do curso, sem curso pronto anunciado",
+      "conferido_em": "2026-12-28"
     }
   ]
 }
