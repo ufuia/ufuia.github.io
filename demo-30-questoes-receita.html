@@ -1,0 +1,337 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo gratuita · 30 questões Receita Federal FGV · @ufu_ia</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#FAF9F6;color:#1E293B}
+header{background:#1A1A1C;color:#fff;padding:28px 20px}header h1{margin:0;font-size:32px}header h1 span{color:#F81695}
+header p{margin:6px 0 0;opacity:.9}.audio-note{color:#FBBF24;font-weight:600}
+nav{display:flex;gap:8px;padding:12px 20px;background:#fff;border-bottom:2px solid #F81695;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+button,select{font:inherit;padding:9px 14px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;cursor:pointer}
+nav button.on{background:#F81695;color:#fff;border-color:#F81695;font-weight:700}
+main{max-width:900px;margin:0 auto;padding:20px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;background:#fff;padding:14px;border-radius:14px;border:1px solid #E2E8F0}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.q{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:20px;margin:16px 0}
+.meta{font-size:12px;color:#1E3A8A;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.enun{font-size:18px;line-height:1.55}
+.alt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 15px;line-height:1.45}
+.alt:hover{border-color:#F81695}.alt.sel{border-color:#1E3A8A;background:#EFF6FF}
+.alt.certa{background:#ECFDF5;border-color:#059669;font-weight:600}.alt.errada{background:#FFF1F2;border-color:#F81695}
+.coment{background:#F1F5F9;border-radius:12px;padding:14px;margin-top:14px;line-height:1.55}
+.coment li{margin:6px 0}.navq{display:flex;gap:10px;align-items:center;margin:16px 0;flex-wrap:wrap}
+#timer{font-size:28px;font-weight:800;color:#1E3A8A}
+.alerta{background:#DC2626;color:#fff;font-weight:700;padding:14px;border-radius:12px;margin:12px 0}
+.aviso{background:#FFFBEB;border:1px solid #D97706;padding:14px;border-radius:12px;margin:12px 0}
+table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #E2E8F0;padding:9px;text-align:left}
+tr.zero td{background:#DC2626;color:#fff;font-weight:700}tr.baixo td{background:#FFF1F2}
+.cta{background:#1A1A1C;color:#fff;border-radius:18px;padding:26px;margin:26px 0}.cta a{display:inline-block;background:#F81695;color:#fff;font-weight:800;padding:14px 22px;border-radius:12px;text-decoration:none}
+footer{text-align:center;padding:24px;opacity:.75;font-size:14px}.import{display:inline-block;padding:9px 14px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;cursor:pointer}
+@media(max-width:640px){header h1{font-size:24px}.enun{font-size:16px}}
+
+</style></head>
+<body><header><h1>Demo gratuita <span>Receita FGV</span></h1>
+<p>30 questões comentadas: CBS e Imposto Seletivo, Fluência em Dados e IA, LC 225/2026 e LC 227/2026.</p>
+<p class="audio-note">No material completo: 589 questões comentadas e 161 áudios no Analista e 189 no Auditor, cronograma reverso até a prova e discursiva treinada por cargo.</p></header>
+<nav><button data-view="treino" class="on">Treino demo</button><button data-view="erros">Caderno de Erros <b id="badge-erros"></b></button><button data-view="stats">Progresso</button></nav>
+<main>
+<section id="view-treino"><div class="filters">
+<label>Cargo <select id="f-cargo"><option value="todos">Auditor + Analista · núcleo comum da demo</option></select></label>
+<label>Disciplina <select id="f-disc"><option value="">Todas</option></select></label>
+<label>Assunto <select id="f-assunto"><option value="">Todos</option></select></label>
+<label>Modo <select id="f-modo"><option value="todas">Todas</option><option value="novas">Não respondidas</option><option value="erradas">Que errei</option></select></label>
+<button id="btn-shuffle">Embaralhar</button></div>
+<p id="counter"></p><div id="quiz"></div>
+<div class="navq"><button id="prev">← Anterior</button><button id="next">Próxima →</button></div>
+<div class="cta"><h2>Gostou do nível?</h2><p>O acesso completo tem as 589 questões comentadas, simulados manhã e tarde cronometrados, caderno de erros com FSRS por tempo de resposta e os PDFs de todas as disciplinas.</p>
+<a href="https://ufuia.tech/receita-federal.html">Ver o material completo e os preços por cargo</a></div>
+</section>
+<section id="view-erros" hidden><h2>Caderno de Erros · FSRS por tempo de resposta</h2><p id="erros-info"></p><button id="btn-revisar">Revisar vencidas agora</button><div id="erros-list"></div></section>
+<section id="view-stats" hidden><h2>Progresso</h2><div id="stats"></div><h3>Backup</h3><button id="btn-export">Exportar progresso (JSON)</button>
+<label class="import">Importar backup <input type="file" id="file-import" accept=".json,application/json"></label><button id="btn-reset">Zerar progresso</button></section>
+</main><footer>Receita Federal sem Enrolação · @ufu_ia · demo gratuita, sem promessa de aprovação · roda no navegador, sem coleta · <a href="https://ufuia.tech/termos-receita-federal.html">Termos e privacidade</a></footer>
+<script>window.DEMO=true;</script><script>
+window.QUESTOES_DEMO=[{"id": "direito-tributario-034", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Caracteriza devedor contumaz, no desenho da LC 225/2026:", "alternativas": ["qualquer atraso superior a 30 dias", "débito de pequeno valor por dois meses", "inadimplência substancial, reiterada e injustificada, apurada com defesa", "discordância jurídica em impugnação tempestiva", "participação no Confia"], "gabarito": 2, "comentarios": {"A": "Errada: atraso isolado não basta.", "B": "Errada: falta substancialidade federal.", "C": "Certa: três requisitos cumulativos e processo.", "D": "Errada: discutir com defesa é direito, não contumácia.", "E": "Errada: Confia é conformidade cooperativa."}, "fonte": "direito-tributario.html"}, {"id": "direito-tributario-035", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Programa Sintonia classifica contribuintes principalmente por:", "alternativas": ["regularidade cadastral, recolhimento tempestivo, acessórias e exatidão das informações", "tamanho do patrimônio apenas", "indicação política", "tempo de existência sem critério", "valor de exportações apenas"], "gabarito": 0, "comentarios": {"A": "Certa: critérios objetivos do programa.", "B": "Errada: patrimônio é critério do contumaz, não eixo do Sintonia.", "C": "Errada: não há indicação política.", "D": "Errada: classificação é por comportamento.", "E": "Errada: exportação é tema aduaneiro/OEA."}, "fonte": "direito-tributario.html"}, {"id": "direito-tributario-036", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Confia se diferencia do Sintonia porque o Confia é:", "alternativas": ["punição automática ao contumaz", "classificação sem adesão baseada só em atraso", "programa aduaneiro de remessas", "anistia geral", "programa cooperativo de adesão voluntária, com governança tributária e plano de trabalho com a RFB"], "gabarito": 4, "comentarios": {"A": "Errada: Confia é conformidade, não punição.", "B": "Errada: isso se aproxima do Sintonia/classificação.", "C": "Errada: aduaneiro é OEA/Remessa Conforme.", "D": "Errada: não perdoa tributo genericamente.", "E": "Certa: cooperação, governança e voluntariedade."}, "fonte": "direito-tributario.html"}, {"id": "direito-tributario-039", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Parcelamento do débito tributário, formalizado antes do recebimento da denúncia, em regra:", "alternativas": ["extingue imediatamente a punibilidade", "suspende a pretensão punitiva e a prescrição enquanto cumprido", "impede lançamento", "gera imunidade", "só vale para devedor contumaz"], "gabarito": 1, "comentarios": {"A": "Errada: extinção é com pagamento integral.", "B": "Certa: Lei 9.430/1996, art. 83, §§2º e 3º.", "C": "Errada: parcelamento pressupõe débito apurado.", "D": "Errada: não é imunidade.", "E": "Errada: contumaz tende a perder benefício."}, "fonte": "direito-tributario.html"}, {"id": "direito-tributario-046", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Empresa escolhe, antes de iniciar atividades e com estrutura real, município com alíquota de ISS menor onde efetivamente prestará serviços. Em tese, há:", "alternativas": ["evasão fiscal", "crime do art. 1º da Lei 8.137", "simulação absoluta", "elisão fiscal lícita", "devedor contumaz"], "gabarito": 3, "comentarios": {"A": "Errada: não há ocultação de fato ocorrido.", "B": "Errada: sem fraude ou supressão ilícita.", "C": "Errada: operação tem substância.", "D": "Certa: escolha real e prévia dentro da lei.", "E": "Errada: não há inadimplência contumaz."}, "fonte": "direito-tributario.html"}, {"id": "legislacao-aduaneira-027", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Após a LC nº 227/2026, o erro de classificação fiscal na declaração de importação:", "alternativas": ["continua gerando, em qualquer caso, a multa isolada de 1% do valor aduaneiro.", "não gera mais a antiga multa isolada de 1%, revogada, mas continua gerando diferença de tributos com acréscimos e, se a NCM correta exigia licença não obtida, multa de 30% do valor aduaneiro.", "não gera consequência alguma.", "gera perdimento automático da mercadoria.", "gera apenas advertência, mesmo com diferença de tributos."], "gabarito": 1, "comentarios": {"A": "Errada: a multa de 1% do art. 84 da MP nº 2.158-35/2001 foi revogada.", "B": "Correta: revogada a multa isolada, restam diferença de tributos, multa de ofício e multa por falta de licença.", "C": "Errada: erro de NCM continua custando caro.", "D": "Errada: perdimento exige hipótese legal de dano ao Erário, não mero erro de classificação.", "E": "Errada: diferença de tributos é cobrada com juros e multa de ofício."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-aduaneira-037", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Na disciplina atual do Programa OEA, o nível de conformidade que exige, além dos requisitos do nível Qualificado, certificação no Confia ou classificação A+ no Sintonia é o:", "alternativas": ["OEA-Segurança.", "OEA-Conformidade Essencial.", "OEA-Integrado.", "OEA de fronteira.", "OEA-Conformidade Referência."], "gabarito": 4, "comentarios": {"A": "Errada: OEA-S é modalidade de segurança, não nível de conformidade.", "B": "Errada: Essencial é o nível de entrada, só para comerciais exportadoras.", "C": "Errada: Integrado é módulo de outros órgãos anuentes.", "D": "Errada: não existe essa modalidade.", "E": "Correta: Referência é o nível máximo do OEA-Conformidade desde a IN RFB nº 2.318/2026."}, "fonte": "legislacao-aduaneira.html"}, {"id": "fluencia-em-dados-001", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Em um painel, “arrecadação total por unidade da federação e por mês” apresenta, respectivamente:", "alternativas": ["métrica, dimensão e dimensão", "atributo, KPI e atributo", "KPI, atributo e dimensão", "métrica, atributo e KPI", "dimensão, métrica e métrica"], "gabarito": 0, "comentarios": {"A": "Certa: arrecadação é a medida; UF e mês são eixos de recorte", "B": "Errada: atributo descreve entidade, não é o total medido", "C": "Errada: KPI exigiria meta; UF aqui é recorte, não atributo solto", "D": "Errada: mês é dimensão temporal, não indicador com meta", "E": "Errada: inverte os papéis: arrecadação mede, não recorta"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-002", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "300 visitas geram 45 cliques. A taxa de clique e sua natureza são:", "alternativas": ["6,67%, atributo", "45%, dimensão", "15%, dimensão", "15%, métrica", "85%, KPI sem fórmula"], "gabarito": 3, "comentarios": {"A": "Errada: 6,67% seria 20/300; conta errada e natureza errada", "B": "Errada: 45 é contagem absoluta, não taxa nem recorte", "C": "Errada: o valor está certo, mas taxa mede: é métrica, não dimensão", "D": "Certa: 45/300 = 0,15 = 15%, medida calculada com fórmula", "E": "Errada: 85% é o complemento, não a taxa de clique"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-003", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Converter “79,90” em 79.90, remover duplicados e somar por mês são, respectivamente:", "alternativas": ["agregação, limpeza e conversão de tipo", "junção, codificação e pivot", "conversão de tipo, limpeza e agregação", "anonimização, derivação e limpeza", "normalização, junção e codificação"], "gabarito": 2, "comentarios": {"A": "Errada: ordem trocada: somar por mês é o último passo, a agregação", "B": "Errada: não há cruzamento de tabelas nem linhas virando colunas", "C": "Certa: texto para número, duplicado fora, soma por período: exatamente isso", "D": "Errada: nada foi mascarado nem derivado como nova variável", "E": "Errada: normalizar é reescalar; aqui é trocar o tipo do dado"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-004", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Modelo que estima a probabilidade de uma declaração cair em malha fina é analytics:", "alternativas": ["exploratório apenas", "descritivo", "diagnóstico", "prescritivo", "preditivo"], "gabarito": 4, "comentarios": {"A": "Errada: EDA explora; aqui já há modelo de probabilidade", "B": "Errada: descritivo narra o que já aconteceu", "C": "Errada: diagnóstico explica causas do passado", "D": "Errada: prescritivo recomendaria a ação ótima, não só a probabilidade", "E": "Certa: estima evento futuro com probabilidade: preditivo"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-005", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Sobre agrupamentos, é correto afirmar:", "alternativas": ["coorte agrupa por semelhança estatística, nunca por tempo", "segmentação e clustering são sinônimos perfeitos", "no group by o critério é definido pelo analista; no clustering, o algoritmo propõe grupos", "clustering exige rótulo prévio de cada grupo", "group by descobre grupos por semelhança sem critério do analista"], "gabarito": 2, "comentarios": {"A": "Errada: coorte é marco comum no tempo, ex. inscritos de dezembro", "B": "Errada: segmentação tem objetivo de negócio e pode usar regra manual", "C": "Certa: exatamente a distinção que a banca cobra", "D": "Errada: clustering é não supervisionado, sem rótulo", "E": "Errada: group by usa categoria definida, não descobre padrão"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-006", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Vendas: 10, 12, 14 em três meses. Projeção linear simples do próximo mês, mantido o ritmo, e sua leitura correta:", "alternativas": ["14, repetindo o último valor sem premissa", "16, sob premissa de crescimento constante de 2 ao mês", "36, somando o trimestre", "18, dobrando o crescimento sem justificativa", "12, média móvel como previsão exata"], "gabarito": 1, "comentarios": {"A": "Errada: repetir o último valor ignora a tendência de +2", "B": "Certa: 14+2 = 16, com premissa declarada de ritmo constante", "C": "Errada: 36 é o total do trimestre, não o mês seguinte", "D": "Errada: 18 exigiria acelerar para +4, premissa nova não declarada", "E": "Errada: 12 é a média móvel de 3 meses, suaviza e atrasa, não projeta o ritmo"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-007", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Sobre o Microsoft Fabric, é correto afirmar:", "alternativas": ["unifica integração, lakehouse, warehouse, tempo real e BI sobre o OneLake", "é apenas o novo nome do Power BI Desktop", "exige copiar todos os dados para fora do OneLake para visualizar", "Direct Lake é sinônimo de importação completa do dado", "só trabalha com formato proprietário fechado"], "gabarito": 0, "comentarios": {"A": "Certa: Data Factory, Lakehouse, Warehouse, Real-Time e Power BI no mesmo SaaS sobre o OneLake", "B": "Errada: Power BI é um componente; Fabric é a plataforma inteira", "C": "Errada: shortcuts e Direct Lake evitam cópia desnecessária", "D": "Errada: Direct Lake lê direto do lake, sem importar", "E": "Errada: usa formato aberto Delta/Parquet no OneLake"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-008", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Para comparar arrecadação entre 27 UFs e para mostrar evolução mensal, os gráficos adequados são, respectivamente:", "alternativas": ["mapa e pizza com 24 fatias", "pizza e pizza", "linha e barras empilhadas", "barras ordenadas e linha", "dispersão e histograma"], "gabarito": 3, "comentarios": {"A": "Errada: pizza de 24 meses esconde tendência e sazonalidade", "B": "Errada: pizza com 27 fatias é ilegível e não mostra tempo", "C": "Errada: inverte os objetivos", "D": "Certa: barra compara categorias; linha mostra tempo", "E": "Errada: dispersão é relação entre numéricas; histograma é distribuição"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-009", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Assinale a associação correta biblioteca e linguagem:", "alternativas": ["Matplotlib/Seaborn em Python, ggplot2 em R, D3.js/Chart.js em JavaScript", "Plotly só existe em JavaScript", "ggplot2 em Python e Matplotlib em R", "D3.js em R e Seaborn em JavaScript", "Shiny em JavaScript e Chart.js em R"], "gabarito": 0, "comentarios": {"A": "Certa: associações corretas nas três linguagens", "B": "Errada: Plotly tem versões em Python, R e JavaScript", "C": "Errada: ggplot2 é R; Matplotlib é Python", "D": "Errada: D3 é JavaScript; Seaborn é Python", "E": "Errada: Shiny é R; Chart.js é JavaScript"}, "fonte": "fluencia-em-dados.html"}, {"id": "fluencia-em-dados-010", "disciplina": "Fluência em Dados", "modulo": "basicos", "assunto": "Fluência em Dados", "cargo": "comum", "enunciado": "Na governança de dados, o papel que responde pelo significado e aprova acesso, sendo da área de negócio, é o:", "alternativas": ["usuário final eventual", "fornecedor da ferramenta", "auditor externo apenas", "dono do dado (data owner)", "custodiante de TI"], "gabarito": 3, "comentarios": {"A": "Errada: usuário consome, não aprova regra", "B": "Errada: ferramenta não governa; quem governa é papel e processo", "C": "Errada: auditoria verifica, não é dona do dado", "D": "Certa: owner responde pelo dado e aprova definição e acesso", "E": "Errada: custodiante guarda e opera; não define significado de negócio"}, "fonte": "fluencia-em-dados.html"}, {"id": "direito-tributario-031", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Formam o chamado IVA dual brasileiro:", "alternativas": ["ICMS e ISS", "IPI e Imposto Seletivo", "CBS e IBS", "PIS e COFINS", "CBS e Imposto Seletivo"], "gabarito": 2, "comentarios": {"A": "Errada: são tributos substituídos na transição.", "B": "Errada: IPI é zerado e Seletivo é extrafiscal.", "C": "Certa: CBS federal e IBS subnacional com núcleo comum.", "D": "Errada: PIS/COFINS são extintos com a CBS.", "E": "Errada: Seletivo não integra o IVA dual."}, "fonte": "direito-tributario.html"}, {"id": "direito-tributario-032", "disciplina": "Direito Tributário", "modulo": "especificos", "assunto": "Direito Tributário", "cargo": "comum", "enunciado": "Na transição da EC 132/2023, ICMS e ISS:", "alternativas": ["são extintos em 2027", "viram contribuições sociais", "passam à União", "são substituídos pelo Imposto Seletivo", "convivem com o IBS, com redução gradual e extinção em 2033"], "gabarito": 4, "comentarios": {"A": "Errada: 2027 é marco de PIS/COFINS e IPI zero.", "B": "Errada: IBS é imposto compartilhado.", "C": "Errada: competência do IBS é de Estados, DF e Municípios.", "D": "Errada: Seletivo é outro tributo.", "E": "Certa: ADCT, arts. 128 e 129."}, "fonte": "direito-tributario.html"}, {"id": "legislacao-aduaneira-011", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Bem importado com valor aduaneiro de R$ 200 mil, II de R$ 20 mil, Imposto Seletivo de R$ 10 mil, AFRMM de R$ 4 mil e IPI-Importação de R$ 15 mil. A base de cálculo da CBS na importação é:", "alternativas": ["R$ 200 mil.", "R$ 234 mil.", "R$ 249 mil.", "R$ 220 mil.", "R$ 215 mil."], "gabarito": 1, "comentarios": {"A": "Errada: a base não é só o valor aduaneiro; somam-se os encargos da fronteira.", "B": "Correta: 200 + 20 (II) + 10 (IS) + 4 (AFRMM) = 234. IPI fica fora (LC nº 214/2025, art. 69).", "C": "Errada: somou o IPI, que é excluído da base.", "D": "Errada: esqueceu IS e AFRMM.", "E": "Errada: somou só o IPI, justamente o que fica fora."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-aduaneira-012", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Quanto à alíquota da CBS incidente na importação de um bem, a LC nº 214/2025 estabelece que ela é:", "alternativas": ["metade da alíquota interna, para estimular importações.", "fixada livremente pelo importador na declaração.", "sempre de 0,9%, em caráter permanente.", "a mesma aplicável à aquisição do bem equivalente no mercado interno.", "definida pela TEC, conforme a NCM."], "gabarito": 3, "comentarios": {"A": "Errada: não há desconto para importado; vale a isonomia.", "B": "Errada: alíquota é definida em lei e resolução do Senado, não pelo contribuinte.", "C": "Errada: 0,9% foi a alíquota de teste de 2026.", "D": "Correta: mesma alíquota do bem nacional equivalente (art. 71).", "E": "Errada: a TEC define o II, não a CBS."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-aduaneira-013", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Sobre a transição da reforma tributária na importação, assinale a afirmativa correta.", "alternativas": ["O Imposto de Importação foi extinto em 2027 e substituído pela CBS.", "PIS/Pasep e Cofins, inclusive na importação, são revogados com a CBS plena em 2027, e o IPI vai a zero, exceto para produtos com industrialização incentivada na Zona Franca de Manaus.", "Em 2026, CBS e IBS já incidiram com alíquotas plenas.", "ICMS e ISS foram extintos em 2027.", "A exportação passou a pagar CBS para compensar a extinção do PIS/Cofins."], "gabarito": 1, "comentarios": {"A": "Errada: o II foi mantido como instrumento de política comercial e integra a base da CBS/IBS.", "B": "Correta: é o desenho da transição: 2026 teste, 2027 CBS plena e IPI zero com exceção da ZFM.", "C": "Errada: 2026 foi ano de teste, CBS 0,9% e IBS 0,1%, compensáveis.", "D": "Errada: ICMS e ISS são extintos só em 2033, após redução gradual.", "E": "Errada: exportação é imune de CBS/IBS, com manutenção de créditos."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-aduaneira-014", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "O Imposto Seletivo, na importação de bem listado em lei como prejudicial à saúde:", "alternativas": ["gera crédito de CBS para o importador no regime regular.", "substitui o Imposto de Importação para esse bem.", "incide também na exportação do mesmo bem, como regra geral.", "só incide sobre produção nacional, nunca sobre importação.", "incide uma única vez, não gera crédito e integra a base de cálculo da CBS/IBS."], "gabarito": 4, "comentarios": {"A": "Errada: o IS não gera crédito para ninguém; é custo desestimulante.", "B": "Errada: II e IS coexistem e ambos entram na base da CBS.", "C": "Errada: na exportação, em regra, o IS não incide.", "D": "Errada: a importação está expressamente no campo de incidência.", "E": "Correta: incidência única, sem crédito, compondo a base da CBS/IBS."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-tributaria-007", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "PIS/Pasep e Cofins: o regime que a CBS aposenta", "cargo": "comum", "enunciado": "Empresa no lucro presumido, sem receitas de regime especial, apura PIS e Cofins, em regra, pelo regime:", "alternativas": ["não cumulativo, 1,65% e 7,6%, com créditos.", "não cumulativo, 0,65% e 3%.", "cumulativo, 0,65% e 3%, sem desconto de créditos.", "cumulativo, 1,65% e 7,6%, com créditos.", "monofásico, alíquota única de 9,25%."], "gabarito": 2, "comentarios": {"A": "Esse é o regime típico do lucro real.", "B": "Mistura nome de um regime com alíquota do outro.", "C": "Correta: presumido fica, em regra, no cumulativo de 3,65%.", "D": "Inverte tudo.", "E": "Monofásico é regime de produtos específicos."}, "fonte": "legislacao-tributaria.html"}, {"id": "legislacao-tributaria-008", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "PIS/Pasep e Cofins: o regime que a CBS aposenta", "cargo": "comum", "enunciado": "Segundo o STF no Tema 69, o ICMS destacado na nota:", "alternativas": ["não compõe a base do PIS e da Cofins, por não ser receita da empresa.", "compõe a base do PIS e da Cofins.", "compõe apenas a base da Cofins.", "é deduzido como crédito na não cumulatividade.", "compõe a base apenas no regime cumulativo."], "gabarito": 0, "comentarios": {"A": "Correta: RE 574.706.", "B": "Era a tese vencida da Fazenda.", "C": "Vale para as duas contribuições.", "D": "Exclusão de base não é crédito.", "E": "Vale nos dois regimes."}, "fonte": "legislacao-tributaria.html"}, {"id": "legislacao-tributaria-009", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "PIS/Pasep e Cofins: o regime que a CBS aposenta", "cargo": "comum", "enunciado": "No regime não cumulativo, insumo que gera crédito, segundo o STJ no Tema 779, é definido pelo critério:", "alternativas": ["da incorporação física ao produto final, apenas.", "de lista fechada da Receita Federal.", "da essencialidade ou relevância para a atividade da empresa.", "do valor mínimo de aquisição.", "da origem nacional do bem."], "gabarito": 2, "comentarios": {"A": "Critério físico é o do IPI, rejeitado aqui.", "B": "O conceito de insumo não é lista fechada.", "C": "Correta: essencialidade ou relevância, caso a caso.", "D": "Não há valor mínimo como critério.", "E": "Origem não define insumo."}, "fonte": "legislacao-tributaria.html"}, {"id": "legislacao-tributaria-012", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "IPI: o imposto da fábrica", "cargo": "comum", "enunciado": "Produtos industrializados destinados ao exterior, quanto ao IPI:", "alternativas": ["pagam alíquota dobrada.", "pagam apenas na saída do porto.", "geram crédito apenas para o importador estrangeiro.", "são tributados pelo Imposto Seletivo.", "são imunes, por comando constitucional."], "gabarito": 4, "comentarios": {"A": "Não há alíquota dobrada para exportação.", "B": "Imunidade não depende do local da saída.", "C": "Crédito de exportação é do exportador nacional, nas hipóteses legais.", "D": "Imposto Seletivo não incide sobre exportações.", "E": "Correta: CF, art. 153, § 3º, III."}, "fonte": "legislacao-tributaria.html"}, {"id": "legislacao-aduaneira-020", "disciplina": "Legislação Aduaneira", "modulo": "especificos", "assunto": "Legislação Aduaneira", "cargo": "comum", "enunciado": "Com a reforma tributária, a Zona Franca de Manaus:", "alternativas": ["manteve diferencial competitivo: o IPI zerado para o restante do país continua a incidir sobre produtos com industrialização incentivada na ZFM, preservando sua vantagem.", "perdeu todos os incentivos, por vedação constitucional.", "passou a pagar II dobrado.", "foi transformada em zona de processamento de exportação.", "deixou de ser área de livre comércio."], "gabarito": 0, "comentarios": {"A": "Correta: a manutenção do IPI na ZFM é justamente o mecanismo de preservação do diferencial.", "B": "Errada: a ZFM tem proteção constitucional no ADCT.", "C": "Errada: não há II dobrado.", "D": "Errada: ZFM e ZPE são institutos distintos.", "E": "Errada: a ZFM continua área de livre comércio de importação e exportação."}, "fonte": "legislacao-aduaneira.html"}, {"id": "legislacao-tributaria-019", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "CBS: a Contribuição sobre Bens e Serviços, estrela da reforma", "cargo": "comum", "enunciado": "A CBS, prevista no art. 195, V, da Constituição, é de competência:", "alternativas": ["dos estados e do Distrito Federal.", "da União, e substitui o PIS e a Cofins na transição da reforma.", "dos municípios.", "compartilhada entre estados e municípios, como o IBS.", "da União, e substitui o ICMS e o ISS."], "gabarito": 1, "comentarios": {"A": "Essa é a competência do ICMS e parte do IBS.", "B": "Correta: CBS é federal e aposenta PIS e Cofins.", "C": "Município é ISS, substituído pelo IBS.", "D": "Compartilhada é a competência do IBS.", "E": "ICMS e ISS são substituídos pelo IBS, não pela CBS."}, "fonte": "legislacao-tributaria.html"}, {"id": "legislacao-tributaria-020", "disciplina": "Legislação Tributária", "modulo": "especificos", "assunto": "CBS: a Contribuição sobre Bens e Serviços, estrela da reforma", "cargo": "comum", "enunciado": "Quanto à base de cálculo da CBS e do IBS, é correto afirmar que:", "alternativas": ["CBS e IBS integram a própria base, no cálculo por dentro.", "o Imposto Seletivo fica fora da base da CBS e do IBS.", "a base é apenas o lucro da operação.", "CBS e IBS não integram a própria base, mas o Imposto Seletivo integra a base da CBS e do IBS.", "descontos incondicionais integram a base."], "gabarito": 3, "comentarios": {"A": "O desenho novo acaba com o imposto por dentro entre CBS e IBS.", "B": "É o contrário: o Seletivo integra a base.", "C": "Base é valor da operação, não lucro.", "D": "Correta: regra da LC nº 214/2025 sobre a base.", "E": "Desconto incondicional não integra a base."}, "fonte": "legislacao-tributaria.html"}];
+
+</script><script>
+'use strict';
+/* Motor FSRS local (sem dependência, offline). Modelo DSR: Difficulty, Stability, Retrievability.
+   Rating automático por acerto + tempo de resposta; retenção desejada 90%. */
+(function(global){
+const W=[0.4072,1.1829,3.1262,15.4722,7.2102,0.5316,1.0651,0.0234,1.616,0.1544,1.0824,1.9813,0.0953,0.2975,2.2042,0.2407,2.9466,0.5034,0.6567];
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const DAY=864e5;
+function ratingFrom(certa,tempoMs,enunciado=''){
+  if(!certa)return 1; // Again
+  const base=tempoMs==null?60000:tempoMs;
+  const leitura=Math.min(45000,String(enunciado).length*45); // desconto de leitura
+  const t=Math.max(0,base-leitura);
+  if(t<=20000)return 4; // Easy
+  if(t<=60000)return 3; // Good
+  return 2; // Hard
+}
+function initDifficulty(r){return clamp(W[4]-Math.exp(W[5]*(r-1))+1,1,10)}
+function initStability(r){return Math.max(0.1,W[r-1])}
+function retrievability(card,now=Date.now()){
+  if(!card||!card.stability)return 0;
+  const dias=Math.max(0,(now-(card.lastReview||now))/DAY);
+  return Math.pow(1+(19/81)*(dias/card.stability),-0.5);
+}
+function intervalDays(stability,retention=0.9){
+  return Math.max(1,Math.round(stability*(81/19)*(Math.pow(retention,-2)-1)));
+}
+function nextDifficulty(d,r){
+  const delta=-W[6]*(r-3);
+  const damped=d+delta*(10-d)/9;
+  return clamp(W[7]*initDifficulty(4)+(1-W[7])*damped,1,10);
+}
+function nextStability(card,r,now){
+  const d=card.difficulty,s=card.stability,R=retrievability(card,now);
+  if(r===1){
+    return clamp(W[11]*Math.pow(d,-W[12])*(Math.pow(s+1,W[13])-1)*Math.exp(W[14]*(1-R)),0.1,s);
+  }
+  const hard=r===2?W[15]:1, easy=r===4?W[16]:1;
+  const inc=1+Math.exp(W[8])*(11-d)*Math.pow(s,-W[9])*(Math.exp(W[10]*(1-R))-1)*hard*easy;
+  return clamp(s*inc,0.1,36500);
+}
+function review(card,rating,now=Date.now()){
+  rating=clamp(Math.round(rating),1,4);
+  let c=card?{...card}:null;
+  if(!c||!c.stability){
+    c={difficulty:initDifficulty(rating),stability:initStability(rating),reps:0,lapses:0,state:'new'};
+  }else{
+    c.stability=nextStability(c,rating,now);
+    c.difficulty=nextDifficulty(c.difficulty,rating);
+  }
+  c.reps=(c.reps||0)+1;
+  if(rating===1)c.lapses=(c.lapses||0)+1;
+  c.lastReview=now;c.lastRating=rating;
+  c.scheduledDays=rating===1?1:intervalDays(c.stability);
+  c.due=now+c.scheduledDays*DAY;
+  c.state=rating===1?'relearning':'review';
+  return c;
+}
+function migrateLegacy(erros={},now=Date.now()){
+  const cards={};
+  for(const[id,e]of Object.entries(erros||{})){
+    if(e&&e.stability&&e.difficulty){cards[id]={...e,due:e.due||e.vence||now};continue}
+    const nivel=clamp(e&&e.nivel||0,0,4);
+    const stability=[0.4,1.2,3.1,7,15][nivel];
+    cards[id]={difficulty:clamp(7-nivel,1,10),stability,reps:nivel+1,lapses:1,lastReview:e&&e.ultimoErro||now,lastRating:1,scheduledDays:Math.max(1,Math.round(((e&&e.vence)||now+DAY)-now)/DAY),due:(e&&e.vence)||now+DAY,state:'review',migratedFrom:'intervalos-1-3-7-15',legacyNivel:nivel};
+  }
+  return cards;
+}
+global.FSRS={ratingFrom,review,retrievability,intervalDays,migrateLegacy,initDifficulty,initStability,weights:W};
+if(typeof module!=='undefined')module.exports=global.FSRS;
+})(typeof window!=='undefined'?window:globalThis);
+
+</script><script>
+'use strict';
+const QS=window.DEMO?window.QUESTOES_DEMO:window.QUESTOES;
+const NS=window.RFB_NAMESPACE||'avulso';
+const KEY=window.DEMO?'ufu_rfb_demo_v1':`ufu_rfb_${NS}_v2`;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state=migrateState(load());
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{respostas:{},erros:{},simulados:[]}}catch(e){return{respostas:{},erros:{},simulados:[]}}}
+function migrateState(s){
+  s=s||{};s.respostas=s.respostas||{};s.simulados=s.simulados||[];
+  if(s.versao!==2||!s.cards){s.cards=window.FSRS.migrateLegacy(s.erros||{});s.versao=2;s.migradoEm=Date.now()}
+  /* Caderno de Erros só com erro vigente: cartão cujo último rating foi Again (1)
+     ou legado migrado sem acerto posterior. Acerto não entra no caderno. */
+  s.erros={};
+  for(const[id,card]of Object.entries(s.cards)){
+    const r=s.respostas[id];
+    if(card.lastRating===1||(card.migratedFrom&&!(r&&r.certa)))s.erros[id]=card;
+  }
+  return s;
+}
+let questionStartedAt=Date.now();
+let storageOk=true;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOk=true}catch(e){storageOk=false;
+  const c=$('counter');if(c&&!c.dataset.avisoStorage){c.dataset.avisoStorage='1';
+    c.textContent+=' · Aviso: este navegador bloqueou salvar o progresso neste arquivo. Exporte o backup JSON na aba Progresso antes de fechar.'}}
+  badge()}
+function registrar(q,escolha,tempoMs,opts={}){
+  /* Re-clique após o gabarito aberto não altera o FSRS: só revisão vencida
+     ou simulado registram nova tentativa em questão já respondida. */
+  if(state.respostas[q.id]&&!opts.revisao&&!opts.simulado)return state.respostas[q.id].certa;
+  const certa=escolha===q.gabarito;
+  const tempo=tempoMs==null?Math.max(0,Date.now()-questionStartedAt):tempoMs;
+  const rating=window.FSRS.ratingFrom(certa,tempo,q.enunciado);
+  const card=window.FSRS.review(state.cards[q.id],rating,Date.now());
+  state.cards[q.id]=card;
+  if(certa)delete state.erros[q.id];else state.erros[q.id]=card;
+  state.respostas[q.id]={escolha,certa,quando:Date.now(),tempoMs:tempo,rating,proximaRevisao:card.due,estabilidade:card.stability,dificuldade:card.difficulty};
+  save();return certa;
+}
+function badge(){const n=Object.values(state.erros).filter(e=>(e.due||e.vence)<=Date.now()).length;
+  const b=$('badge-erros');if(b)b.textContent=n?`(${n} vencidas)`:''}
+/* navegação */
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
+  ['treino','erros','simulado','stats'].forEach(v=>{const el=$('view-'+v);if(el)el.hidden=v!==b.dataset.view});
+  if(b.dataset.view==='erros')renderErros();if(b.dataset.view==='stats')renderStats();});
+/* filtros */
+const discs=[...new Set(QS.map(q=>q.disciplina))].sort();
+discs.forEach(d=>{const o=document.createElement('option');o.value=o.textContent=d;$('f-disc').appendChild(o)});
+function assuntos(){const d=$('f-disc').value;const sel=$('f-assunto');sel.innerHTML='<option value="">Todos</option>';
+  [...new Set(QS.filter(q=>!d||q.disciplina===d).map(q=>q.assunto))].sort()
+  .forEach(a=>{const o=document.createElement('option');o.value=o.textContent=a;sel.appendChild(o)})}
+let lista=[],pos=0;
+let revisaoAtiva=new Set();
+function filtrar(){
+  revisaoAtiva.clear();
+  const cargo=$('f-cargo').value,d=$('f-disc').value,a=$('f-assunto').value,modo=$('f-modo').value;
+  lista=QS.filter(q=>{
+    if(cargo==='auditor'&&!(q.cargo==='auditor'||q.cargo==='comum'))return false;
+    if(cargo==='analista'&&!(q.cargo==='analista'||q.cargo==='comum'))return false;
+    if(cargo==='comum'&&q.cargo!=='comum')return false;
+    if(d&&q.disciplina!==d)return false;if(a&&q.assunto!==a)return false;
+    if(modo==='novas'&&state.respostas[q.id])return false;
+    if(modo==='erradas'&&!(state.respostas[q.id]&&!state.respostas[q.id].certa))return false;
+    return true});
+  pos=0;renderQ();
+}
+function cardQ(q,opts={}){
+  const emRevisao=!!opts.revisao;
+  const r=(opts.sim||emRevisao)?null:state.respostas[q.id];
+  const sel=opts.sim?(sim.respostas[q.id]??null):(emRevisao?null:(r?r.escolha:null));
+  const mostrar=(opts.sim||emRevisao)?false:!!r;
+  let h=`<div class="q"><div class="meta">${esc(q.disciplina)} · ${esc(q.assunto)} · ${q.cargo==='comum'?'núcleo comum':q.cargo}</div>
+  <p class="enun">${esc(q.enunciado)}</p>`;
+  q.alternativas.forEach((alt,i)=>{
+    let cls='alt';if(sel===i)cls+=' sel';
+    if(mostrar&&i===q.gabarito)cls+=' certa';
+    if(mostrar&&sel===i&&i!==q.gabarito)cls+=' errada';
+    h+=`<button class="${cls}" data-i="${i}"${mostrar?' disabled':''}><b>${'ABCDE'[i]})</b> ${esc(alt)}</button>`});
+  if(mostrar){
+    h+=`<div class="coment"><b>${r.certa?'Acertou.':'Errou, e foi pro Caderno de Erros.'} Gabarito: ${'ABCDE'[q.gabarito]}</b>${r.rating?`<p>FSRS: rating ${r.rating} (${['','Again','Hard','Good','Easy'][r.rating]}) em ${Math.round((r.tempoMs||0)/1000)}s · próxima revisão em ${new Date(r.proximaRevisao).toLocaleDateString('pt-BR')}</p>`:''}<ul>`;
+    'ABCDE'.split('').forEach(L=>{if(q.comentarios&&q.comentarios[L])h+=`<li><b>${L})</b> ${esc(q.comentarios[L])}</li>`});
+    h+='</ul></div>'}
+  return h+'</div>';
+}
+function renderQ(){
+  questionStartedAt=Date.now();
+  $('counter').textContent=lista.length?`Questão ${pos+1} de ${lista.length} no filtro (${QS.length} no banco)`:'Nenhuma questão neste filtro.';
+  const q=lista[pos];const emRevisao=!!q&&revisaoAtiva.has(q.id);
+  $('quiz').innerHTML=lista.length?cardQ(q,{revisao:emRevisao}):'';
+  $('quiz').querySelectorAll('.alt').forEach(b=>b.onclick=()=>{
+    if(state.respostas[q.id]&&!emRevisao)return; /* gabarito já aberto: clique não registra */
+    registrar(q,+b.dataset.i,null,{revisao:emRevisao});
+    if(emRevisao)revisaoAtiva.delete(q.id);
+    renderQ()});
+}
+['f-cargo','f-modo'].forEach(id=>$(id).onchange=filtrar);
+$('f-disc').onchange=()=>{assuntos();filtrar()};$('f-assunto').onchange=filtrar;
+$('prev').onclick=()=>{if(pos>0){pos--;renderQ()}};
+$('next').onclick=()=>{if(pos<lista.length-1){pos++;renderQ()}};
+$('btn-shuffle').onclick=()=>{revisaoAtiva.clear();lista.sort(()=>Math.random()-.5);pos=0;renderQ()};
+/* caderno de erros */
+function renderErros(){
+  const ids=Object.keys(state.erros);
+  const venc=ids.filter(id=>(state.erros[id].due||state.erros[id].vence)<=Date.now());
+  $('erros-info').textContent=ids.length?`${ids.length} questões erradas no caderno, ${venc.length} vencidas para revisar hoje. O intervalo nasce da estabilidade, dificuldade e tempo de resposta.`:'Caderno vazio. Erre uma questão no treino que ela entra aqui sozinha.';
+  $('erros-list').innerHTML=ids.map(id=>{const q=QS.find(x=>x.id===id);if(!q)return'';
+    const e=state.erros[id];const d=new Date(e.due||e.vence).toLocaleDateString('pt-BR');
+    return `<div class="q"><div class="meta">${esc(q.disciplina)} · revisão ${(e.due||e.vence)<=Date.now()?'VENCIDA':'em '+d} · revisões ${e.reps||0} · lapsos ${e.lapses||0} · estabilidade ${e.stability?e.stability.toFixed(1):'?'}d</div><p>${esc(q.enunciado)}</p></div>`}).join('');
+}
+$('btn-revisar').onclick=()=>{
+  const venc=Object.keys(state.erros).filter(id=>(state.erros[id].due||state.erros[id].vence)<=Date.now());
+  if(!venc.length){alert('Nada vencido agora.');return}
+  lista=venc.map(id=>QS.find(q=>q.id===id)).filter(Boolean);pos=0;
+  revisaoAtiva=new Set(lista.map(q=>q.id)); /* revisão responde sem ver o gabarito antes */
+  document.querySelector('[data-view="treino"]').click();renderQ();};
+/* simulado */
+const DIST={
+ auditor:{manha:{'Língua Portuguesa':10,'Língua Inglesa':6,'Raciocínio Lógico-Matemático e Estatística':6,'Direito Constitucional':8,'Direito Administrativo':8,'Economia e Finanças Públicas':6,'Administração Geral e Pública':6,'Fluência em Dados':10},
+          tarde:{'Contabilidade':12,'Auditoria':10,'Direito Tributário':12,'Direito Previdenciário':10,'Legislação Tributária':12,'Comércio Internacional':12,'Legislação Aduaneira':12}},
+ analista:{manha:{'Língua Portuguesa':10,'Língua Inglesa':8,'Raciocínio Lógico-Matemático e Estatística':8,'Direito Constitucional':8,'Direito Administrativo':8,'Administração Geral e Pública':8,'Fluência em Dados':10},
+          tarde:{'Contabilidade':16,'Direito Tributário':10,'Direito Previdenciário':10,'Legislação Tributária':22,'Legislação Aduaneira':22}}};
+let sim=null,timerInt=null;
+function montarSimulado(cargo,turno){
+  const dist=DIST[cargo][turno];let out=[];
+  for(const[disc,n]of Object.entries(dist)){
+    let pool=QS.filter(q=>q.disciplina===disc&&(q.cargo==='comum'||q.cargo===cargo));
+    pool.sort(()=>Math.random()-.5);
+    out.push(...pool.slice(0,n));
+  }
+  return out;
+}
+if($('btn-simulado'))$('btn-simulado').onclick=()=>{
+  const cargo=$('s-cargo').value,turno=$('s-turno').value;
+  const qs=montarSimulado(cargo,turno);
+  sim={cargo,turno,qs,respostas:{},pos:0,fim:Date.now()+4*3600e3};
+  $('sim-nav').hidden=false;$('sim-result').innerHTML='';
+  clearInterval(timerInt);
+  const tick=()=>{const s=Math.max(0,Math.floor((sim.fim-Date.now())/1000));
+    $('timer').textContent=`${String(Math.floor(s/3600)).padStart(2,'0')}:${String(Math.floor(s%3600/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+    if(s===0){clearInterval(timerInt);finalizarSimulado()}};
+  tick();timerInt=setInterval(tick,1000);renderSim();
+};
+function renderSim(){
+  const q=sim.qs[sim.pos];
+  $('sim-pos').textContent=`${sim.pos+1} de ${sim.qs.length} · respondidas ${Object.keys(sim.respostas).length}`;
+  $('sim-quiz').innerHTML=cardQ(q,{sim:true});
+  $('sim-quiz').querySelectorAll('.alt').forEach(b=>b.onclick=()=>{sim.respostas[q.id]=+b.dataset.i;renderSim();alertaSim()});
+  alertaSim();
+}
+function alertaSim(){
+  /* alerta ao vivo: disciplina com todas respondidas e zero acertos, ou módulo projetado <50% */
+  const porDisc={};
+  sim.qs.forEach(q=>{porDisc[q.disciplina]=porDisc[q.disciplina]||{total:0,resp:0,certas:0};
+    const d=porDisc[q.disciplina];d.total++;
+    if(q.id in sim.respostas){d.resp++;if(sim.respostas[q.id]===q.gabarito)d.certas++}});
+  const zeros=Object.entries(porDisc).filter(([,d])=>d.resp===d.total&&d.certas===0).map(([n])=>n);
+  const resp=Object.keys(sim.respostas).length;
+  const certas=sim.qs.filter(q=>sim.respostas[q.id]===q.gabarito).length;
+  let h='';
+  if(zeros.length)h+=`<div class="alerta">ALERTA VERMELHO: disciplina zerada elimina no edital: ${zeros.map(esc).join(', ')}. Revise essas respostas antes de finalizar.</div>`;
+  if(resp>=10&&certas/resp<0.5)h+=`<div class="aviso">Ritmo abaixo de 50% no módulo (${certas}/${resp}). O edital exige mínimo de 50% por módulo.</div>`;
+  $('sim-alert').innerHTML=h;
+}
+if($('sim-prev')){$('sim-prev').onclick=()=>{if(sim.pos>0){sim.pos--;renderSim()}};
+$('sim-next').onclick=()=>{if(sim.pos<sim.qs.length-1){sim.pos++;renderSim()}};
+$('sim-finish').onclick=()=>{if(confirm('Finalizar e corrigir o simulado?'))finalizarSimulado()};}
+function finalizarSimulado(){
+  if(!sim||sim.finalizado)return;sim.finalizado=true;
+  clearInterval(timerInt);$('timer').textContent='Tempo encerrado';
+  const peso=sim.turno==='tarde'?2:1;const porDisc={};let certas=0;
+  sim.qs.forEach(q=>{porDisc[q.disciplina]=porDisc[q.disciplina]||{total:0,certas:0};
+    const ok=sim.respostas[q.id]===q.gabarito;
+    porDisc[q.disciplina].total++;if(ok){porDisc[q.disciplina].certas++;certas++}
+    if(q.id in sim.respostas)registrar(q,sim.respostas[q.id],null,{simulado:true})});
+  const pct=sim.qs.length?Math.round(100*certas/sim.qs.length):0;
+  const zeros=Object.entries(porDisc).filter(([,d])=>d.certas===0).map(([n])=>n);
+  let h=`<h3>Resultado: ${certas}/${sim.qs.length} (${pct}%) · ${certas*peso} pontos no módulo</h3>`;
+  if(zeros.length)h+=`<div class="alerta">ELIMINADO pelo critério do edital: zerou ${zeros.map(esc).join(', ')}. Não pode zerar nenhuma disciplina.</div>`;
+  if(pct<50)h+=`<div class="alerta">Abaixo dos 50% mínimos do módulo.</div>`;
+  if(!zeros.length&&pct>=50)h+=`<div class="aviso">Dentro dos critérios mínimos do módulo. Agora é subir a nota.</div>`;
+  h+='<table><tr><th>Disciplina</th><th>Acertos</th><th>%</th></tr>';
+  for(const[n,d]of Object.entries(porDisc)){
+    const p=Math.round(100*d.certas/d.total);
+    h+=`<tr class="${d.certas===0?'zero':p<50?'baixo':''}"><td>${esc(n)}</td><td>${d.certas}/${d.total}</td><td>${p}%</td></tr>`}
+  h+='</table><p>Questões do simulado atualizaram o FSRS pelo acerto e tempo registrado.</p>';
+  $('sim-result').innerHTML=h;$('sim-quiz').innerHTML='';$('sim-nav').hidden=true;$('sim-alert').innerHTML='';
+  state.simulados.push({quando:Date.now(),cargo:sim.cargo,turno:sim.turno,certas,total:sim.qs.length});save();
+}
+/* stats + backup */
+function renderStats(){
+  const r=Object.values(state.respostas);const certas=r.filter(x=>x.certa).length;
+  let h=`<p><b>${r.length}</b> respondidas de ${QS.length} · <b>${certas}</b> certas (${r.length?Math.round(100*certas/r.length):0}%) · <b>${Object.keys(state.erros).length}</b> no Caderno de Erros · <b>${state.simulados.length}</b> simulados</p>`;
+  const porDisc={};QS.forEach(q=>{const x=state.respostas[q.id];if(!x)return;
+    porDisc[q.disciplina]=porDisc[q.disciplina]||{n:0,c:0};porDisc[q.disciplina].n++;if(x.certa)porDisc[q.disciplina].c++});
+  h+='<table><tr><th>Disciplina</th><th>Respondidas</th><th>Acerto</th></tr>';
+  for(const[n,d]of Object.entries(porDisc))h+=`<tr><td>${esc(n)}</td><td>${d.n}</td><td>${Math.round(100*d.c/d.n)}%</td></tr>`;
+  $('stats').innerHTML=h+'</table>';
+}
+$('btn-export').onclick=()=>{
+  const blob=new Blob([JSON.stringify({app:'ufu-rfb',versao:2,exportadoEm:new Date().toISOString(),state},null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='progresso-receita-ufu-ia.json';a.click();URL.revokeObjectURL(a.href)};
+$('file-import').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  f.text().then(t=>{try{const d=JSON.parse(t);const s=d.state||d;
+    if(!s.respostas)throw new Error('formato');
+    state=migrateState({versao:s.versao,respostas:s.respostas||{},erros:s.erros||{},cards:s.cards,simulados:s.simulados||[]});save();filtrar();renderStats();alert('Backup importado.')}
+  catch(err){alert('Arquivo de backup inválido.')}})};
+$('btn-reset').onclick=()=>{if(confirm('Zerar todo o progresso?')){state=migrateState({respostas:{},erros:{},cards:{},simulados:[],versao:2});save();filtrar();renderStats()}};
+assuntos();filtrar();badge();
+
+</script></body></html>
