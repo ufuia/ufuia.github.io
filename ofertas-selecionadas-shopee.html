@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <title>Ofertas selecionadas Shopee | @ufu_ia</title>
+    <link rel="canonical" href="https://ufuia.tech/ofertas-selecionadas-shopee.html">
+    <meta name="description" content="Ofertas selecionadas Shopee da @ufu_ia com foto, preço conferido e link direto: cozinha e refresco." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="@ufu_ia" />
+    <meta property="og:title" content="Ofertas selecionadas Shopee | @ufu_ia" />
+    <meta property="og:description" content="Produtos Shopee selecionados pela @ufu_ia, com foto e preço conferido." />
+    
+    <meta property="og:url" content="https://ufuia.tech/ofertas-selecionadas-shopee.html" /><meta property="og:image" content="https://ufuia.tech/assets/og-ufu-ia.jpg">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Instagram no Automático com o Muse | Produtos @ufu_ia" />
+    <meta name="twitter:description" content="Os cupons e ofertas da @ufu_ia num lugar só: curso Instagram no Automático de R$ 97 por R$ 29,90, Mestre dos Vídeos com IA de R$ 39,90 por R$ 29,90 com cupom UFUIA10 para seguidor e 20% OFF nas camisetas da loja até 24/01/2027. Copia e usa." />
+    <meta name="twitter:image" content="https://ufuia.tech/assets/og-ufu-ia.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #070407;
+        --bg-2: #100a10;
+        --panel: #150d16;
+        --panel-2: #1d111f;
+        --pink: #FF0066;
+        --pink-hot: #ff5da2;
+        --pink-soft: #ffb3d1;
+        --ink: #ffffff;
+        --muted: #cfc4cf;
+        --faint: #9a8d9c;
+        --line: #3a2438;
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- ticker ---------- */
+      .ticker {
+        background: var(--pink);
+        color: #17030e;
+        overflow: hidden;
+        white-space: nowrap;
+        border-bottom: 3px solid #000;
+      }
+      .ticker-track {
+        display: inline-flex;
+        gap: 0;
+        padding: 9px 0;
+        font-family: "Anton", sans-serif;
+        font-size: 15px;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        animation: tick 30s linear infinite;
+        will-change: transform;
+      }
+      .ticker-track span { padding: 0 18px; }
+      @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative;
+        padding: 56px 0 30px;
+        background:
+          radial-gradient(640px 340px at 85% 8%, rgba(255,46,136,.22), transparent 65%),
+          radial-gradient(520px 300px at 8% 90%, rgba(255,46,136,.12), transparent 60%),
+          var(--bg);
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.15fr .85fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .hero-eyebrow {
+        display: inline-block;
+        font-weight: 800;
+        font-size: 14px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        border: 2px solid var(--pink);
+        border-radius: 999px;
+        padding: 7px 16px;
+        margin-bottom: 22px;
+        background: rgba(255,46,136,.08);
+      }
+      h1 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(44px, 8.5vw, 92px);
+        line-height: .98;
+        letter-spacing: .01em;
+        margin: 0 0 18px;
+        text-transform: uppercase;
+      }
+      h1 .pink { color: var(--pink); }
+      h1 .stroke {
+        color: transparent;
+        -webkit-text-stroke: 2px var(--ink);
+      }
+      .hero-sub {
+        font-size: clamp(17px, 2.4vw, 20px);
+        color: var(--muted);
+        max-width: 34em;
+        margin: 0 0 28px;
+      }
+      .hero-sub strong { color: var(--ink); }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 54px;
+        padding: 14px 28px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 17px;
+        text-decoration: none;
+        border: 2px solid transparent;
+        cursor: pointer;
+        transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      }
+      .btn-pink {
+        background: var(--pink);
+        color: #fff;
+        box-shadow: 0 10px 30px rgba(255,46,136,.35);
+      }
+      .btn-pink:hover { background: #ff4b99; transform: translateY(-2px); }
+      .btn-ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn-ghost:hover { border-color: var(--pink); color: var(--pink-soft); }
+      .hero-mascot { position: relative; }
+      .hero-mascot img {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+        filter: drop-shadow(0 24px 44px rgba(255,46,136,.30));
+        animation: floaty 5s ease-in-out infinite;
+      }
+      @keyframes floaty { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+      .hero-facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 26px;
+        margin-top: 30px;
+        color: var(--faint);
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .hero-facts b { color: var(--pink-soft); font-weight: 800; }
+
+      /* ---------- sections ---------- */
+      section { padding: 54px 0; }
+      .sec-head { margin-bottom: 30px; }
+      .sec-head h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(32px, 5.5vw, 52px);
+        line-height: 1.02;
+        text-transform: uppercase;
+        margin: 0 0 10px;
+      }
+      .sec-head h2 .pink { color: var(--pink); }
+      .sec-head p { color: var(--muted); margin: 0; max-width: 42em; }
+
+      /* ---------- featured ---------- */
+      .featured {
+        background: var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+        box-shadow: 0 30px 70px rgba(255,46,136,.16);
+      }
+      .featured-media { position: relative; min-height: 320px; }
+      .featured-media img {
+        position: absolute; inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+      }
+      .badge-launch {
+        position: absolute;
+        top: 16px; left: 16px;
+        background: var(--pink);
+        color: #fff;
+        font-family: "Anton", sans-serif;
+        letter-spacing: .1em;
+        font-size: 14px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-transform: uppercase;
+        box-shadow: 0 8px 20px rgba(0,0,0,.45);
+        z-index: 2;
+      }
+      .featured-body { padding: 34px 34px 30px; }
+      .tag {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: var(--pink-hot);
+        margin-bottom: 10px;
+      }
+      .featured-body h3, .card h3 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        line-height: 1.05;
+        margin: 0 0 12px;
+      }
+      .featured-body h3 { font-size: clamp(30px, 4.4vw, 44px); }
+      .desc { color: var(--muted); margin: 0 0 18px; }
+      .specs { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 9px; }
+      .specs li { display: flex; gap: 10px; align-items: baseline; color: var(--muted); font-size: 16px; }
+      .specs li::before { content: "▸"; color: var(--pink); font-weight: 800; }
+      .specs li b { color: var(--ink); }
+      .price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 6px; }
+      .price-old { color: var(--faint); text-decoration: line-through; font-size: 20px; font-weight: 700; }
+      .price-now { font-family: "Anton", sans-serif; font-size: 46px; color: var(--pink); line-height: 1; }
+      .price-note { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+      .coupon {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: stretch;
+        margin-bottom: 22px;
+      }
+      .coupon-code {
+        display: inline-flex;
+        align-items: center;
+        border: 2px dashed var(--pink);
+        border-radius: 10px;
+        padding: 10px 18px;
+        font-weight: 800;
+        letter-spacing: .12em;
+        font-size: 18px;
+        color: var(--pink-soft);
+        background: rgba(255,46,136,.07);
+      }
+      .btn-copy {
+        background: var(--panel-2);
+        color: var(--ink);
+        border: 2px solid var(--line);
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 800;
+        font-size: 15px;
+        cursor: pointer;
+        min-height: 48px;
+      }
+      .btn-copy:hover { border-color: var(--pink); }
+      .btn-copy.copied { background: var(--pink); border-color: var(--pink); color: #fff; }
+      .countdown { margin: 0 0 22px; }
+      .countdown-label {
+        font-size: 13px; font-weight: 800; letter-spacing: .16em;
+        text-transform: uppercase; color: var(--faint); margin-bottom: 8px;
+      }
+      .countdown-grid { display: flex; gap: 10px; }
+      .cd-cell {
+        background: var(--bg-2);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        min-width: 70px;
+        padding: 10px 8px 8px;
+        text-align: center;
+      }
+      .cd-num { font-family: "Anton", sans-serif; font-size: 30px; line-height: 1; color: var(--ink); }
+      .cd-unit { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); font-weight: 700; }
+      .buy-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .details-link {
+        font-weight: 700;
+        color: var(--pink-soft);
+        text-underline-offset: 4px;
+        padding: 10px 4px;
+        display: inline-block;
+      }
+      .details-link:hover { color: var(--pink-hot); }
+      .fineprint { color: var(--faint); font-size: 14px; margin-top: 16px; }
+
+      /* ---------- product grid ---------- */
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--pink);
+        box-shadow: 0 22px 46px rgba(255,46,136,.18);
+      }
+      .card-media { aspect-ratio: 4 / 3.4; overflow: hidden; }
+      .card-media img { width: 100%; height: 100%; object-fit: cover; }
+      .card-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
+      .card h3 { font-size: 27px; }
+      .card .desc { flex: 0 0 auto; }
+      .card .price-row { margin-top: auto; padding-top: 8px; }
+      .card .price-now { font-size: 38px; }
+      .card .buy-row { margin-top: 14px; }
+      .card .btn { flex: 1; }
+      .card-wide { grid-column: 1 / -1; flex-direction: row; }
+      .card-wide .card-media { flex: 0 0 42%; aspect-ratio: auto; }
+      .card-wide .card-media img { object-position: center top; }
+      .card-wide .card-body { justify-content: center; }
+
+      /* ---------- trust band ---------- */
+      .trust {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: var(--bg-2);
+      }
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+      }
+      .trust-item { display: flex; gap: 16px; align-items: flex-start; }
+      .trust-icon {
+        flex: 0 0 auto;
+        width: 52px; height: 52px;
+        border-radius: 14px;
+        background: rgba(255,46,136,.12);
+        border: 1px solid var(--pink);
+        display: grid; place-items: center;
+        color: var(--pink-hot);
+      }
+      .trust-item h3 { margin: 2px 0 6px; font-size: 18px; font-weight: 800; }
+      .trust-item p { margin: 0; color: var(--muted); font-size: 15px; }
+
+      /* ---------- instagram cta ---------- */
+      .insta {
+        background:
+          radial-gradient(560px 280px at 50% 0%, rgba(255,46,136,.20), transparent 65%),
+          var(--panel);
+        border: 2px solid var(--pink);
+        border-radius: 24px;
+        padding: 44px 34px;
+        text-align: center;
+      }
+      .insta img { width: 150px; margin: 0 auto 10px; }
+      .insta h2 {
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-size: clamp(30px, 5vw, 46px);
+        text-transform: uppercase;
+        margin: 0 0 12px;
+        line-height: 1.05;
+      }
+      .insta h2 .pink { color: var(--pink); }
+      .insta p { color: var(--muted); max-width: 36em; margin: 0 auto 26px; }
+
+      footer {
+        padding: 34px 0 44px;
+        color: var(--faint);
+        font-size: 14px;
+        text-align: center;
+      }
+      footer .handle { color: var(--pink-soft); font-weight: 800; }
+
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .hero { padding-top: 38px; }
+        .hero-mascot { order: -1; }
+        .hero-mascot img { max-width: 250px; }
+        .featured { grid-template-columns: 1fr; }
+        .featured-media { min-height: 240px; aspect-ratio: 16 / 10; }
+        .featured-body { padding: 26px 22px 26px; }
+        .grid { grid-template-columns: 1fr; }
+        .card-wide { flex-direction: column; }
+        .card-wide .card-media { flex: none; aspect-ratio: 4 / 3.4; }
+        .trust-grid { grid-template-columns: 1fr; }
+        .cd-cell { min-width: 62px; flex: 1; }
+        section { padding: 40px 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .ticker-track, .hero-mascot img { animation: none; }
+        .card, .btn { transition: none; }
+      }
+    
+      /* -
+--------- faq ---------- */
+      .faq-list { display: grid; gap: 14px; }
+      .faq-item { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .faq-item h3 { font-family: "Archivo", sans-serif; font-size: 19px; font-weight: 800; text-transform: none; margin: 0 0 8px; }
+      .faq-item p { color: var(--muted); margin: 0; }
+      .faq-item p strong { color: var(--ink); }
+
+      .topnav { position: sticky; top: 0; z-index: 50; background: rgba(13,13,13,.94); backdrop-filter: blur(8px); border-bottom: 1px solid #222; }
+      .topnav .wrap { display: flex; gap: 6px; align-items: center; padding: 10px 20px; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; } .topnav .wrap::-webkit-scrollbar { display: none; }
+      .topnav a { flex: 0 0 auto; color: #bdbdbd; text-decoration: none; font-weight: 800; font-size: 14px; padding: 8px 12px; border-radius: 999px; }
+      .topnav a:hover { color: #fff; }
+      .topnav a[aria-current="page"] { background: #FF0066; color: #fff; }
+      .topnav .brand { color: #fff; font-family: "Archivo", sans-serif; font-weight: 900; font-size: 17px; letter-spacing: .02em; margin-right: auto; padding: 8px 0; }
+      .topnav .brand span { color: #FF0066; }
+    img { max-width: 100%; height: auto; }
+</style>
+  <link rel="stylesheet" href="menu-ufu.css"><link rel="stylesheet" href="padrao-ufu.css">
+</head><body><header class="ufumenu"><div class="ufumenu-in"><a class="logo" href="index.html">@ufu<b>_ia</b></a><button class="burger" aria-label="Abrir menu">Menu</button><nav aria-label="Navegação principal"><a href="index.html">Início</a><div class="drop"><button type="button">Loja ▾</button><div class="submenu"><a href="camisetas.html#camisetas-posse">Camisetas da Posse</a><a href="camisetas.html#camisetas">Camisetas</a><a href="camisetas.html#caneca">Canecas</a><a href="camisetas.html#kits">Kits</a><a href="camisetas.html#ecobag">Ecobags</a></div></div><div class="drop"><button type="button">Cursos ▾</button><div class="submenu"><a href="instagram-no-automatico.html">Instagram no Automático</a><a href="mestre-videos-ia.html">Mestre dos Vídeos com IA</a><a href="automacao-sem-enrolacao.html">Automação sem Enrolação</a><a href="automacao.html">Feito Pra Você</a></div></div><div class="drop"><button type="button">Concursos ▾</button><div class="submenu"><a href="concursos.html">Concursos pelo Brasil</a><a href="concurso-professor-ufu.html">Professor Federal UFU</a><a href="receita-federal.html">Receita Federal</a><a href="estrategia-gratis-concurso-ufu.html">Estratégia grátis UFU</a><a href="guia-rfb.html">Guia grátis Receita</a><a href="simulado-rfb.html">Simulado Receita</a><a href="edital-receita-federal-2026.html">Edital Receita 2026</a><a href="fluencia-dados-ia-receita-federal.html">Fluência em Dados e IA</a><a href="reforma-tributaria-prova-receita-federal.html">Reforma Tributária na prova</a></div></div><div class="drop"><button type="button">Livros ▾</button><div class="submenu"><a href="biblia-e-simulacao.html">A Bíblia e a Simulação</a><a href="desbugando-extrema-direita.html">Desbugando a Extrema Direita</a><a href="politica-sem-juridiques.html">Política sem Juridiquês</a><a href="inss-sem-juridiques.html">INSS Sem Juridiquês</a></div></div><div class="drop"><button type="button">Clube ▾</button><div class="submenu"><a href="clube.html">Clube ufu_ia · cupons</a><a href="studio.html">UFU IA Studio</a></div></div><a href="caravana-posse.html">Caravana</a><div class="drop"><button type="button">Guia grátis ▾</button><div class="submenu"><a href="guia-gratis.html">5 automações no Muse</a><a href="guia-video-ia.html">Vídeo com IA: 7 prompts</a><a href="guia-escala-5x2.html">Escala 5x2 sem juridiquês</a></div></div><a href="afiliados.html">Afiliados</a><a href="sobre.html">Sobre</a></nav></div></header>
+<header class="hero"><div class="wrap"><span class="hero-eyebrow">Shopee · seleção @ufu_ia</span><h1>Ofertas selecionadas <span class="pink">Shopee</span></h1><p class="hero-sub">Produto com foto grande, preço conferido e botão direto. Sem caçar no Clube.</p><div class="hero-ctas"><a class="btn btn-pink" href="#ofertas-shopee">Ver produtos com foto</a><a class="btn btn-ghost" href="https://collshp.com/ufuia" target="_blank" rel="noopener sponsored">Vitrine Shopee completa</a></div></div></header>
+<main class="wrap"><section class="shopee-vitrine" id="ofertas-shopee" aria-labelledby="ofertas-shopee-titulo">
+<div class="sec-head"><h2 id="ofertas-shopee-titulo">Ofertas selecionadas <span class="pink">Shopee</span></h2><p>Foto grande, preço e link direto. Escolhe a categoria e toca para abrir na Shopee.</p></div>
+<div class="catbar" role="group" aria-label="Categorias das ofertas Shopee">
+<button class="catbtn" type="button" data-filter="todos" aria-pressed="true">Todas as ofertas</button>
+<button class="catbtn" type="button" data-filter="cozinha" aria-pressed="false">Para a cozinha</button>
+<button class="catbtn" type="button" data-filter="refresco" aria-pressed="false">Refresco</button>
+<a class="catbtn" href="https://collshp.com/ufuia" target="_blank" rel="noopener sponsored" style="text-decoration:none;display:inline-flex;align-items:center">Vitrine Shopee completa</a>
+</div>
+<div class="shopee-grid"><article class="shop-card" data-cat="cozinha"><img src="assets/shopee/majesty-silver.jpg" alt="Aparelho de jantar Majesty Silver 42 peças porcelana" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Aparelho de jantar Majesty Silver 42 peças porcelana</h3><div class="shop-price">R$ 643,91</div><p class="shop-note">no Pix conferido em 28/12/2026, mais frete. Confirme o final na Shopee. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/LpvWWMR7K" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/air-fryer-extream.jpg" alt="Air Fryer Oven Extream 10L digital" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Air Fryer Oven Extream 10L digital</h3><div class="shop-price">R$ 461,86</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026. Confira tensão e frete. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/9V4ARRh7X3" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/fusion-duna.jpg" alt="Jogo de panelas Extream Fusion Duna 12 peças" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Jogo de panelas Extream Fusion Duna 12 peças</h3><div class="shop-price">R$ 350,46</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026. Confirme o final na Shopee. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/1LiSiZddfB" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="refresco"><img src="assets/shopee/artrilux.jpg" alt="Ventilador de coluna Artrilux 50cm BY WAP 127V" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Refresco · Shopee</span><h3>Ventilador de coluna Artrilux 50cm BY WAP 127V</h3><div class="shop-price">R$ 275,41</div><p class="shop-note">no Pix conferido em 29/12/2026, frete grátis com cupom para Uberlândia na conferência. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/1LiTcuAA5m" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="refresco"><img src="assets/shopee/ventilador-tyf.webp" alt="Ventilador de coluna TYF 47cm" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Refresco · Shopee</span><h3>Ventilador de coluna TYF 47cm</h3><div class="shop-price">R$ 156,27</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026, mais frete. Confira a tensão. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/907tqkCpgg" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/securelock-pro.jpg" alt="Panela de pressão aço inox SecureLock Pro Extream 6,2L" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Panela de pressão aço inox SecureLock Pro Extream 6,2L</h3><div class="shop-price">R$ 332,70</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026. Confirme o final na Shopee. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/qmC7qWMdz" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/vulkano.webp" alt="Jogo de panelas cerâmica indução 11 peças Extream Vulkano" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Jogo de panelas cerâmica indução 11 peças Extream Vulkano</h3><div class="shop-price">R$ 539,91</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026, cor Alphaville Marmol. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/5AvBHtMiS6" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/smartcook-pro.webp" alt="Panela de pressão elétrica 6L Extream SmartCook Pro" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Panela de pressão elétrica 6L Extream SmartCook Pro</h3><div class="shop-price">R$ 397,96</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026. Atenção: prata 110V na conferência. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/2BHZjS2XFf" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article>
+<article class="shop-card" data-cat="cozinha"><img src="assets/shopee/cafeteira-coibeu.jpg" alt="Cafeteira espresso multibebidas Coibeu para cápsulas" width="800" height="800" loading="lazy"><div class="shop-body"><span class="shop-cat">Para a cozinha · Shopee</span><h3>Cafeteira espresso multibebidas Coibeu para cápsulas</h3><div class="shop-price">R$ 364,80</div><p class="shop-note">no Pix com cupom conferido em 28/12/2026. Confira tensão e frete. Publicidade.</p><a class="btn btn-pink" href="https://s.shopee.com.br/A00R3HrJvz" target="_blank" rel="noopener sponsored">Ver na Shopee</a></div></article></div>
+<p class="fineprint">Preços conferidos nas datas de cada card. Shopee muda preço, cupom e frete sem avisar, então confirma o valor final antes de pagar.</p>
+</section>
+<section aria-labelledby="detalhes-titulo"><div class="sec-head"><h2 id="detalhes-titulo">Detalhes da <span class="pink">conferência</span></h2><p>Comparação, prazo e aviso de tensão dos produtos selecionados.</p></div><div class="grid"><article class="card reveal" id="ofertas-do-dia">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026</span>
+              <h3>Por que esses produtos entraram</h3>
+              <p class="desc">Todo dia a gente confere promoções na Shopee, compara com o mercado e deixa aqui só o que está diferenciado de verdade, com comparação honesta. Hoje 8 produtos passaram na conferência para mesa, cozinha e casa, já pensando no Ano Novo, incluindo uma cafeteira multibebidas nova na lista. Os prazos conferidos para Uberlândia caem entre 02/01 e 09/01. Confira sempre o valor final, o cupom, o frete, a variação e a tensão do aparelho antes de pagar.</p>
+              <p class="price-note">Publicidade</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 05/01</span>
+              <h3>Aparelho de jantar Majesty Silver 42 peças porcelana</h3>
+              <p class="desc">Nota 4,9, 699 avaliações, mais de 1 mil vendidos. Hoje a variação Majesty Silver sai por R$ 699,90, ou R$ 643,91 no Pix, mais entrega em casa de R$ 6,96 com cupom para Uberlândia na conferência de hoje, total de R$ 650,87, com prazo de 04 a 05/01. A variação Legacy Silver sai por R$ 642,07 no Pix e a Gold por R$ 731,31 no Pix. Comparação conferida hoje: o mesmo Majesty Silver aparece por R$ 1.135,02 à vista na Magalu, mais frete de R$ 57,32.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/LpvWWMR7K" target="_blank" rel="noopener sponsored">Ver o aparelho de jantar</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 09/01</span>
+              <h3>Air Fryer Oven Extream 10L digital</h3>
+              <p class="desc">Nota 4,9, cerca de 2 mil avaliações, mais de 3 mil vendidos, frete grátis com cupom para Uberlândia na conferência de hoje, prazo de 04 a 09/01. Hoje R$ 509,90, ou R$ 461,86 no Pix com cupom, na versão de 10 litros, com 110V e 220V pelo mesmo preço. Confira a tensão antes de fechar. Comparação conferida hoje: a mesma Extream 10L aparece por R$ 999,00 à vista na Magalu, mais frete de R$ 43,62. Sendo honesto: oven de 12 litros de outras marcas aparece na Magalu desde R$ 382,49, então o diferenciado aqui é o modelo Extream 10L, não qualquer oven.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/9V4ARRh7X3" target="_blank" rel="noopener sponsored">Ver a air fryer oven</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 09/01</span>
+              <h3>Jogo de panelas Extream Fusion Duna 12 peças</h3>
+              <p class="desc">Cabo destacável, nano ceramic, indução. Nota 4,8, 959 avaliações, mais de 1 mil vendidos, frete grátis com cupom para Uberlândia na conferência de hoje, prazo de 04 a 09/01. Hoje R$ 369,90, ou R$ 350,46 no Pix com cupom, nos kits A e B pelo mesmo preço. Comparação conferida hoje: o mesmo jogo aparece por R$ 799,90 à vista na Magalu, mais frete de R$ 35,06.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/1LiSiZddfB" target="_blank" rel="noopener sponsored">Ver as panelas</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 02 a 05/01</span>
+              <h3>Ventilador de coluna TYF 47cm</h3>
+              <p class="desc">Nota 4,6, cerca de 1,9 mil avaliações, mais de 4 mil vendidos, 127V e 220V pelo mesmo preço. Hoje R$ 168,99, ou R$ 156,27 no Pix com cupom, mais entrega em casa de R$ 16,96 com cupom para Uberlândia na conferência de hoje, total de R$ 173,23, com prazo de 02 a 05/01. O frete não é grátis, confira antes de pagar. Comparação conferida hoje: o TYF 47cm aparece por R$ 239,90 à vista na Magalu, mais frete de R$ 41,23, e lá só na versão 127V.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/907tqkCpgg" target="_blank" rel="noopener sponsored">Ver o ventilador</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 09/01</span>
+              <h3>Panela de pressão aço inox SecureLock Pro Extream 6,2L</h3>
+              <p class="desc">Fundo triplo, indução e gás, fechamento externo, frete grátis com cupom para Uberlândia na conferência de hoje, prazo de 04 a 09/01. Hoje a de 6,2 litros sai por R$ 397,56, ou R$ 332,70 no Pix com cupom. A de 8 litros sai por R$ 381,57 no Pix com cupom e a de 4,5 litros por R$ 279,90. Comparação conferida hoje: o mesmo modelo aparece por R$ 581,03 à vista na Magalu, mais frete de R$ 33,70.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/qmC7qWMdz" target="_blank" rel="noopener sponsored">Ver a panela de pressão</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 09/01</span>
+              <h3>Jogo de panelas cerâmica indução 11 peças Extream Vulkano</h3>
+              <p class="desc">Prazo de 04 a 09/01 para Uberlândia na conferência de hoje, hoje com frete grátis com cupom. A cor Alphaville Marmol sai por R$ 629,91, ou R$ 539,91 no Pix com cupom, mais barato que ontem. A Rio Red sai por R$ 558,31 no Pix com cupom. Comparação conferida hoje: na Magalu, a Alphaville Marmol aparece por R$ 799,00 à vista, mais frete de R$ 51,41.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/5AvBHtMiS6" target="_blank" rel="noopener sponsored">Ver o jogo Vulkano</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 04 a 09/01</span>
+              <h3>Panela de pressão elétrica 6L Extream SmartCook Pro</h3>
+              <p class="desc">Atenção: hoje só tem a prata 110V. 285 vendidos, frete grátis com cupom para Uberlândia na conferência de hoje, prazo de 04 a 09/01. Hoje R$ 419,90, ou R$ 397,96 no Pix com cupom. Comparação conferida hoje: a mesma SmartCook Pro 6L aparece por R$ 599,00 à vista na Magalu, mais frete de R$ 40,91.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/2BHZjS2XFf" target="_blank" rel="noopener sponsored">Ver a SmartCook Pro</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-body">
+              <span class="tag">Ofertas do dia · 28/12/2026 · entrega 02 a 05/01</span>
+              <h3>Cafeteira espresso multibebidas Coibeu para cápsulas</h3>
+              <p class="desc">Nova na lista de hoje. Aceita cápsulas Dolce Gusto, Nespresso e 3 Corações na mesma máquina. Nota 4,8, 44 avaliações, 102 vendidos, 110V e 220V pelo mesmo preço, frete grátis com cupom para Uberlândia na conferência de hoje, prazo de 02 a 05/01. Hoje R$ 389,99, ou R$ 364,80 no Pix com cupom. Comparação conferida hoje: o mesmo modelo não aparece na Magalu; lá, cafeteira de cápsulas de sistema único aparece por R$ 409,90 à vista mais frete de R$ 24,14, e multissistema por R$ 949,05 mais frete de R$ 119,97.</p>
+              <p class="price-note">Publicidade</p>
+              <div class="buy-row">
+                <a class="btn btn-pink" href="https://s.shopee.com.br/A00R3HrJvz" target="_blank" rel="noopener sponsored">Ver a cafeteira</a>
+              </div>
+            </div>
+          </article>
+</div><p class="fineprint">Publicidade: links de afiliado Shopee. Confira preço final, cupom, frete, variação e tensão antes de pagar.</p></section>
+</main><footer><div class="wrap"><p>Ofertas selecionadas Shopee da <span class="handle">@ufu_ia</span>. Publicidade.</p></div></footer>
+<script src="menu-ufu.js" defer></script><script>document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');const f=b.dataset.filter;document.querySelectorAll('.shop-card').forEach(c=>c.style.display=(f==='todos'||c.dataset.cat===f)?'':'none')}));</script></body></html>
