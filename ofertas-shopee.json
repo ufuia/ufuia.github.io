@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T15:02:58.522150+00:00",
+ "atualizado_em": "2026-12-29T19:26:32.015848+00:00",
  "setores": [
   {
    "slug": "cozinha",
@@ -9,7 +9,7 @@
   {
    "slug": "refresco",
    "nome": "Refresco: ventiladores, ar e climatizadores",
-   "produtos": 2
+   "produtos": 11
   }
  ],
  "produtos": [
@@ -23,21 +23,22 @@
    "categoria_api": [
     "Casa e Construção",
     "Louça",
-    "Pratos"
+    "Pratos",
+    "aparelho de jantar 42 peças Jogo de Jantar Porcelana Pratos de Porcelana para Jantar Majesty Gold"
    ],
    "titulo": "aparelho de jantar 42 peças Jogo de Jantar Porcelana Pratos de Porcelana para Jantar Majesty Gold",
    "foto": "https://mms.img.susercontent.com/br-11134207-820m4-mmv3dkezde6850",
    "preco": 643.91,
    "preco_antes": 999.9,
    "modelo": "MAJESTY SILVER",
-   "estoque": 15,
+   "estoque": 14,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": 17.9,
    "frete_gratis": false,
    "prazo_dias": [
-    4,
-    11
+    5,
+    13
    ],
    "avaliacao": 4.88,
    "avaliacoes": 703,
@@ -54,24 +55,25 @@
    "categoria_api": [
     "Eletrodomésticos",
     "Utensílios de Cozinha",
-    "Air Fryers"
+    "Air Fryers",
+    "Fritadeira Air Fryer Oven Forno Elétrico Digital Extream 17L / 10L"
    ],
    "titulo": "Fritadeira Air Fryer Oven Forno Elétrico Digital Extream 17L / 10L",
    "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-miexpicmfm6975",
    "preco": 469.11,
    "preco_antes": 599.0,
    "modelo": "10L,110V",
-   "estoque": 920,
+   "estoque": 919,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
    "frete_gratis": false,
    "prazo_dias": [
     5,
-    13
+    14
    ],
    "avaliacao": 4.88,
-   "avaliacoes": 1961,
+   "avaliacoes": 1962,
    "vendidos": "3mil+",
    "loja": "tetrix.com.br"
   },
@@ -85,13 +87,14 @@
    "categoria_api": [
     "Casa e Construção",
     "Artigos de Cozinha",
-    "Panelas"
+    "Panelas",
+    "Jogo De Panelas Com Cabo Destacável Nano Ceramic Indução 12 Peças Extream - Fusion Duna"
    ],
    "titulo": "Jogo De Panelas Com Cabo Destacável Nano Ceramic Indução 12 Peças Extream - Fusion Duna",
-   "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-meyjwx8ugsue34",
+   "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-meyjwx8ui7eu8b",
    "preco": 351.41,
-   "preco_antes": 519.0,
-   "modelo": "12 Peças A",
+   "preco_antes": 529.0,
+   "modelo": "12 Peças B",
    "estoque": 106,
    "tem_estoque": true,
    "frete_min": 0.0,
@@ -99,7 +102,7 @@
    "frete_gratis": false,
    "prazo_dias": [
     5,
-    13
+    14
    ],
    "avaliacao": 4.84,
    "avaliacoes": 959,
@@ -116,24 +119,25 @@
    "categoria_api": [
     "Casa e Construção",
     "Artigos de Cozinha",
-    "Panelas"
+    "Panelas",
+    "Panela de Pressão Aço Inox Fundo Triplo SecureLock Pro Extream Indução e Gás - 4,5L 6,2L 8L Fechamento Externo"
    ],
    "titulo": "Panela de Pressão Aço Inox Fundo Triplo SecureLock Pro Extream Indução e Gás - 4,5L 6,2L 8L Fechamento Externo",
    "foto": "https://mms.img.susercontent.com/br-11134207-820lw-mlgprs6t3f2d8c",
    "preco": 324.89,
    "preco_antes": 599.0,
    "modelo": "4,5L",
-   "estoque": 912,
+   "estoque": 909,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
    "frete_gratis": false,
    "prazo_dias": [
     5,
-    13
+    14
    ],
    "avaliacao": 4.93,
-   "avaliacoes": 972,
+   "avaliacoes": 974,
    "vendidos": "1mil+",
    "loja": "tetrix.com.br"
   },
@@ -147,7 +151,8 @@
    "categoria_api": [
     "Casa e Construção",
     "Artigos de Cozinha",
-    "Panelas"
+    "Panelas",
+    "Jogo de Panelas Revestimento Ceramica Indução 11 peças Extream Alphaville Marmol Vulkano"
    ],
    "titulo": "Jogo de Panelas Revestimento Ceramica Indução 11 peças Extream Alphaville Marmol Vulkano",
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98o-m8gl0jplgbn5d5",
@@ -161,7 +166,7 @@
    "frete_gratis": false,
    "prazo_dias": [
     5,
-    13
+    14
    ],
    "avaliacao": 4.93,
    "avaliacoes": 940,
@@ -178,7 +183,8 @@
    "categoria_api": [
     "Eletrodomésticos",
     "Utensílios de Cozinha",
-    "Panelas Elétricas de Pressão"
+    "Panelas Elétricas de Pressão",
+    "Panela de Pressão Elétrica 6L Extream SmartCook Pro"
    ],
    "titulo": "Panela de Pressão Elétrica 6L Extream SmartCook Pro",
    "foto": "https://mms.img.susercontent.com/sg-11134201-8258v-ms5syjr8701s19",
@@ -192,7 +198,7 @@
    "frete_gratis": false,
    "prazo_dias": [
     5,
-    13
+    14
    ],
    "avaliacao": 4.93,
    "avaliacoes": 161,
@@ -209,21 +215,22 @@
    "categoria_api": [
     "Eletrodomésticos",
     "Utensílios de Cozinha",
-    "Cafeteiras e Acessórios"
+    "Cafeteiras e Acessórios",
+    "Máquina De Café Automática Cafeteira Espresso Multibebidas Cápsula 110V/220V"
    ],
    "titulo": "Máquina De Café Automática Cafeteira Espresso Multibebidas Cápsula 110V/220V",
-   "foto": "https://mms.img.susercontent.com/br-11134207-820lg-mpkuvbyneigy26",
+   "foto": "https://mms.img.susercontent.com/sg-11134201-7rdwg-mcrs4h0gus0k9e",
    "preco": 370.5,
    "preco_antes": 600.0,
-   "modelo": "220V",
-   "estoque": 992,
+   "modelo": "110V",
+   "estoque": 977,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
    "frete_gratis": false,
    "prazo_dias": [
     4,
-    11
+    13
    ],
    "avaliacao": 4.84,
    "avaliacoes": 45,
@@ -240,14 +247,15 @@
    "categoria_api": [
     "Eletrodomésticos",
     "Eletrodomésticos Grandes",
-    "Resfriamento"
+    "Resfriamento",
+    "Ventilador de Coluna Artrilux 50cm BY WAP 180W 8 Pás 3 Velocidades Altura Ajustável Oscilação 90° Vermelho 127V"
    ],
    "titulo": "Ventilador de Coluna Artrilux 50cm BY WAP 180W 8 Pás 3 Velocidades Altura Ajustável Oscilação 90° Vermelho 127V",
    "foto": "https://mms.img.susercontent.com/br-11134207-820lr-msyht9r8kveu5b",
    "preco": 275.41,
    "preco_antes": 399.9,
    "modelo": "",
-   "estoque": 46,
+   "estoque": 44,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
@@ -257,28 +265,93 @@
     11
    ],
    "avaliacao": 4.86,
-   "avaliacoes": 95,
-   "vendidos": "175",
+   "avaliacoes": 96,
+   "vendidos": "176",
    "loja": "artrinimportadoraam"
   },
   {
    "slug": "ventilador-tyf",
    "cat": "refresco",
    "cat_catalogo": "refresco",
-   "link": "https://s.shopee.com.br/20yB72JvHb",
+   "link": "https://s.shopee.com.br/7AgHdtZlaS",
    "cat_nome": "Refresco: ventiladores, ar e climatizadores",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
     "Eletrodomésticos",
     "Eletrodomésticos Grandes",
-    "Resfriamento"
+    "Resfriamento",
+    "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v"
    ],
    "titulo": "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v",
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98q-llozo06rh4hia0",
    "preco": 160.55,
    "preco_antes": 389.0,
    "modelo": "220V",
-   "estoque": 264,
+   "estoque": 247,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    4,
+    13
+   ],
+   "avaliacao": 4.63,
+   "avaliacoes": 2016,
+   "vendidos": "4mil+",
+   "loja": "shr666store"
+  },
+  {
+   "slug": "ventilador-teto-led",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/907vpKr5Y6",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Ventilador De Teto Silencioso 60W Com Lâmpada Luz Led 3 Cores Ajustáveis 6 Pás Com Controle"
+   ],
+   "titulo": "Ventilador De Teto Silencioso 60W Com Lâmpada Luz Led 3 Cores Ajustáveis 6 Pás Com Controle",
+   "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-mhukkcsm3i1246",
+   "preco": 62.99,
+   "preco_antes": 63.99,
+   "modelo": "",
+   "estoque": 212,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    5,
+    13
+   ],
+   "avaliacao": 4.71,
+   "avaliacoes": 413,
+   "vendidos": "1mil+",
+   "loja": "patriciaeletronicos"
+  },
+  {
+   "slug": "ventilador-coluna-turbo-130",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/6VQaqnQH0X",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Casa e Construção",
+    "Ferramentas e Melhorias para a Casa",
+    "Ferramentas",
+    "Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades 127v 45W 130CM"
+   ],
+   "titulo": "Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades 127v 45W 130CM",
+   "foto": "https://mms.img.susercontent.com/sg-11134201-7rdw6-mdqc0le8j8sq78",
+   "preco": 170.05,
+   "preco_antes": 199.99,
+   "modelo": "1 VENTILADOR",
+   "estoque": 8,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
@@ -287,10 +360,234 @@
     4,
     11
    ],
-   "avaliacao": 4.63,
-   "avaliacoes": 1994,
-   "vendidos": "4mil+",
-   "loja": "shr666store"
+   "avaliacao": null,
+   "avaliacoes": 0,
+   "vendidos": "5",
+   "loja": "lojavirtualpopular"
+  },
+  {
+   "slug": "climatizador-ventisol-6l",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/3VmzHMQsId",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Climatizador Ventisol Cli0601 6 Litros Branco Cinza 60W"
+   ],
+   "titulo": "Climatizador Ventisol Cli0601 6 Litros Branco Cinza 60W",
+   "foto": "https://mms.img.susercontent.com/br-11134207-81ztc-mj06c2m8m58j9d",
+   "preco": 299.9,
+   "preco_antes": 499.9,
+   "modelo": "220V",
+   "estoque": 105,
+   "tem_estoque": true,
+   "frete_min": null,
+   "frete_max": null,
+   "frete_gratis": null,
+   "prazo_dias": [
+    null,
+    null
+   ],
+   "avaliacao": 4.78,
+   "avaliacoes": 15363,
+   "vendidos": "20mil+",
+   "loja": "melhorparavoce"
+  },
+  {
+   "slug": "ar-philco-12000",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/4fywfWZ5i9",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Ar Condicionado Philco 12000 BTUs Philco PAC12FC -Split, Eco Inverter, Frio, Interno+Externo, 220V"
+   ],
+   "titulo": "Ar Condicionado Philco 12000 BTUs Philco PAC12FC -Split, Eco Inverter, Frio, Interno+Externo, 220V",
+   "foto": "https://mms.img.susercontent.com/sg-11134201-8259x-mqqno9d7uhor74",
+   "preco": 1838.16,
+   "preco_antes": 2308.46,
+   "modelo": "220V",
+   "estoque": 1362,
+   "tem_estoque": true,
+   "frete_min": null,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    0,
+    0
+   ],
+   "avaliacao": 4.91,
+   "avaliacoes": 2342,
+   "vendidos": "5mil+",
+   "loja": "efaciloficiall"
+  },
+  {
+   "slug": "climatizador-ventisol-16l",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/6L7Aec1XY6",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Climatizador Ar Ventisol Portátil Turbo Evaporativo 16 Litros 5 em 1 Umidificador CLIN16PRO 130W"
+   ],
+   "titulo": "Climatizador Ar Ventisol Portátil Turbo Evaporativo 16 Litros 5 em 1 Umidificador CLIN16PRO 130W",
+   "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-mim06zyx9ji900",
+   "preco": 552.0,
+   "preco_antes": 799.99,
+   "modelo": "110/127V",
+   "estoque": 7221,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    7,
+    18
+   ],
+   "avaliacao": 4.85,
+   "avaliacoes": 3306,
+   "vendidos": "6mil+",
+   "loja": "sombrisulequipamentos"
+  },
+  {
+   "slug": "climatizador-zellox",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/9KkmEB2Aw1",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Climatizador De Ar Portátil 8/20/30/45/60/70 Litros 127/220v Zellox 3 Velocidades C/ Rodas Reservatório Gelo Econômico"
+   ],
+   "titulo": "Climatizador De Ar Portátil 8/20/30/45/60/70 Litros 127/220v Zellox 3 Velocidades C/ Rodas Reservatório Gelo Econômico",
+   "foto": "https://mms.img.susercontent.com/br-11134207-820l4-mtec2r00nmyo59",
+   "preco": 322.05,
+   "preco_antes": 699.0,
+   "modelo": "8 LITROS - 220V",
+   "estoque": 8,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    7,
+    18
+   ],
+   "avaliacao": 4.83,
+   "avaliacoes": 987,
+   "vendidos": "1mil+",
+   "loja": "nelojaa"
+  },
+  {
+   "slug": "kit-2-mondial-30cm",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/1D772spho",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Kit 2 Ventiladores de mesa 30 cm 6 pás com 3 velocidades VSP-30-B Mondial"
+   ],
+   "titulo": "Kit 2 Ventiladores de mesa 30 cm 6 pás com 3 velocidades VSP-30-B Mondial",
+   "foto": "https://mms.img.susercontent.com/sg-11134201-825ay-mws0pp6lo2kkdb",
+   "preco": 317.26,
+   "preco_antes": 333.95,
+   "modelo": "220V",
+   "estoque": 2244,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    4,
+    11
+   ],
+   "avaliacao": 4.91,
+   "avaliacoes": 3569,
+   "vendidos": "6mil+",
+   "loja": "dutra_maquinas"
+  },
+  {
+   "slug": "ar-hq-9000",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/5LEdStFNIP",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Ar Condicionado Split HQ Hi Wall Inverter 9.000 BTU/h Quente e Frio Monofásico Branco VIHT09CH3S2S723 220V"
+   ],
+   "titulo": "Ar Condicionado Split HQ Hi Wall Inverter 9.000 BTU/h Quente e Frio Monofásico Branco VIHT09CH3S2S723 220V",
+   "foto": "https://mms.img.susercontent.com/br-11134207-820l8-mu2fnqsg0vlv9b",
+   "preco": 1759.01,
+   "preco_antes": 2400.0,
+   "modelo": "",
+   "estoque": 3579,
+   "tem_estoque": true,
+   "frete_min": null,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    0,
+    0
+   ],
+   "avaliacao": 4.92,
+   "avaliacoes": 1450,
+   "vendidos": "3mil+",
+   "loja": "belmicro.oficial"
+  },
+  {
+   "slug": "ventilador-coluna-40cm",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/5frTrXM66u",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento",
+    "Ventilador de Coluna Silencioso 40cm Pedestal 3 Velocidades Grande Alta Potência 120cm Modo Turbo"
+   ],
+   "titulo": "Ventilador de Coluna Silencioso 40cm Pedestal 3 Velocidades Grande Alta Potência 120cm Modo Turbo",
+   "foto": "https://mms.img.susercontent.com/sg-11134201-8257z-mx38seq8zqc68a",
+   "preco": 145.26,
+   "preco_antes": 179.9,
+   "modelo": "110v,Preto",
+   "estoque": 294,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_max": null,
+   "frete_gratis": false,
+   "prazo_dias": [
+    4,
+    13
+   ],
+   "avaliacao": 4.77,
+   "avaliacoes": 539,
+   "vendidos": "1mil+",
+   "loja": "romobrasil"
   }
  ]
 }
