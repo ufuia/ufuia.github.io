@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Concurso Público @ufu_ia</title>
+    <link>https://ufuia.tech/</link>
+    <atom:link href="https://ufuia.tech/podcast/concurso-publico.xml" rel="self" type="application/rss+xml"/>
+    <description>Concurso público todo dia, um assunto por episódio, sem enrolação e sem juridiquês. Edital quente, banca, método de estudo, questão e pegadinha, com fonte oficial conferida. No fechamento de cada episódio, um material da @ufu_ia ligado ao tema, com preço conferido e link direto na descrição do episódio. Cérebro ligado, deboche afiado.</description>
+    <language>pt-BR</language>
+    <copyright>@ufu_ia</copyright>
+    <itunes:author>@ufu_ia</itunes:author>
+    <itunes:owner>
+      <itunes:name>@ufu_ia</itunes:name>
+      <itunes:email>ufuiarti@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education">
+      <itunes:category text="How To"/>
+    </itunes:category>
+    <itunes:image href="https://ufuia.tech/assets/mascote-cerebro-rosa.webp"/>
+    <image>
+      <url>https://ufuia.tech/assets/mascote-cerebro-rosa.webp</url>
+      <title>Concurso Público @ufu_ia</title>
+      <link>https://ufuia.tech/</link>
+    </image>
+    <item>
+      <title>Concurso Público sem Enrolação: por onde começar</title>
+      <description>Piloto do podcast de concurso público da @ufu_ia, com editais quentes, escolha de banca, edital verticalizado, diagnóstico, questões e revisão espaçada.</description>
+      <link>https://ufuia.tech/concursos.html</link>
+      <enclosure url="https://muse.ai/podcasts/media/704260099429579/74e12379-c9fc-401d-ad25-51a81b588845/ep-a3edfb9a-e223-4149-aaa7-33237d950dad.mp3" length="3545060" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-a3edfb9a-e223-4149-aaa7-33237d950dad</guid>
+      <pubDate>Tue, 29 Dec 2026 04:11:00 GMT</pubDate>
+      <itunes:author>@ufu_ia</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>220</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
