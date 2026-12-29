@@ -78,3 +78,6 @@
 @media(hover:none) and (min-width:901px){.ufumenu .drop:hover .submenu{display:block}}
 @media(hover:none) and (max-width:900px){.ufumenu .drop:hover .submenu{display:block}}
 @media(prefers-reduced-motion:reduce){.ufumenu nav{transition:none}}
+
+.ufumenu nav>a.ufu-shopee-link{background:#FF0066;color:#fff;font-weight:900;border:2px solid #fff}
+.ufumenu nav>a.ufu-shopee-link:hover{background:#b8004d}

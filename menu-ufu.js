@@ -1,4 +1,5 @@
 const UFU_INDEX=[
+{t:'Ofertas Shopee com foto',c:'Clube · Shopee',u:'clube.html#ofertas-shopee',k:'shopee ofertas produtos foto preco cozinha refresco ventilador panela air fryer cafeteira clube'},
 {t:'Camisetas',c:'Loja',u:'camisetas.html#camisetas',k:'camiseta camisetas roupa estampa loja uma penca'},
 {t:'Camisetas da Posse do Lula',c:'Loja · Posse',u:'camisetas.html#camisetas-posse',k:'posse lula camiseta camisetas ufuia desconto brasilia fazer o l clone picanha'},
 {t:'Canecas',c:'Loja',u:'camisetas.html#caneca',k:'caneca canecas cafe loja'},
@@ -84,4 +85,12 @@ if(openDrop){closeDrops(null);const b=openDrop.querySelector(':scope > button');
 if(nav&&nav.classList.contains('open')){nav.classList.remove('open');if(burger){burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');burger.focus()}}
 });
 document.querySelectorAll('.ufumenu .drop').forEach(d=>{d.addEventListener('focusout',e=>{if(!d.contains(e.relatedTarget)){d.classList.remove('open');const b=d.querySelector(':scope > button');if(b)b.setAttribute('aria-expanded','false')}})});
+});
+
+document.addEventListener('DOMContentLoaded',()=>{
+const nav=document.querySelector('.ufumenu nav');
+if(nav&&!nav.querySelector('.ufu-shopee-link')){
+const a=document.createElement('a');a.href='clube.html#ofertas-shopee';a.className='ufu-shopee-link';a.textContent='🛒 Ofertas Shopee';
+const first=nav.firstElementChild;nav.insertBefore(a,first?first.nextSibling:null);
+}
 });
