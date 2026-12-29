@@ -1,10 +1,30 @@
 {
- "atualizado_em": "2026-12-29T14:57:30.182669+00:00",
+ "atualizado_em": "2026-12-29T15:02:58.522150+00:00",
+ "setores": [
+  {
+   "slug": "cozinha",
+   "nome": "Cozinha",
+   "produtos": 7
+  },
+  {
+   "slug": "refresco",
+   "nome": "Refresco: ventiladores, ar e climatizadores",
+   "produtos": 2
+  }
+ ],
  "produtos": [
   {
    "slug": "majesty-silver",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/1LiUJeLgiq",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Casa e Construção",
+    "Louça",
+    "Pratos"
+   ],
    "titulo": "aparelho de jantar 42 peças Jogo de Jantar Porcelana Pratos de Porcelana para Jantar Majesty Gold",
    "foto": "https://mms.img.susercontent.com/br-11134207-820m4-mmv3dkezde6850",
    "preco": 643.91,
@@ -27,7 +47,15 @@
   {
    "slug": "air-fryer-extream",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/2gDruAEzo1",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Utensílios de Cozinha",
+    "Air Fryers"
+   ],
    "titulo": "Fritadeira Air Fryer Oven Forno Elétrico Digital Extream 17L / 10L",
    "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-miexpicmfm6975",
    "preco": 469.11,
@@ -50,7 +78,15 @@
   {
    "slug": "fusion-duna",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/70Mr4A6pnh",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Casa e Construção",
+    "Artigos de Cozinha",
+    "Panelas"
+   ],
    "titulo": "Jogo De Panelas Com Cabo Destacável Nano Ceramic Indução 12 Peças Extream - Fusion Duna",
    "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-meyjwx8ugsue34",
    "preco": 351.41,
@@ -73,7 +109,15 @@
   {
    "slug": "securelock-pro",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/40jFUkt5N0",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Casa e Construção",
+    "Artigos de Cozinha",
+    "Panelas"
+   ],
    "titulo": "Panela de Pressão Aço Inox Fundo Triplo SecureLock Pro Extream Indução e Gás - 4,5L 6,2L 8L Fechamento Externo",
    "foto": "https://mms.img.susercontent.com/br-11134207-820lw-mlgprs6t3f2d8c",
    "preco": 324.89,
@@ -96,7 +140,15 @@
   {
    "slug": "vulkano",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/1qekuo0wIH",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Casa e Construção",
+    "Artigos de Cozinha",
+    "Panelas"
+   ],
    "titulo": "Jogo de Panelas Revestimento Ceramica Indução 11 peças Extream Alphaville Marmol Vulkano",
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98o-m8gl0jplgbn5d5",
    "preco": 579.52,
@@ -119,7 +171,15 @@
   {
    "slug": "smartcook-pro",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/3qPpIW0u6H",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Utensílios de Cozinha",
+    "Panelas Elétricas de Pressão"
+   ],
    "titulo": "Panela de Pressão Elétrica 6L Extream SmartCook Pro",
    "foto": "https://mms.img.susercontent.com/sg-11134201-8258v-ms5syjr8701s19",
    "preco": 398.91,
@@ -142,7 +202,15 @@
   {
    "slug": "cafeteira-coibeu",
    "cat": "cozinha",
+   "cat_catalogo": "cozinha",
    "link": "https://s.shopee.com.br/A00R3HrJvz",
+   "cat_nome": "Cozinha",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Utensílios de Cozinha",
+    "Cafeteiras e Acessórios"
+   ],
    "titulo": "Máquina De Café Automática Cafeteira Espresso Multibebidas Cápsula 110V/220V",
    "foto": "https://mms.img.susercontent.com/br-11134207-820lg-mpkuvbyneigy26",
    "preco": 370.5,
@@ -165,13 +233,21 @@
   {
    "slug": "artrilux",
    "cat": "refresco",
+   "cat_catalogo": "refresco",
    "link": "https://s.shopee.com.br/AUwjEck2bW",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento"
+   ],
    "titulo": "Ventilador de Coluna Artrilux 50cm BY WAP 180W 8 Pás 3 Velocidades Altura Ajustável Oscilação 90° Vermelho 127V",
    "foto": "https://mms.img.susercontent.com/br-11134207-820lr-msyht9r8kveu5b",
    "preco": 275.41,
    "preco_antes": 399.9,
    "modelo": "",
-   "estoque": 47,
+   "estoque": 46,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
@@ -188,7 +264,15 @@
   {
    "slug": "ventilador-tyf",
    "cat": "refresco",
+   "cat_catalogo": "refresco",
    "link": "https://s.shopee.com.br/20yB72JvHb",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "categoria-api-mapeada",
+   "categoria_api": [
+    "Eletrodomésticos",
+    "Eletrodomésticos Grandes",
+    "Resfriamento"
+   ],
    "titulo": "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v",
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98q-llozo06rh4hia0",
    "preco": 160.55,
