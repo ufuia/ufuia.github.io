@@ -82,5 +82,5 @@
 .ufumenu nav>a.ufu-shopee-link{background:#FF0066;color:#fff;font-weight:900;border:2px solid #fff}
 .ufumenu nav>a.ufu-shopee-link:hover{background:#b8004d}
 
-/* busca mobile sem botão cortado */
-@media(max-width:900px){.ufumenu-in{max-width:100vw;box-sizing:border-box}.ufusearch{width:100%;max-width:calc(100vw - 32px);box-sizing:border-box}.ufusearch input{width:100%;max-width:100%;box-sizing:border-box;padding-right:52px;font-size:16px}.ufusearch button{right:6px;width:38px;height:38px}}
+/* busca mobile sem botão cortado e com respiro embaixo, sem encostar no conteúdo */
+@media(max-width:900px){.ufumenu-in{max-width:100vw;box-sizing:border-box;padding-bottom:18px;row-gap:14px}.ufusearch{width:100%;max-width:calc(100vw - 32px);box-sizing:border-box;margin-bottom:2px}.ufusearch input{width:100%;max-width:100%;box-sizing:border-box;padding-right:52px;font-size:16px}.ufusearch button{right:6px;width:38px;height:38px}}
