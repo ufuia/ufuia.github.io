@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Burrice Natural</title>
+    <link>https://ufuia.tech/</link>
+    <atom:link href="https://ufuia.tech/podcast/burrice-natural.xml" rel="self" type="application/rss+xml"/>
+    <description>Burrice Natural, podcast de comédia da @ufu_ia com Neurônio e Sinapse recebendo um convidado novo a cada episódio, cerca de 30 minutos de conversa engraçada, sarcástica, debochada, irônica, ácida e inteligente zoando a extrema direita, o coach picareta, o negacionismo e a defesa de bilionário por quem paga a conta. Humor com endereço, sem humilhar trabalhador e sem atacar aliado. Propaganda honesta de material de política e camisetas da casa, link na descrição de cada episódio. Transcrição fiel no site. Cérebro ligado, deboche afiado. Instagram: https://www.instagram.com/ufu_ia/ Site: https://ufuia.tech/ Política sem Juridiquês R$ 19,90 https://pay.hotmart.com/M108859260U | Desbugando a Extrema Direita R$ 14,90 https://pay.hotmart.com/S107908605O | Camisetas https://ufuia.tech/camisetas.html</description>
+    <language>pt-BR</language>
+    <copyright>@ufu_ia</copyright>
+    <itunes:author>@ufu_ia</itunes:author>
+    <itunes:owner>
+      <itunes:name>@ufu_ia</itunes:name>
+      <itunes:email>ufuiarti@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Comedy"/>
+    <itunes:image href="https://ufuia.tech/podcast/capa-burrice-natural.jpg"/>
+    <image>
+      <url>https://ufuia.tech/podcast/capa-burrice-natural.jpg</url>
+      <title>Burrice Natural</title>
+      <link>https://ufuia.tech/</link>
+    </image>
+    <item>
+      <title>O pobre de direita que defende bilionário de graça</title>
+      <description>Estreia do Burrice Natural. Neurônio e Sinapse recebem Zé do Pix, o pobre de direita que acorda às cinco, pega dois ônibus, almoça marmita fria e defende bilionário como se fosse primo rico. Imposto, SUS, CLT, Bolsa Família, coach, meritocracia e Pix fake, com deboche ácido e endereço certo, sem humilhar trabalhador. Capítulos aproximados: 00:00 vinheta de comédia e abertura | 01:00 propaganda honesta | 02:00 chega o Zé do Pix | 08:00 imposto e SUS | 14:00 CLT e Bolsa Família | 20:00 coach e meritocracia | 26:00 fé, voto e fechamento | 29:00 Radar e despedida. Transcrição fiel: https://ufuia.tech/podcast/transcricoes/2026-12-30-burrice-natural-pobre-de-direita.html Material de política da casa: Política sem Juridiquês, R$ 19,90, comprar direto: https://pay.hotmart.com/M108859260U | Desbugando a Extrema Direita, R$ 14,90: https://pay.hotmart.com/S107908605O Camisetas da @ufu_ia: https://ufuia.tech/camisetas.html Instagram @ufu_ia: https://www.instagram.com/ufu_ia/ Site: https://ufuia.tech/ Cérebro no Concurso, nosso podcast diário de concurso: https://open.spotify.com/show/625BwJUkc2MDTjVi2DVXNp Radar de Concursos pelo Brasil: https://ufuia.tech/concursos.html Próximo convidado: o coach Pablo Farsal. Preço conferido no dia da publicação.</description>
+      <link>https://ufuia.tech/</link>
+      <enclosure url="https://ufuia.tech/podcast/burrice-natural-piloto-pobre-de-direita.mp3" length="28949341" type="audio/mpeg"/>
+      <guid isPermaLink="false">ufu-ia-burrice-natural-2026-12-30-pobre-de-direita</guid>
+      <pubDate>Wed, 30 Dec 2026 13:30:00 GMT</pubDate>
+      <itunes:author>@ufu_ia</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>1809</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://ufuia.tech/podcast/transcricoes/2026-12-30-burrice-natural-pobre-de-direita.html" type="text/html" language="pt-BR"/>
+    </item>
+  </channel>
+</rss>
