@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-29",
-  "total": 50,
+  "atualizado_em": "2026-12-30",
+  "total": 54,
   "concursos": [
     {
       "id": "ufu-professor-206-2026",
@@ -901,6 +901,78 @@
       "curso_url": "",
       "curso_status": "Lista do curso, sem curso pronto anunciado",
       "conferido_em": "2026-12-29"
+    },
+    {
+      "id": "clin-niteroi-rj-2026",
+      "orgao": "Companhia Municipal de Limpeza Urbana de Niterói (CLIN)",
+      "banca": "Instituto Selecon",
+      "cargo": "Motorista e Técnico de Segurança do Trabalho, editais 01 e 02/2026",
+      "vagas": "26 vagas + cadastro de reserva",
+      "remuneracao": "R$ 3.233,73 a R$ 3.697,41",
+      "uf": "RJ",
+      "municipio": "Niterói",
+      "abrangencia": "Municipal",
+      "inscricao_inicio": "2027-01-05",
+      "inscricao_fim": "2027-02-11",
+      "prova": "28/02/2027",
+      "edital_url": "https://blog.grancursosonline.com.br/concurso-clin-niteroi-rj/",
+      "curso_url": "",
+      "curso_status": "Lista do curso, sem curso pronto anunciado",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "mandaguacu-pr-2026",
+      "orgao": "Prefeitura de Mandaguaçu",
+      "banca": "Fundação FAFIPA",
+      "cargo": "Quadro geral, Guarda Civil Municipal e Educação, editais 01, 02 e 03/2026, prazos por edital",
+      "vagas": "180 vagas + cadastro de reserva",
+      "remuneracao": "R$ 1.621,00 a R$ 9.354,62",
+      "uf": "PR",
+      "municipio": "Mandaguaçu",
+      "abrangencia": "Municipal",
+      "inscricao_inicio": "2026-12-29",
+      "inscricao_fim": "2027-01-27",
+      "prova": "Educação 31/01/2027; quadro geral e Guarda 21/02/2027",
+      "edital_url": "https://www.mandaguacu.pr.gov.br/concurso/categoria/25/concurso/",
+      "curso_url": "",
+      "curso_status": "Lista do curso, sem curso pronto anunciado",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "cascavel-pr-440-2026",
+      "orgao": "Prefeitura de Cascavel",
+      "banca": "Fundação FAFIPA",
+      "cargo": "Cargos municipais, vários níveis, edital 440/2026",
+      "vagas": "10 vagas + cadastro de reserva",
+      "remuneracao": "R$ 2.234,23 a R$ 27.645,07",
+      "uf": "PR",
+      "municipio": "Cascavel",
+      "abrangencia": "Municipal",
+      "inscricao_inicio": "2027-01-01",
+      "inscricao_fim": "2027-01-31",
+      "prova": "28/02/2027",
+      "edital_url": "https://blog.grancursosonline.com.br/concurso-cascavel-pr/",
+      "curso_url": "",
+      "curso_status": "Lista do curso, sem curso pronto anunciado",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "cref13-ba-1-2026",
+      "orgao": "Conselho Regional de Educação Física da 13ª Região (CREF13/BA)",
+      "banca": "Instituto ACCESS",
+      "cargo": "Agente de Orientação e Fiscalização e Assistente Financeiro, após Retificação I que excluiu Advogado",
+      "vagas": "3 vagas + 23 de cadastro de reserva",
+      "remuneracao": "R$ 2.429,00 a R$ 3.851,00",
+      "uf": "BA",
+      "municipio": "Salvador",
+      "abrangencia": "Estadual",
+      "inscricao_inicio": "2027-01-04",
+      "inscricao_fim": "2027-02-11",
+      "prova": "14/03/2027",
+      "edital_url": "https://www.in.gov.br/web/dou/-/edital-n-1-de-18-de-dezembro-de-2026-751530557",
+      "curso_url": "",
+      "curso_status": "Lista do curso, sem curso pronto anunciado",
+      "conferido_em": "2026-12-30"
     }
   ]
 }
