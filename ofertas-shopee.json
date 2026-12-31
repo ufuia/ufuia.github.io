@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T10:45:00-03:00",
+ "atualizado_em": "2026-12-31T10:52:00-03:00",
  "setores": [
   {
    "slug": "cozinha",
@@ -17,7 +17,7 @@
    "slug": "majesty-silver",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/2Lb365qKhY",
+   "link": "https://s.shopee.com.br/6VQdeX8fs3",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -31,7 +31,7 @@
    "preco": 643.91,
    "preco_antes": 999.9,
    "modelo": "MAJESTY SILVER",
-   "estoque": 14,
+   "estoque": 13,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": 17.9,
@@ -49,7 +49,7 @@
    "slug": "air-fryer-extream",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/50boH2Id1j",
+   "link": "https://s.shopee.com.br/5AvG49Kvsb",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -81,7 +81,7 @@
    "slug": "fusion-duna",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/1D8Jure3V",
+   "link": "https://s.shopee.com.br/9ph5clogiN",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -113,7 +113,7 @@
    "slug": "securelock-pro",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/9V4DdblVH8",
+   "link": "https://s.shopee.com.br/2qXLIGJZzk",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -126,8 +126,8 @@
    "foto": "https://mms.img.susercontent.com/br-11134207-820lw-mlgprs6t3f2d8c",
    "preco": 378.97,
    "preco_antes": 599.0,
-   "modelo": "4,5L",
-   "estoque": 909,
+   "modelo": "6,2L",
+   "estoque": 370,
    "tem_estoque": true,
    "frete_min": 0.0,
    "frete_max": null,
@@ -137,7 +137,7 @@
     14
    ],
    "avaliacao": 4.93,
-   "avaliacoes": 974,
+   "avaliacoes": 213,
    "vendidos": "1mil+",
    "loja": "tetrix.com.br"
   },
@@ -145,7 +145,7 @@
    "slug": "vulkano",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/4LM7UBGkum",
+   "link": "https://s.shopee.com.br/60UN49Ne4A",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -177,7 +177,7 @@
    "slug": "smartcook-pro",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/LpyiuTpGZ",
+   "link": "https://s.shopee.com.br/6q3U3m4MuB",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -206,42 +206,34 @@
    "loja": "tetrix.com.br"
   },
   {
-   "slug": "artrilux",
-   "cat": "refresco",
-   "cat_catalogo": "refresco",
-   "link": "https://s.shopee.com.br/80FPqgqiR3",
-   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
-   "cat_origem": "categoria-api-mapeada",
+   "slug": "cafeteira-coibeu",
+   "cat": "cozinha",
+   "cat_catalogo": "cozinha",
+   "link": "https://s.shopee.com.br/3BABhAJq54",
+   "cat_nome": "Cozinha",
+   "cat_origem": "conferencia-manual-2026-12-31",
    "categoria_api": [
     "Eletrodomésticos",
-    "Eletrodomésticos Grandes",
-    "Resfriamento",
-    "Ventilador de Coluna Artrilux 50cm BY WAP 180W 8 Pás 3 Velocidades Altura Ajustável Oscilação 90° Vermelho 127V"
+    "Cafeteiras"
    ],
-   "titulo": "Ventilador de Coluna Artrilux 50cm BY WAP 180W 8 Pás 3 Velocidades Altura Ajustável Oscilação 90° Vermelho 127V",
-   "foto": "https://mms.img.susercontent.com/br-11134207-820lr-msyht9r8kveu5b",
-   "preco": 275.41,
-   "preco_antes": 399.9,
-   "modelo": "",
-   "estoque": 44,
+   "titulo": "Cafeteira espresso multibebidas Coibeu",
+   "foto": "assets/shopee/cafeteira-coibeu.jpg",
+   "preco": 364.8,
+   "modelo": "110V ou 220V",
+   "estoque": 975,
    "tem_estoque": true,
    "frete_min": 0.0,
-   "frete_max": null,
-   "frete_gratis": false,
-   "prazo_dias": [
-    4,
-    11
-   ],
-   "avaliacao": 4.86,
-   "avaliacoes": 96,
-   "vendidos": "176",
-   "loja": "artrinimportadoraam"
+   "frete_gratis": true,
+   "avaliacao": 4.8,
+   "avaliacoes": 45,
+   "vendidos": "103",
+   "loja": "SHR Store"
   },
   {
    "slug": "ventilador-tyf",
    "cat": "refresco",
    "cat_catalogo": "refresco",
-   "link": "https://s.shopee.com.br/9ph4298BRG",
+   "link": "https://s.shopee.com.br/Lq0JTgkBC",
    "cat_nome": "Refresco: ventiladores, ar e climatizadores",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -254,7 +246,7 @@
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98q-llozo06rh4hia0",
    "preco": 157.22,
    "preco_antes": 389.0,
-   "modelo": "220V",
+   "modelo": "127V",
    "estoque": 247,
    "tem_estoque": true,
    "frete_min": 0.0,
@@ -264,10 +256,34 @@
     4,
     13
    ],
-   "avaliacao": 4.63,
-   "avaliacoes": 2016,
+   "avaliacao": 4.8,
+   "avaliacoes": 1300,
    "vendidos": "4mil+",
    "loja": "shr666store"
+  },
+  {
+   "slug": "ventilador-prado",
+   "cat": "refresco",
+   "cat_catalogo": "refresco",
+   "link": "https://s.shopee.com.br/8AYreRG2Yy",
+   "cat_nome": "Refresco: ventiladores, ar e climatizadores",
+   "cat_origem": "conferencia-manual-2026-12-31",
+   "categoria_api": [
+    "Casa e Construção",
+    "Ventiladores"
+   ],
+   "titulo": "Ventilador de coluna Prado Pedestal 50cm hélice de metal",
+   "foto": "https://down-br.img.susercontent.com/file/sg-11134253-81zuy-mijsvnhmv2f66c",
+   "preco": 266.26,
+   "modelo": "110V",
+   "estoque": 731,
+   "tem_estoque": true,
+   "frete_min": 0.0,
+   "frete_gratis": true,
+   "avaliacao": 4.7,
+   "avaliacoes": 51,
+   "vendidos": "110",
+   "loja": "Prado Presentes"
   },
   {
    "slug": "ventilador-teto-led",
