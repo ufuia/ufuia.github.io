@@ -9,6 +9,7 @@ const UFU_INDEX=[
 {t:'Clube ufu_ia · cupons',c:'Clube',u:'clube.html',k:'clube cupom cupons desconto membro fundador lista espera'},
 {t:'Instagram no Automático com o Muse',c:'Cursos',u:'instagram-no-automatico.html',k:'curso instagram automatico com o muse automacao rede social comentarios carrosseis rotina revisao humana'},
 {t:'Mestre dos Vídeos com IA',c:'Cursos',u:'mestre-videos-ia.html',k:'curso video videos ia inteligencia artificial reels'},
+{t:'Podcast Sem Aparecer com IA',c:'Cursos',u:'podcast-sem-aparecer-com-ia.html',k:'podcast sem aparecer ia voz spotify youtube audio programa criar podcast'},
 {t:'Automação sem Enrolação',c:'Cursos',u:'automacao-sem-enrolacao.html',k:'curso automacao muse fluxos produtividade'},
 {t:'Feito Pra Você',c:'Cursos · Serviço',u:'automacao.html',k:'servico feito pra voce automacao consultoria planos'},
 {t:'UFU IA Studio',c:'Clube · Ferramenta',u:'studio.html',k:'studio ferramenta ia gemini gerar conteudo'},
