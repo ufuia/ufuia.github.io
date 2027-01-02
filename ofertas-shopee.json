@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T10:35:00-03:00",
+ "atualizado_em": "2027-01-02T10:35:00-03:00",
  "setores": [
   {
    "slug": "cozinha",
@@ -17,9 +17,9 @@
    "slug": "jogo-jantar-pomerode",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/6fk5SXAHLz",
+   "link": "https://s.shopee.com.br/5frZqkvOJt",
    "cat_nome": "Cozinha",
-   "cat_origem": "conferencia-manual-2027-01-01",
+   "cat_origem": "conferencia-manual-2027-01-02",
    "categoria_api": [
     "Casa e Construção",
     "Aparelhos de jantar"
@@ -41,7 +41,7 @@
    "slug": "air-fryer-extream",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/9KkqcsrNiW",
+   "link": "https://s.shopee.com.br/A00Z0rJJha",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -73,7 +73,7 @@
    "slug": "fusion-duna",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/8poa1zJlE4",
+   "link": "https://s.shopee.com.br/W9ThSALnD",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -84,7 +84,7 @@
    ],
    "titulo": "Jogo De Panelas Com Cabo Destacável Nano Ceramic Indução 12 Peças Extream - Fusion Duna",
    "foto": "https://mms.img.susercontent.com/br-11134207-81z1k-meyjwx8ui7eu8b",
-   "preco": 332.41,
+   "preco": 351.41,
    "preco_antes": 529.0,
    "modelo": "12 Peças B",
    "estoque": 106,
@@ -105,7 +105,7 @@
    "slug": "securelock-pro",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/6VQfFjwUr0",
+   "link": "https://s.shopee.com.br/30qog8cLGz",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -137,7 +137,7 @@
    "slug": "vulkano",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/9080EMYd0g",
+   "link": "https://s.shopee.com.br/3g6VTQ7io3",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -148,7 +148,7 @@
    ],
    "titulo": "Jogo de Panelas Revestimento Ceramica Indução 11 peças Extream Alphaville Marmol Vulkano",
    "foto": "https://mms.img.susercontent.com/br-11134207-7r98o-m8gl0jplgbn5d5",
-   "preco": 507.84,
+   "preco": 579.52,
    "preco_antes": 899.0,
    "modelo": "Alphaville Marmol Vulkano",
    "estoque": 532,
@@ -169,7 +169,7 @@
    "slug": "smartcook-pro",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/6q3VeP2ssL",
+   "link": "https://s.shopee.com.br/1DD6igwMT",
    "cat_nome": "Cozinha",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -201,9 +201,9 @@
    "slug": "cafeteira-coibeu",
    "cat": "cozinha",
    "cat_catalogo": "cozinha",
-   "link": "https://s.shopee.com.br/Lq1uVdCgB",
+   "link": "https://s.shopee.com.br/1LiahDIdnq",
    "cat_nome": "Cozinha",
-   "cat_origem": "conferencia-manual-2026-12-31",
+   "cat_origem": "conferencia-manual-2027-01-02",
    "categoria_api": [
     "Eletrodomésticos",
     "Cafeteiras"
@@ -225,7 +225,7 @@
    "slug": "ventilador-tyf",
    "cat": "refresco",
    "cat_catalogo": "refresco",
-   "link": "https://s.shopee.com.br/60UOenhCpX",
+   "link": "https://s.shopee.com.br/5qB03Ify0X",
    "cat_nome": "Refresco: ventiladores, ar e climatizadores",
    "cat_origem": "categoria-api-mapeada",
    "categoria_api": [
@@ -257,9 +257,9 @@
    "slug": "ventilador-prado",
    "cat": "refresco",
    "cat_catalogo": "refresco",
-   "link": "https://s.shopee.com.br/Lq1v0n1YG",
+   "link": "https://s.shopee.com.br/8KsL28HahP",
    "cat_nome": "Refresco: ventiladores, ar e climatizadores",
-   "cat_origem": "conferencia-manual-2026-12-31",
+   "cat_origem": "conferencia-manual-2027-01-02",
    "categoria_api": [
     "Casa e Construção",
     "Ventiladores"
